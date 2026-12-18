@@ -16,9 +16,13 @@ scenarios), reference Mac, one model call at a time. Full table and recommendati
 
 | Model | Prompts | Header avg / lowest field | Line F1 | Agent | Page p50 / p95 | Invoices/h | Memory | Measured |
 |---|---|---|---|---|---|---|---|---|
-| **gemma4:12b** (default) | extract-page/4, agent/1 | 100% / 100% | 99.3% | 15/15 | 34 / 42 s | 73 | 8.7 GB | 2026-11-01, slice 6c |
-| qwen3.5:9b-q4_K_M | extract-page/4, agent/1 | 99.0% / 90.0% (tax ID) | 99.3% | 14/15 | 21 / 27 s | 115 | 6.6 GB | 2026-11-01, slice 6c |
+| **gemma4:12b** (default) | extract-page/4, agent/1 | 100% / 100% | 99.3% | 15/15 | 34 / 42 s | 73 | 8.6 GB | 2026-11-01, slice 6c (memory: slice 10) |
+| gemma4:12b-it-qat | extract-page/4, agent/1 | 100% / 100% | 99.3% | 15/15 | 27 / 39 s | 90 | 7.9 GB | 2026-12-18, slice 10 |
+| qwen3.5:4b-q4_K_M | extract-page/4, agent/1 | 99.8% / 97.5% (subtotal) | 97.8% | 14/15 | 12 / 46 s | 150 | 3.9 GB | 2026-12-18, slice 10 |
+| qwen3.5:9b-q4_K_M | extract-page/4, agent/1 | 99.0% / 90.0% (tax ID) | 99.3% | 14/15 | 21 / 27 s | 115 | 7.0 GB | 2026-11-01, slice 6c (memory: slice 10) |
+| granite4.1:8b | extract-page/4, agent/1 | 99.0% / 95.0% (subtotal, total) | 96.4% | 13/15 | 16 / 20 s | 149 | 6.6 GB | 2026-12-18, slice 10 |
 | qwen2.5:7b-instruct | extract-page/4, agent/1 | 98.2% / 90.0% (subtotal) | 99.3% | 10/15 | 14 / 19 s | 172 | 5.1 GB | 2026-11-01, slice 6c |
+| qwen3.5:2b-q4_K_M (misses gates) | extract-page/4, agent/1 | 95.7% / 70.0% (PO number) | 83.3% | 14/15 | 6 / 7 s | 346 | 2.3 GB | 2026-12-18, slice 10 |
 
 Memory is the resident size of Ollama's model server on a fresh load at `num_ctx` 8192 (`evals/sweep.py --memory`).
 
@@ -415,3 +419,26 @@ Two sets beside the golden set, measured and not gated (ADR 0022). Reports: [eva
 - **Real, non-invoices:** the payment report got no invoice number. The order worksheet's "REP HEADLINE 6282550"
   came back as one.
 
+## Slice 10: second model sweep (dev split, 2026-12-18)
+
+Four newer models through the same eval (`evals/sweep.py`), live on Ollama 0.40.6, one at a time with nothing else
+loaded; the three from slice 6c replayed with identical numbers. Prompts unchanged (`extract-page/4`, `agent/1`).
+Wall time: gemma4:12b-it-qat 32 min, granite4.1:8b 32 min, qwen3.5:4b 23 min, qwen3.5:2b 9 min.
+
+| Model | Header avg / lowest field | Line F1 | Agent | Hold reason right | Page p50 / p95 | Invoice p50 / p95 | Agent p95 | Tokens/s | Invoices/h | Memory |
+|---|---|---|---|---|---|---|---|---|---|---|
+| gemma4:12b (6c, replayed) | 100% / 100% | 99.3% | 15/15 | 100% | 34 / 42 s | 39 / 98 s | 66 s | 14.4 | 73 | 8.6 GB |
+| gemma4:12b-it-qat | 100% / 100% | 99.3% | 15/15 | 100% | 27 / 39 s | 32 / 75 s | 37 s | 18.3 | 90 | 7.9 GB |
+| qwen3.5:4b-q4_K_M | 99.8% / 97.5% | 97.8% | 14/15 | 87.5% | 12 / 46 s | 14 / 53 s | 11 s | 28.9 | 150 | 3.9 GB |
+| granite4.1:8b | 99.0% / 95.0% | 96.4% | 13/15 | 62.5% | 16 / 20 s | 19 / 48 s | 32 s | 20.8 | 149 | 6.6 GB |
+| qwen3.5:2b-q4_K_M | 95.7% / 70.0% | 83.3% | 14/15 | 50.0% | 6 / 7 s | 7 / 25 s | 14 s | 75.9 | 346 | 2.3 GB |
+
+What it shows (details and recommendation in [evals/SWEEP.md](../evals/SWEEP.md)):
+
+- **The QAT build reads and acts exactly like gemma4:12b** on these 40 invoices and 15 scenarios, 23% faster and
+  0.7 GB smaller. The default stays gemma4:12b until the QAT build passes the held-out test split.
+- **qwen3.5:4b passes every gate at half the memory** and twice gemma's throughput; it shares qwen3.5:9b's agent
+  miss (a credit memo where nothing was received).
+- **qwen3.5:2b misses three gates**: PO number 70%, line F1 83.3%.
+- **Memory** for all seven was remeasured on a fresh load; gemma4:12b's 8.7 GB is now 8.6 GB and qwen3.5:9b's 6.6 GB
+  is now 7.0 GB (Ollama 0.40.6 here; the cause of the change wasn't investigated).

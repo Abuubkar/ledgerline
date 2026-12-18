@@ -78,6 +78,14 @@ archived first.
   which don't touch the text layer, so our generated stamp is harsher than most real PDFs.
 - **Found:** slice 6b/6c, 2026-11-01.
 
+### Try gemma4:12b-it-qat as the default
+
+- **What:** the QAT build matched gemma4:12b on every dev-split number in slice 10, at 90 instead of 73 invoices/h and
+  7.9 instead of 8.6 GB (evals/SWEEP.md).
+- **Fix:** run the held-out test split on it (`LLM_MODEL=gemma4:12b-it-qat make eval-test`); if it passes the gates,
+  set it as `llm_model`, rerecord with `make eval LIVE=1`, and write an ADR superseding 0001.
+- **Cost:** ~20 min of model time for the test split, ~35 min to rerecord. **Found:** slice 10, 2026-12-18.
+
 ## Observability
 
 ### Langfuse as a second destination for the model and agent spans
@@ -103,6 +111,13 @@ archived first.
 - **Why it waits:** there's no on-call channel for a local portfolio stack. Found: slice 8b, 2026-11-01.
 
 ## Housekeeping
+
+### The sweep accepts an impossible memory reading
+
+- **What:** `evals/sweep.py` once recorded 0.0 GB for granite4.1:8b (slice 10): it read the server process before
+  the weights were loaded.
+- **Fix:** treat a reading under the model's download size as failed and retry once, else record nothing.
+- **Cost:** a few lines in `loaded_memory_gb`. **Found:** slice 10, 2026-12-18.
 
 ### Purge old idempotency keys
 

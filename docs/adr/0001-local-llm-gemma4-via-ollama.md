@@ -9,6 +9,11 @@ date: 2026-10-30
 > since measured it: every gate passed (100% header fields, 99.3% line items, 15/15 agent actions on dev; 99.5%,
 > 97.1% and 10/10 held out). The newer small model was tested too: qwen3.5:9b-q4_K_M in the model sweep (ADR 0017,
 > evals/SWEEP.md). gemma4:12b stays the default.
+>
+> **Update, 2026-12-18:** Slice 10 swept four newer models (evals/SWEEP.md). gemma4:12b-it-qat, the same model in
+> Google's quantization-aware Q4_0 build, matched gemma4:12b on every dev-split number at 23% more invoices per
+> hour and 0.7 GB less memory. gemma4:12b stays the default until the QAT build passes the held-out test split;
+> switching would then be a settings change, recorded in a new ADR that supersedes this one.
 
 Invoice extraction (and later the exception agent and scanned pages) uses `gemma4:12b` served by Ollama on
 the developer's Mac, called through the official `ollama` Python client with a JSON schema in `format`,
