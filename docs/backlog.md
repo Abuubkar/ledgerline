@@ -11,6 +11,8 @@ archived first.
 
 - **What:** US invoices print `$`, never "USD". Ledgerline reads no currency, can't convert any amount, and sends the
   invoice to `exception` with the total and line amounts empty. On the real set this emptied the total on 14 of 23 invoices (a 15th timed out).
+  With gemma4:12b-it-qat (the default since ADR 0025) it's 19 of 23: gemma4:12b had guessed `USD` from `$` on 5 of
+  them. **Next slice.**
 - **Fix:** keep the model copying what's printed, but when the currency is missing and the invoice cites a PO (or
   the vendor master has one), take the currency from there before converting amounts. Never guess from the
   symbol alone (`$` is also CAD, AUD...).
@@ -77,14 +79,6 @@ archived first.
 - **Why it waits:** the user chose to leave it (2026-11-01). Real stamps are usually scanned images or annotations,
   which don't touch the text layer, so our generated stamp is harsher than most real PDFs.
 - **Found:** slice 6b/6c, 2026-11-01.
-
-### Try gemma4:12b-it-qat as the default
-
-- **What:** the QAT build matched gemma4:12b on every dev-split number in slice 10, at 90 instead of 73 invoices/h and
-  7.9 instead of 8.6 GB (evals/SWEEP.md).
-- **Fix:** run the held-out test split on it (`LLM_MODEL=gemma4:12b-it-qat make eval-test`); if it passes the gates,
-  set it as `llm_model`, rerecord with `make eval LIVE=1`, and write an ADR superseding 0001.
-- **Cost:** ~20 min of model time for the test split, ~35 min to rerecord. **Found:** slice 10, 2026-12-18.
 
 ## Observability
 

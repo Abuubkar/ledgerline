@@ -341,3 +341,19 @@ Every number is identical. Committed as is: the files now match what `run.py` wr
 **The agent eval needs Docker** (testcontainers Postgres), even though the models run outside it. Docker Desktop
 was started for the sweep and quit afterwards; it adds about 2 GB to a machine that already holds a 9 GB model.
 
+## Slice 11: default model gemma4:12b-it-qat (2026-12-18)
+
+**Same on the golden set, worse on real invoices.** The QAT build matched or beat gemma4:12b on the golden set
+(both splits) and the scans, then read half as many totals on the real set.
+- *Found by:* comparing the two real-set runs invoice by invoice, not the averages. Five invoices that print only `$`
+  account for all of it: gemma4:12b wrote `USD`, the QAT build left the currency empty, and no amount converts
+  without one.
+- *Did:* switched anyway, with the drop written into ADR 0025, and made "currency from the purchase order" the next
+  slice. The QAT build's behaviour is the one the prompt asks for; the gap is a missing feature, not a misread.
+- *Alternatives:* keep gemma4:12b until the currency fix lands (keeps a slower model for a guess that happens to be
+  right on US invoices); prompt the model to infer a currency from the symbol (wrong for CAD, AUD and others).
+
+**A shell loop ran nothing.** `for args in "--set scans --live" ...; uv run python evals/run.py $args` passed each
+string as one argument in zsh (no word splitting), and `run.py` rejected all three in a second.
+- *Did:* a small function taking `"$@"`. Caught because the run finished far too fast.
+
