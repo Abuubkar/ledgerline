@@ -1,0 +1,296 @@
+{
+  "run": {
+    "set": "golden",
+    "model": "gemma4:12b-it-qat",
+    "extraction_prompt": "extract-page/4+repair-totals/4",
+    "agent_prompt": "agent/1",
+    "split": "dev",
+    "mode": "replayed",
+    "date": "2026-12-18",
+    "extraction_cases": 40,
+    "agent_cases": 15,
+    "concurrency": 1,
+    "recorded": 0,
+    "replayed": 0
+  },
+  "metrics": {
+    "header_macro_accuracy": 1.0,
+    "header_min_field_accuracy": 1.0,
+    "field_accuracy": {
+      "vendor_name": 1.0,
+      "vendor_tax_id": 1.0,
+      "invoice_number": 1.0,
+      "po_number": 1.0,
+      "invoice_date": 1.0,
+      "due_date": 1.0,
+      "currency": 1.0,
+      "subtotal_minor": 1.0,
+      "tax_minor": 1.0,
+      "total_minor": 1.0
+    },
+    "line_precision": 1.0,
+    "line_recall": 0.9856115107913669,
+    "line_f1": 0.9927536231884058,
+    "line_counts": {
+      "correct": 137,
+      "predicted": 137,
+      "gold": 139
+    },
+    "schema_validity": 1.0,
+    "calibration_error": 0.0,
+    "calibration_n": 389,
+    "status_accuracy": 0.975,
+    "statuses": {
+      "exception": 2,
+      "extracted": 38
+    },
+    "non_invoices": [],
+    "extraction_p50_s": 32.464926209,
+    "extraction_p95_s": 74.921949417,
+    "page_p50_s": 26.696164250000002,
+    "page_p95_s": 39.048638583,
+    "output_tokens_per_s": 18.317487359614955,
+    "invoices_per_hour": 89.59550490967322,
+    "agent_action_accuracy": 1.0,
+    "agent_hold_reason_accuracy": 1.0,
+    "agent_evidence_complete": 1.0,
+    "agent_guard_fires": 0,
+    "agent_p95_s": 36.8
+  },
+  "failures": [
+    {
+      "case": "g27",
+      "style": "seikyu",
+      "pages": 2,
+      "status": "exception",
+      "expected_status": "extracted",
+      "fields": {},
+      "lines": [],
+      "line_counts": [
+        8,
+        6
+      ],
+      "error": null
+    }
+  ],
+  "agent": [
+    {
+      "id": "a04-price-gbp",
+      "gold": "credit_memo_request",
+      "got": "credit_memo_request",
+      "correct": true,
+      "evidence": true,
+      "tools": [
+        "get_po",
+        "get_receipts",
+        "compute_variance",
+        "draft_credit_memo_request"
+      ],
+      "guard_fires": 0,
+      "stop": "proposed",
+      "model_s": 19.9
+    },
+    {
+      "id": "a05-price-two-lines",
+      "gold": "credit_memo_request",
+      "got": "credit_memo_request",
+      "correct": true,
+      "evidence": true,
+      "tools": [
+        "get_po",
+        "get_receipts",
+        "compute_variance",
+        "draft_credit_memo_request"
+      ],
+      "guard_fires": 0,
+      "stop": "proposed",
+      "model_s": 20.1
+    },
+    {
+      "id": "a06-short-one",
+      "gold": "credit_memo_request",
+      "got": "credit_memo_request",
+      "correct": true,
+      "evidence": true,
+      "tools": [
+        "get_receipts",
+        "compute_variance",
+        "draft_credit_memo_request"
+      ],
+      "guard_fires": 0,
+      "stop": "proposed",
+      "model_s": 30.2
+    },
+    {
+      "id": "a07-short-usd",
+      "gold": "credit_memo_request",
+      "got": "credit_memo_request",
+      "correct": true,
+      "evidence": true,
+      "tools": [
+        "get_receipts",
+        "compute_variance",
+        "draft_credit_memo_request"
+      ],
+      "guard_fires": 0,
+      "stop": "proposed",
+      "model_s": 15.1
+    },
+    {
+      "id": "a10-short-and-price",
+      "gold": "credit_memo_request",
+      "got": "credit_memo_request",
+      "correct": true,
+      "evidence": true,
+      "tools": [
+        "get_po",
+        "get_receipts",
+        "compute_variance",
+        "draft_credit_memo_request"
+      ],
+      "guard_fires": 0,
+      "stop": "proposed",
+      "model_s": 19.1
+    },
+    {
+      "id": "a11-short-and-price-usd",
+      "gold": "credit_memo_request",
+      "got": "credit_memo_request",
+      "correct": true,
+      "evidence": true,
+      "tools": [
+        "get_receipts",
+        "compute_variance",
+        "draft_credit_memo_request"
+      ],
+      "guard_fires": 0,
+      "stop": "proposed",
+      "model_s": 36.8
+    },
+    {
+      "id": "a13-not-received-gbp",
+      "gold": "hold (short_shipment)",
+      "got": "hold (short_shipment)",
+      "correct": true,
+      "evidence": true,
+      "tools": [
+        "get_receipts",
+        "propose_hold"
+      ],
+      "guard_fires": 0,
+      "stop": "proposed",
+      "model_s": 8.0
+    },
+    {
+      "id": "a14-duplicate",
+      "gold": "hold (duplicate)",
+      "got": "hold (duplicate)",
+      "correct": true,
+      "evidence": true,
+      "tools": [
+        "get_vendor_history",
+        "propose_hold"
+      ],
+      "guard_fires": 0,
+      "stop": "proposed",
+      "model_s": 9.4
+    },
+    {
+      "id": "a15-duplicate",
+      "gold": "hold (duplicate)",
+      "got": "hold (duplicate)",
+      "correct": true,
+      "evidence": true,
+      "tools": [
+        "get_vendor_history",
+        "propose_hold"
+      ],
+      "guard_fires": 0,
+      "stop": "proposed",
+      "model_s": 9.6
+    },
+    {
+      "id": "a17-po-not-found",
+      "gold": "hold (missing_po)",
+      "got": "hold (missing_po)",
+      "correct": true,
+      "evidence": true,
+      "tools": [
+        "get_po",
+        "propose_hold"
+      ],
+      "guard_fires": 0,
+      "stop": "proposed",
+      "model_s": 7.5
+    },
+    {
+      "id": "a18-po-not-found",
+      "gold": "hold (missing_po)",
+      "got": "hold (missing_po)",
+      "correct": true,
+      "evidence": true,
+      "tools": [
+        "get_po",
+        "propose_hold"
+      ],
+      "guard_fires": 0,
+      "stop": "proposed",
+      "model_s": 7.3
+    },
+    {
+      "id": "a20-tax-mismatch",
+      "gold": "hold (tax_mismatch)",
+      "got": "hold (tax_mismatch)",
+      "correct": true,
+      "evidence": true,
+      "tools": [
+        "propose_hold"
+      ],
+      "guard_fires": 0,
+      "stop": "proposed",
+      "model_s": 5.9
+    },
+    {
+      "id": "a22-tax-mismatch",
+      "gold": "hold (tax_mismatch)",
+      "got": "hold (tax_mismatch)",
+      "correct": true,
+      "evidence": true,
+      "tools": [
+        "propose_hold"
+      ],
+      "guard_fires": 0,
+      "stop": "proposed",
+      "model_s": 5.9
+    },
+    {
+      "id": "a24-vendor-mismatch",
+      "gold": "hold (other)",
+      "got": "hold (other)",
+      "correct": true,
+      "evidence": true,
+      "tools": [
+        "get_po",
+        "propose_hold"
+      ],
+      "guard_fires": 0,
+      "stop": "proposed",
+      "model_s": 8.2
+    },
+    {
+      "id": "a25-over-po-quantity",
+      "gold": "credit_memo_request",
+      "got": "credit_memo_request",
+      "correct": true,
+      "evidence": true,
+      "tools": [
+        "get_receipts",
+        "compute_variance",
+        "draft_credit_memo_request"
+      ],
+      "guard_fires": 0,
+      "stop": "proposed",
+      "model_s": 12.6
+    }
+  ]
+}
