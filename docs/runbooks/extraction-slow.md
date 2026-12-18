@@ -5,7 +5,7 @@
 
 ## Check
 1. The model is almost all of it (99.5% of an extraction in the slice 8a trace). Dashboard: "Model call duration" and
-   "Output tokens per second". gemma4:12b-it-qat normally does 18–20 tokens/s and 24–27 s per page on the reference Mac.
+   "Output tokens per second". gemma4:12b normally does 14–15 tokens/s and 33–35 s per page on the reference Mac.
 2. Slow per token: the machine is busy or swapping (memory pressure with gemma's 7.9 GB); `ollama ps`, Activity Monitor.
 3. Normal per token but more of them: longer invoices (more pages) or more repair calls. Open an exemplar on the
    extraction panel to see that invoice's trace: one `chat` span per page, plus one if a repair ran.

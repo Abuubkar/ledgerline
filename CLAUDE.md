@@ -16,7 +16,7 @@ Accounts-payable automation: invoice PDFs in, structured and matched invoices ou
 docker compose up -d --wait          # Postgres :5434, RabbitMQ :5672/:15672, Redis :6379, SeaweedFS :8333,
                                      # plus the worker and outbox relay containers
 uv run alembic upgrade head
-ollama pull gemma4:12b-it-qat        # once (ADR 0025); Ollama runs natively on the Mac, not in Docker
+ollama pull gemma4:12b               # once (ADR 0026); Ollama runs natively on the Mac, not in Docker
 uv run uvicorn ledgerline_api.main:app --port 8000
 uv run python scripts/make_invoice.py    # writes samples/*.pdf + gold *.json
 uv run python scripts/check_samples.py   # uploads them and compares with gold

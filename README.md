@@ -36,32 +36,32 @@ received and the variance, and proposes a £283.10 credit. A person decides.*
 
 ## Results
 
-Measured on an Apple M1 Pro laptop with 16 GB, with `gemma4:12b-it-qat` running locally through Ollama. Where two numbers
+Measured on an Apple M1 Pro laptop with 16 GB, with `gemma4:12b` running locally through Ollama. Where two numbers
 are given, the first is the 40-invoice dev set and the second the 20 held-out invoices.
 
 | | Result | Target | Where |
 |---|---|---|---|
-| Header fields read correctly | **100% / 100%** | ≥ 97% | [dev](evals/REPORT.md), [held out](evals/test-split/REPORT.md) |
-| Worst single header field | **100% / 100%** | ≥ 93% | [dev](evals/REPORT.md), [held out](evals/test-split/REPORT.md) |
-| Line items (F1) | **99.3% / 100%** | ≥ 95% | [dev](evals/REPORT.md), [held out](evals/test-split/REPORT.md) |
+| Header fields read correctly | **100% / 99.5%** | ≥ 97% | [dev](evals/REPORT.md), [held out](evals/test-split/REPORT.md) |
+| Worst single header field | **100% / 95.0%** | ≥ 93% | [dev](evals/REPORT.md), [held out](evals/test-split/REPORT.md) |
+| Line items (F1) | **99.3% / 97.1%** | ≥ 95% | [dev](evals/REPORT.md), [held out](evals/test-split/REPORT.md) |
 | Answers in the required JSON shape | **100% / 100%** | ≥ 98% | [dev](evals/REPORT.md), [held out](evals/test-split/REPORT.md) |
-| Fields the model was sure of but got wrong | **0.0% / 0.0%** | ≤ 2% | [dev](evals/REPORT.md), [held out](evals/test-split/REPORT.md) |
+| Fields the model was sure of but got wrong | **0.0% / 0.5%** | ≤ 2% | [dev](evals/REPORT.md), [held out](evals/test-split/REPORT.md) |
 | Agent picks the right action | **15/15 / 10/10** | ≥ 85% | [dev](evals/REPORT.md), [held out](evals/test-split/REPORT.md) |
 | Chaos: 203 uploads, model failing 15% of calls, a worker killed | **0 lost**, 3/3 corrupt files dead-lettered | 0 lost | [chaos run](docs/metrics.md#slice-3a-chaos-test-stub-model) |
-| Speed | ~27 s of model time per page, ~90 invoices an hour | reported | [metrics](docs/metrics.md#latest-eval-results-per-model) |
+| Speed | ~34 s of model time per page, ~73 invoices an hour | reported | [metrics](docs/metrics.md#latest-eval-results-per-model) |
 
 Where it falls short. Scanned and real invoices are measured, not gated; the golden set's gate is shown for
 comparison:
 
 | | Result | Gate | Where |
 |---|---|---|---|
-| Scans: header fields | 97.5% | ≥ 97% | [scans report](evals/scans/REPORT.md) |
-| Scans: VAT IDs and due dates (one misread each) | 87.5% | ≥ 93% | [scans report](evals/scans/REPORT.md) |
-| Scans: line items (F1) | 100% | ≥ 95% | [scans report](evals/scans/REPORT.md) |
-| Scans: fields the model was sure of but got wrong | 2.6% | ≤ 2% | [scans report](evals/scans/REPORT.md) |
-| Real invoices: invoice number and date | 91.3% / 95.7% | ≥ 97% | [real report](evals/real/REPORT.md) |
-| Real invoices: total (US invoices print only `$`) | 17.4% | ≥ 97% | [real report](evals/real/REPORT.md) |
-| Real invoices: line items (F1) | 26.2% | ≥ 95% | [real report](evals/real/REPORT.md) |
+| Scans: header fields | 91.2% | ≥ 97% | [scans report](evals/scans/REPORT.md) |
+| Scans: VAT IDs (a digit misread) | 50% | ≥ 93% | [scans report](evals/scans/REPORT.md) |
+| Scans: line items (F1) | 81.0% | ≥ 95% | [scans report](evals/scans/REPORT.md) |
+| Scans: fields the model was sure of but got wrong | 8.9% | ≤ 2% | [scans report](evals/scans/REPORT.md) |
+| Real invoices: invoice number and date | 91.3% | ≥ 97% | [real report](evals/real/REPORT.md) |
+| Real invoices: total (US invoices print only `$`) | 34.8% | ≥ 97% | [real report](evals/real/REPORT.md) |
+| Real invoices: line items (F1) | 37.0% | ≥ 95% | [real report](evals/real/REPORT.md) |
 
 The same eval compared seven models ([evals/SWEEP.md](evals/SWEEP.md)) and caught two real problems: a JSON schema
 that silently blanked one model family's amounts, and prompt rules that let models add up subtotals they should
@@ -91,7 +91,7 @@ access. This runs the published images, no build needed:
 
 ```bash
 git clone https://github.com/Abuubkar/ledgerline && cd ledgerline
-ollama pull gemma4:12b-it-qat         # 7.2 GB, once
+ollama pull gemma4:12b                # 7.6 GB, once
 docker compose -f docker-compose.yml -f docker-compose.release.yml up -d --wait
 ```
 
@@ -247,7 +247,7 @@ replayed under `/v1/admin/dead-letters`. Errors are RFC 9457 problem+json with a
 | Decision | Why | ADR |
 |---|---|---|
 | Money as integer minor units plus a currency | No float ever touches money; anything that would need rounding is rejected | [0003](docs/adr/0003-money-as-integer-minor-units.md) |
-| A local model (`gemma4:12b-it-qat`) through Ollama | Free and private; the best quality of the seven models measured, at 90 invoices an hour | [0001](docs/adr/0001-local-llm-gemma4-via-ollama.md), [0025](docs/adr/0025-default-model-gemma4-qat.md), [sweep](evals/SWEEP.md) |
+| A local model (`gemma4:12b`) through Ollama | Free and private; the best quality of the seven models measured, and the best on real invoices | [0001](docs/adr/0001-local-llm-gemma4-via-ollama.md), [0026](docs/adr/0026-default-model-back-to-gemma4-12b.md), [sweep](evals/SWEEP.md) |
 | Code checks the numbers, the model only copies | One repair call naming the problem; a printed number is never changed to fit | [0010](docs/adr/0010-page-by-page-extraction-and-one-repair.md) |
 | Idempotency keys per the IETF draft | A retried upload returns the stored response instead of a second invoice | [0005](docs/adr/0005-idempotency-keys-per-ietf-draft.md) |
 | The OpenAPI file is the contract | Written first; CI fails if code would break a generated client | [0007](docs/adr/0007-spec-first-contracts-and-graphql.md) |
@@ -305,6 +305,7 @@ Built in thin slices, each one end to end. The destination is in [docs/architect
 | 8b | Metrics, logs in Loki, Grafana dashboard, alerts with runbooks, SLO with burn-rate alerts, tail sampling, release compose | Done |
 | 10 | Second model sweep: four newer models, including gemma4's QAT build and two smaller Qwen3.5s | Done |
 | 11 | Default model gemma4:12b-it-qat after the held-out test split: same quality, 23% faster ([ADR 0025](docs/adr/0025-default-model-gemma4-qat.md)) | Done |
+| 12 | Default back to gemma4:12b: the QAT build halved correct totals on real invoices ([ADR 0026](docs/adr/0026-default-model-back-to-gemma4-12b.md)) | Done |
 
 ## Limitations
 

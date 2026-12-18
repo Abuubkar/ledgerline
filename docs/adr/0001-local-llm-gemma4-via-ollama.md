@@ -18,6 +18,8 @@ date: 2026-10-30
 > **Superseded, 2026-12-18:** the QAT build passed the held-out test split (100% header fields, 100% line items,
 > 10/10 agent actions) and is the default from slice 11: [ADR 0025](0025-default-model-gemma4-qat.md). The rest of
 > this ADR (Ollama on the host, schema in `format`, `think: false`) still holds.
+>
+> **Update, 2026-12-19:** gemma4:12b is the default again ([ADR 0026](0026-default-model-back-to-gemma4-12b.md)).
 
 Invoice extraction (and later the exception agent and scanned pages) uses `gemma4:12b` served by Ollama on
 the developer's Mac, called through the official `ollama` Python client with a JSON schema in `format`,
