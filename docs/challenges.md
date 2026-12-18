@@ -319,3 +319,25 @@ eval skipped the gate check, but the report still printed the gate table with "p
   Last / Max legend. The stub takes `TOKENS_PER_S` to answer at a plausible speed and report matching durations,
   sleeps without blocking, and answers `/api/version` (so "Ollama up" means the stub is up). The screenshot is a
   15-minute run of uneven traffic against the stub, labelled `stub` on every model panel.
+
+## Slice 10: second model sweep (2026-12-18)
+
+**One memory reading came back as 0.0 GB** (granite4.1:8b). The sweep reads the model server's resident size right
+after a one-token call; that time it read the process before the weights were in. A manual load read 6.7 GB.
+- *Did:* remeasured all seven models with `evals/sweep.py --memory` (a fresh load each), so the column is one
+  consistent pass. Making the sweep reject an impossible reading is in the backlog.
+- *Alternatives:* edit the one number by hand (not reproducible), `/api/ps` (wrong for gemma4, see slice 6b).
+
+**The QAT build looped in a quick JSON test but not here.** In a short test outside Ledgerline, with a schema that
+allowed amounts only as numbers, gemma4:12b-it-qat wrote a total as `3400.` followed by zeros until Ollama aborted
+("token repeat limit reached"), every time. In Ledgerline it never did: 40 invoices, 100% schema-valid first try.
+Probably because Ledgerline's schema also accepts amounts as strings (ADR 0016), which gemma writes; not verified.
+- *Did:* recorded it; any future schema that forces numbers needs this model retested.
+
+**Replays rewrote the older models' reports.** Replaying gemma4:12b, qwen2.5:7b and qwen3.5:9b regenerated their
+`REPORT.md` and `results.json` with today's date and two fields `run.py` gained after slice 6c (`set`, `statuses`).
+Every number is identical. Committed as is: the files now match what `run.py` writes today.
+
+**The agent eval needs Docker** (testcontainers Postgres), even though the models run outside it. Docker Desktop
+was started for the sweep and quit afterwards; it adds about 2 GB to a machine that already holds a 9 GB model.
+
