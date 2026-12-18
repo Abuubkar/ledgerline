@@ -1,0 +1,16 @@
+{
+ "model": "gemma4:12b-it-qat",
+ "created_at": "2026-12-18T19:30:16.947904Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 85884866875,
+ "load_duration": 13256500,
+ "prompt_eval_count": 1799,
+ "prompt_eval_duration": 13235546000,
+ "eval_count": 1391,
+ "eval_duration": 69970796000,
+ "message": {
+  "role": "assistant",
+  "content": "{\"vendor_name\": \"Sinclair Broadcast Group Inc\", \"vendor_tax_id\": null, \"invoice_number\": \"7325760\", \"po_number\": null, \"invoice_date\": \"2020-03-29\", \"due_date\": null, \"currency\": null, \"subtotal\": null, \"tax\": null, \"total\": 586.50, \"field_confidence\": {\"vendor_name\": 1.0, \"vendor_tax_id\": 0.0, \"invoice_number\": 1.0, \"po_number\": 0.0, \"invoice_date\": 1.0, \"due_date\": 0.0, \"currency\": 0.0, \"subtotal\": 0.0, \"tax\": 0.0, \"total\": 1.0}, \"line_items\": [{\"description\": \"1.0 News 7:00:00AM- 7:30:00ADMay,W-1 03/25/20 7:20AM (We) 00:30 News-Fox 11s Eyewitness News JJWVG0323H This Morning\", \"quantity\": 0.5, \"unit_price\": 35.00, \"amount\": 35.00}, {\"description\": \"2.0 News 7:00:00AM- 7:30:00ADMay,Th-2 03/26/20 7:09AM (Th) 00:30 News-Fox 11s Eyewitness News JJWVG0323H This Morning\", \"quantity\": 0.5, \"unit_price\": 35.00, \"amount\": 35.00}, {\"description\": \"2.0 News 7:00:00AM- 7:30:00ADMay,Th-2 03/26/20 7:25AM (Th) 00:30 News-Fox 11s Eyewitness News JJWVG0323H This Morning\", \"quantity\": 0.5, \"unit_price\": 35.00, \"amount\": 35.00}, {\"description\": \"3.0 News 7:00:00AM- 7:30:00ADMay,F-2 03/27/20 7:09AM (Fr) 00:30 News-Fox 11s Eyewitness News JJWVG0323H This Morning\", \"quantity\": 0.5, \"unit_price\": 35.00, \"amount\": 35.00}, {\"description\": \"3.0 News 7:00:00AM- 7:30:00ADMay,F-2 03/27/20 7:29AM (Fr) 00:30 News-Fox 11s Eyewitness News JJWVG0323H This Morning\", \"quantity\": 0.5, \"unit_price\": 35.00, \"amount\": 35.00}, {\"description\": \"6.0 News 7:30:00AM- 8:00:00ADMay,W-1 03/25/20 7:48AM (We) 00:30 News-Fox 11s Eyewitness News JJWVG0323H This Morning\", \"quantity\": 0.5, \"unit_price\": 35.00, \"amount\": 35.00}, {\"description\": \"7.0 News 7:30:00AM- 8:00:00ADMay,Th-1 03/26/20 7:46AM (Th) 00:30 News-Fox 11s Eyewitness News JJWVG0323H This Morning\", \"quantity\": 0.5, \"unit_price\": 35.00, \"amount\": 35.00}, {\"description\": \"8.0 News 7:30:00AM- 8:00:00ADMay,F-1 03/27/20 7:58AM (Fr) 00:30 News-Fox 11s Eyewitness News JJWVG0323H This Morning\", \"quantity\": 0.5, \"unit_price\": 35.00, \"amount\": 35.00}, {\"description\": \"13.0 News 10:00:00PM-10:30:00PDMay,W-1 03/25/20 10:13PM (We) 00:30 News-Ten Oclock News JJWVG0323H\", \"quantity\": 0.5, \"unit_price\": 200.00, \"amount\": 200.00}, {\"description\": \"15.0 News 10:30:00PM-11:00:00PDMay,Th-1 03/26/20 10:31PM (Th) 00:30 News-Ten Oclock News JJWVG0323H\", \"quantity\": 0.5, \"unit_price\": 200.00, \"amount\": 200.00}, {\"description\": \"16.0 News 6:00:00AM- 7:00:00ADMay,Th-1 03/26/20 6:13AM (Th) 00:30 News-Simulcast of WCHS JJWVG0323H News-Eyewitness News This Morning 6am\", \"quantity\": 0.5, \"unit_price\": 10.00, \"amount\": 10.00}]}"
+ }
+}

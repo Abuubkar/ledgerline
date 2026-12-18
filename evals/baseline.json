@@ -3,5 +3,5 @@
   "line_f1": 0.9927536231884058,
   "schema_validity": 1.0,
   "agent_action_accuracy": 1.0,
-  "model": "gemma4:12b"
+  "model": "gemma4:12b-it-qat"
 }

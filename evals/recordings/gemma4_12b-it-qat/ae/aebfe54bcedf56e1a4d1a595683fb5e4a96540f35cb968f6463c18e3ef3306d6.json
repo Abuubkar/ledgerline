@@ -1,0 +1,16 @@
+{
+ "model": "gemma4:12b-it-qat",
+ "created_at": "2026-12-18T18:11:01.442655Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 23736424250,
+ "load_duration": 2062000,
+ "prompt_eval_count": 1041,
+ "prompt_eval_duration": 7048835000,
+ "eval_count": 301,
+ "eval_duration": 14892746000,
+ "message": {
+  "role": "assistant",
+  "content": "{\"vendor_name\": \"Kawasemi Electronics K.K.\", \"vendor_tax_id\": \"T9876543210987\", \"invoice_number\": \"SK-2026-1231\", \"po_number\": null, \"invoice_date\": \"2026-01-04\", \"due_date\": \"2026-02-04\", \"currency\": \"JPY\", \"subtotal\": 184080.0, \"tax\": 18408.0, \"total\": 202988.0, \"field_confidence\": {\"vendor_name\": 1.0, \"vendor_tax_id\": 1.0, \"invoice_number\": 1.0, \"po_number\": 1.0, \"invoice_date\": 1.0, \"due_date\": 1.0, \"currency\": 1.0, \"subtotal\": 1.0, \"tax\": 1.0, \"total\": 1.0}, \"line_items\": [{\"description\": \"Cable ties, pack of 1000\", \"quantity\": 39, \"unit_price\": 4720.0, \"amount\": 184080.0, \"page\": 1}]}"
+ }
+}

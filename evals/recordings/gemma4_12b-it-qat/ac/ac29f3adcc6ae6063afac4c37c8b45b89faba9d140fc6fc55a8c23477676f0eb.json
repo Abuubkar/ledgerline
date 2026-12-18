@@ -1,0 +1,16 @@
+{
+ "model": "gemma4:12b-it-qat",
+ "created_at": "2026-12-18T19:33:37.762321Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 100194159708,
+ "load_duration": 1640125,
+ "prompt_eval_count": 1930,
+ "prompt_eval_duration": 13906894000,
+ "eval_count": 1606,
+ "eval_duration": 82081130000,
+ "message": {
+  "role": "assistant",
+  "content": "{\"vendor_name\": \"Sinclair Broadcast Group Inc\", \"vendor_tax_id\": null, \"invoice_number\": \"7301943\", \"po_number\": null, \"invoice_date\": \"2020-03-01\", \"due_date\": null, \"currency\": null, \"subtotal\": null, \"tax\": null, \"total\": 4398.75, \"field_confidence\": {\"vendor_name\": 0.9, \"vendor_tax_id\": 0.0, \"invoice_number\": 0.9, \"po_number\": 0.0, \"invoice_date\": 0.9, \"due_date\": 0.0, \"currency\": 0.0, \"subtotal\": 0.0, \"tax\": 0.0, \"total\": 0.9}, \"line_items\": [{\"description\": \"1.0 SPOT By Orbit-[P]Family FeuDda(y,Tu-1,W-1,Th-1,F-1 02/25/20 4:22PM (Tu) 00:30 CFGAAL11H\", \"quantity\": 1.0, \"unit_price\": 325.0, \"amount\": 325.0}, {\"description\": \"1.0 SPOT By Orbit-[P]Family FeuDda(y,Tu-1,W-1,Th-1,F-1 02/26/20 4:45PM (We) 00:30 CFGAAL11H Duplicate\", \"quantity\": 1.0, \"unit_price\": 325.0, \"amount\": 325.0}, {\"description\": \"1.0 SPOT By Orbit-[P]Family FeuDda(y,Tu-1,W-1,Th-1,F-1 02/27/20 4:21PM (Th) 00:30 CFGAAL11H\", \"quantity\": 1.0, \"unit_price\": 325.0, \"amount\": 325.0}, {\"description\": \"1.0 SPOT By Orbit-[P]Family FeuDda(y,Tu-1,W-1,Th-1,F-1 02/28/20 4:16PM (Fr) 00:30 CFGAAL11H\", \"quantity\": 1.0, \"unit_price\": 325.0, \"amount\": 325.0}, {\"description\": \"3.0 SPOT 2257415-News-NBC 15D aNye,Twu-1,W-1,Th-1,F-1 02/25/20 5:20PM (Tu) 00:30 CFGAAL11H\", \"quantity\": 3.0, \"unit_price\": 450.0, \"amount\": 450.0}, {\"description\": \"3.0 SPOT 2257415-News-NBC 15D aNye,Twu-1,W-1,Th-1,F-1 02/26/20 5:24PM (We) 00:30 CFGAAL11H\", \"quantity\": 3.0, \"unit_price\": 450.0, \"amount\": 450.0}, {\"description\": \"3.0 SPOT 2257415-News-NBC 15D aNye,Twu-1,W-1,Th-1,F-1 02/27/20 5:22PM (Th) 00:30 CFGAAL11H\", \"quantity\": 3.0, \"unit_price\": 450.0, \"amount\": 450.0}, {\"description\": \"3.0 SPOT 2257415-News-NBC 15D aNye,Twu-1,W-1,Th-1,F-1 02/28/20 5:22PM (Fr) 00:30 CFGAAL11H\", \"quantity\": 3.0, \"unit_price\": 450.0, \"amount\": 450.0}, {\"description\": \"5.0 SPOT 2257416-News-NBC 15D aNye,Twu-1,W-1,Th-1,F-1 02/25/20 6:14PM (Tu) 00:30 CFGAAL11H\", \"quantity\": 5.0, \"unit_price\": 450.0, \"amount\": 450.0}, {\"description\": \"5.0 SPOT 2257416-News-NBC 15D aNye,Twu-1,W-1,Th-1,F-1 02/26/20 6:27PM (We) 00:30 CFGAAL11H\", \"quantity\": 5.0, \"unit_price\": 450.0, \"amount\": 450.0}, {\"description\": \"5.0 SPOT 2257416-News-NBC 15D aNye,Twu-1,W-1,Th-1,F-1 02/27/20 6:23PM (Th) 00:30 CFGAAL11H\", \"quantity\": 5.0, \"unit_price\": 450.0, \"amount\": 450.0}, {\"description\": \"5.0 SPOT 2257416-News-NBC 15D aNye,Twu-1,W-1,Th-1,F-1 02/28/20 6:22PM (Fr) 00:30 CFGAAL11H\", \"quantity\": 5.0, \"unit_price\": 450.0, \"amount\": 450.0}, {\"description\": \"8.0 SPOT 2257404-News-NBC 15P eNr ewweek (1),Su 03/01/20 5:28PM (Su) 00:30 CFGAAL11H\", \"quantity\": 8.0, \"unit_price\": 225.0, \"amount\": 225.0}, {\"description\": \"9.0 SPOT 2637439-Ready Set RePnero vweek (1),Su 03/01/20 11:15PM (Su) 00:30 CFGAAL11H\", \"quantity\": 9.0, \"unit_price\": 50.0, \"amount\": 50.0}]}"
+ }
+}

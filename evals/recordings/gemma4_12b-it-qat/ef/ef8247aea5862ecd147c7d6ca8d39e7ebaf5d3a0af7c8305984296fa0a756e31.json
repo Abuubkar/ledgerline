@@ -1,0 +1,28 @@
+{
+ "model": "gemma4:12b-it-qat",
+ "created_at": "2026-12-18T18:19:33.445437Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 2302699459,
+ "load_duration": 9163334,
+ "prompt_eval_count": 1247,
+ "prompt_eval_duration": 995602000,
+ "eval_count": 24,
+ "eval_duration": 1194305000,
+ "message": {
+  "role": "assistant",
+  "content": "",
+  "tool_calls": [
+   {
+    "function": {
+     "name": "compute_variance",
+     "arguments": {
+      "lines": [
+       "page 1 line 1"
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

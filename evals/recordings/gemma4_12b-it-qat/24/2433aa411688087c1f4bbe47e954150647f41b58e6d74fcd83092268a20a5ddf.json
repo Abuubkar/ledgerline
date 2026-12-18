@@ -1,0 +1,16 @@
+{
+ "model": "gemma4:12b-it-qat",
+ "created_at": "2026-12-18T18:25:26.397251Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 22267363500,
+ "load_duration": 2213583,
+ "prompt_eval_count": 1407,
+ "prompt_eval_duration": 7841952000,
+ "eval_count": 278,
+ "eval_duration": 14029151000,
+ "message": {
+  "role": "assistant",
+  "content": "{\"vendor_name\": \"Pacific Rim Packaging Inc.\", \"vendor_tax_id\": \"91-2846573\", \"invoice_number\": \"PR-2026-1077\", \"po_number\": \"4500100011\", \"invoice_date\": \"2026-09-20\", \"due_date\": \"2026-10-20\", \"currency\": \"USD\", \"subtotal\": null, \"tax\": null, \"total\": 652.80, \"field_confidence\": {\"vendor_name\": 1.0, \"vendor_tax_id\": 1.0, \"invoice_number\": 1.0, \"po_number\": 1.0, \"invoice_date\": 1.0, \"due_date\": 1.0, \"currency\": 1.0, \"subtotal\": 1.0, \"tax\": 1.0, \"total\": 1.0}, \"line_items\": [{\"description\": \"LED panel light 60x60\", \"quantity\": 32, \"unit_price\": 20.40, \"amount\": 652.80}]}"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gemma4:12b-it-qat",
+ "created_at": "2026-12-18T18:33:27.192574Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 36253539167,
+ "load_duration": 1475375,
+ "prompt_eval_count": 1439,
+ "prompt_eval_duration": 10049758000,
+ "eval_count": 512,
+ "eval_duration": 26027457000,
+ "message": {
+  "role": "assistant",
+  "content": "{\n  \"vendor_name\": \"WXXA\",\n  \"vendor_tax_id\": null,\n  \"invoice_number\": \"2436316-1\",\n  \"po_number\": \"2436316\",\n  \"invoice_date\": \"2020-03-29\",\n  \"due_date\": null,\n  \"currency\": \"USD\",\n  \"subtotal\": null,\n  \"tax\": null,\n  \"total\": 246.50,\n  \"field_confidence\": {\n    \"vendor_name\": 0.9,\n    \"vendor_tax_id\": 0.0,\n    \"invoice_number\": 0.9,\n    \"po_number\": 0.9,\n    \"invoice_date\": 0.9,\n    \"due_date\": 0.0,\n    \"currency\": 0.8,\n    \"subtotal\": 0.0,\n    \"tax\": 0.0,\n    \"total\": 0.9\n  },\n  \"line_items\": [\n    {\n      \"description\": \"WXXA EM (M-F) 4-9a 03/23/20to03/29/20 1x ----F-- WXXA F 03/27/20 1:00 6:17 AM FWD0120H\",\n      \"quantity\": 1,\n      \"unit_price\": 90.00,\n      \"amount\": 90.00,\n      \"page\": 1\n    },\n    {\n      \"description\": \"WXXA News10 at 6a News10 at 6a 03/23/20to03/29/20 1x ----F-- WXXA F 03/27/20 1:00 6:54 AM FWD0120H\",\n      \"quantity\": 1,\n      \"unit_price\": 200.00,\n      \"amount\": 200.00,\n      \"page\": 1\n    }\n  ]\n}"
+ }
+}

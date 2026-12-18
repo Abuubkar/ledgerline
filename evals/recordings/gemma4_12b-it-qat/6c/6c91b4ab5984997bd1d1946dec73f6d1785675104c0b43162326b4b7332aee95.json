@@ -1,0 +1,16 @@
+{
+ "model": "gemma4:12b-it-qat",
+ "created_at": "2026-12-18T18:26:07.550441Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 20964400375,
+ "load_duration": 1851333,
+ "prompt_eval_count": 1407,
+ "prompt_eval_duration": 7835618000,
+ "eval_count": 252,
+ "eval_duration": 12606615000,
+ "message": {
+  "role": "assistant",
+  "content": "{\"vendor_name\": \"Pacific Rim Packaging Inc.\", \"vendor_tax_id\": null, \"invoice_number\": \"PR-2026-1077\", \"po_number\": null, \"invoice_date\": null, \"due_date\": null, \"currency\": \"USD\", \"subtotal\": 1101.48, \"tax\": 88.11, \"total\": 1189.59, \"field_confidence\": {\"vendor_name\": 1.0, \"vendor_tax_id\": 0.0, \"invoice_number\": 1.0, \"po_number\": 0.0, \"invoice_date\": 0.0, \"due_date\": 0.0, \"currency\": 1.0, \"subtotal\": 1.0, \"tax\": 1.0, \"total\": 1.0}, \"line_items\": [{\"description\": \"Pallet wrap film, 500 m\", \"quantity\": 10, \"unit_price\": 31.80, \"amount\": 318.00}]}"
+ }
+}

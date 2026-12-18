@@ -1,0 +1,26 @@
+{
+ "model": "gemma4:12b-it-qat",
+ "created_at": "2026-12-18T18:18:46.48113Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 12200507833,
+ "load_duration": 2350708,
+ "prompt_eval_count": 1160,
+ "prompt_eval_duration": 5898589000,
+ "eval_count": 26,
+ "eval_duration": 1260727000,
+ "message": {
+  "role": "assistant",
+  "content": "",
+  "tool_calls": [
+   {
+    "function": {
+     "name": "get_po",
+     "arguments": {
+      "po_number": "4500200001"
+     }
+    }
+   }
+  ]
+ }
+}

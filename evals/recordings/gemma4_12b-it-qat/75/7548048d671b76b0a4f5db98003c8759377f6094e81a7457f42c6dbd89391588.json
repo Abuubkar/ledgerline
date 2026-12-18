@@ -1,0 +1,16 @@
+{
+ "model": "gemma4:12b-it-qat",
+ "created_at": "2026-12-18T19:40:50.202974Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 96282462291,
+ "load_duration": 3249083,
+ "prompt_eval_count": 1872,
+ "prompt_eval_duration": 13612092000,
+ "eval_count": 1574,
+ "eval_duration": 79786876000,
+ "message": {
+  "role": "assistant",
+  "content": "{\"vendor_name\": \"WEEK Television Inc\", \"vendor_tax_id\": null, \"invoice_number\": \"1458020\", \"po_number\": null, \"invoice_date\": \"2020-03-29\", \"due_date\": null, \"currency\": null, \"subtotal\": null, \"tax\": 0.00, \"total\": 918.00, \"field_confidence\": {\"vendor_name\": 0.9, \"vendor_tax_id\": 0.0, \"invoice_number\": 0.9, \"po_number\": 0.0, \"invoice_date\": 0.9, \"due_date\": 0.0, \"currency\": 0.0, \"subtotal\": 0.0, \"tax\": 0.9, \"total\": 0.9}, \"line_items\": [{\"description\": \"SPOT 62748-GOOD MORN Day,W-1F-1 03/11/20 08:49 am (We) 00:30 FOCM032030NH\", \"quantity\": 1.0, \"unit_price\": 100.00, \"amount\": 100.00}, {\"description\": \"SPOT 62748-GOOD MORN Day,W-1F-1 03/13/20 08:46 am (Fr) 00:30 FOCM032030NH\", \"quantity\": null, \"unit_price\": 100.00, \"amount\": 100.00}, {\"description\": \"SPOT 62748-GOOD MORN Day,M-1 03/16/20 08:53 am (Mo) 00:30 FOCM032030NH\", \"quantity\": 2.0, \"unit_price\": 100.00, \"amount\": 100.00}, {\"description\": \"SPOT 109805-HOI ABC Go Day,Tu-1Th-1F-1 03/10/20 06:27 am (Tu) 00:30 FOCM032030NH\", \"quantity\": 3.0, \"unit_price\": 100.00, \"amount\": 100.00}, {\"description\": \"SPOT 109805-HOI ABC Go Day,Tu-1Th-1F-1 03/12/20 06:42 am (Th) 00:30 FOCM032030NH\", \"quantity\": null, \"unit_price\": 100.00, \"amount\": 100.00}, {\"description\": \"SPOT 109805-HOI ABC Go Day,Tu-1Th-1F-1 03/13/20 06:56 am (Fr) 00:30 FOCM032030NH\", \"quantity\": null, \"unit_price\": 100.00, \"amount\": 100.00}, {\"description\": \"SPOT 109805-HOI ABC Go Day,M-1 03/16/20 06:50 am (Mo) 00:30 FOCM032030NH\", \"quantity\": 4.0, \"unit_price\": 100.00, \"amount\": 100.00}, {\"description\": \"SPOT 109804-HOI ABC Go Day,Tu-1W-1Th-1F-1 03/10/20 05:58 am (Tu) 00:30 FOCM032030NH\", \"quantity\": 5.0, \"unit_price\": 30.00, \"amount\": 30.00}, {\"description\": \"SPOT 109804-HOI ABC Go Day,Tu-1W-1Th-1F-1 03/11/20 05:13 am (We) 00:30 FOCM032030NH\", \"quantity\": null, \"unit_price\": 30.00, \"amount\": 30.00}, {\"description\": \"SPOT 109804-HOI ABC Go Day,Tu-1W-1Th-1F-1 03/12/20 05:22 am (Th) 00:30 FOCM032030NH\", \"quantity\": null, \"unit_price\": 30.00, \"amount\": 30.00}, {\"description\": \"SPOT 109804-HOI ABC Go Day,Tu-1W-1Th-1F-1 03/13/20 05:41 am (Fr) 00:30 FOCM032030NH\", \"quantity\": null, \"unit_price\": 30.00, \"amount\": 30.00}, {\"description\": \"SPOT 109804-HOI ABC Go Day,M-1 03/16/20 05:51 am (Mo) 00:30 FOCM032030NH\", \"quantity\": 6.0, \"unit_price\": 30.00, \"amount\": 30.00}, {\"description\": \"SPOT 62748-GOOD MORN Day,Tu-1 03/17/20 07:59 am (Tu) 00:30 FOCM032030NH\", \"quantity\": 7.0, \"unit_price\": 100.00, \"amount\": 100.00}, {\"description\": \"SPOT 109805-HOI ABC Go Day,Tu-1 03/17/20 06:23 am (Tu) 00:30 FOCM032030NH\", \"quantity\": 8.0, \"unit_price\": 100.00, \"amount\": 100.00}, {\"description\": \"SPOT 109804-HOI ABC Go Day,Tu-1 03/17/20 05:27 am (Tu) 00:30 FOCM032030NH\", \"quantity\": 9.0, \"unit_price\": 30.00, \"amount\": 30.00}]}"
+ }
+}
