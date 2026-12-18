@@ -46,8 +46,9 @@ Measured on the reference Mac (Apple M1 Pro, 16 GB), Ollama 0.40.6, prompts `ext
   (docs/metrics.md, slice 11). All of it comes from 5 US invoices that print only `$`: gemma4:12b wrote `USD`, a
   guess the prompt doesn't allow (`$` is also CAD, AUD...); this build leaves the currency empty, so the amounts
   can't convert and the invoice goes to `exception`, the safe outcome. The scans got better (header 91.2% → 97.5%,
-  lines 81.0% → 100%). Taking the currency from the purchase order (docs/backlog.md) fixes it for both models and is
-  the next slice; if it doesn't close the gap, revisit this ADR.
+  lines 81.0% → 100%). Taking the currency from the purchase order (docs/backlog.md) would help invoices that cite a
+  known PO, but not this set: these ad invoices cite no PO in the ERP, and vendors carry no currency. The gap stays
+  until a currency source exists for them (see the backlog entry).
 - In a quick test outside Ledgerline, with a schema that forced amounts to be numbers, this build looped on a
   total (`3400.` then zeros) until Ollama aborted. Ledgerline's schema accepts amounts as strings or numbers (ADR
   0016) and it never happened here; a schema change that forces numbers needs this model retested.
