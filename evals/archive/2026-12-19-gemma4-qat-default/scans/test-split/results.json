@@ -1,0 +1,61 @@
+{
+  "run": {
+    "set": "scans",
+    "model": "gemma4:12b-it-qat",
+    "extraction_prompt": "extract-page/4+repair-totals/4",
+    "agent_prompt": "agent/1",
+    "split": "test",
+    "mode": "live",
+    "date": "2026-12-18",
+    "extraction_cases": 4,
+    "agent_cases": 0,
+    "concurrency": 1,
+    "recorded": 4,
+    "replayed": 0
+  },
+  "metrics": {
+    "header_macro_accuracy": 1.0,
+    "header_min_field_accuracy": 1.0,
+    "field_accuracy": {
+      "vendor_name": 1.0,
+      "vendor_tax_id": 1.0,
+      "invoice_number": 1.0,
+      "po_number": 1.0,
+      "invoice_date": 1.0,
+      "due_date": 1.0,
+      "currency": 1.0,
+      "subtotal_minor": 1.0,
+      "tax_minor": 1.0,
+      "total_minor": 1.0
+    },
+    "line_precision": 1.0,
+    "line_recall": 1.0,
+    "line_f1": 1.0,
+    "line_counts": {
+      "correct": 8,
+      "predicted": 8,
+      "gold": 8
+    },
+    "schema_validity": 1.0,
+    "calibration_error": 0.0,
+    "calibration_n": 38,
+    "status_accuracy": 1.0,
+    "statuses": {
+      "extracted": 4
+    },
+    "non_invoices": [],
+    "extraction_p50_s": 25.990583917,
+    "extraction_p95_s": 29.64842275,
+    "page_p50_s": 25.990583917,
+    "page_p95_s": 29.64842275,
+    "output_tokens_per_s": 19.878250053079086,
+    "invoices_per_hour": 133.6024118888778,
+    "agent_action_accuracy": 0,
+    "agent_hold_reason_accuracy": 0,
+    "agent_evidence_complete": 0,
+    "agent_guard_fires": 0,
+    "agent_p95_s": 0.0
+  },
+  "failures": [],
+  "agent": []
+}

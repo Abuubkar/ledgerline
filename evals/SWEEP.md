@@ -17,6 +17,9 @@ per-model reports in `evals/sweep/<model>/REPORT.md`. Speed and memory are for t
 
 ## Recommendation (2026-12-18, slice 10, prompts `extract-page/4` and `agent/1`)
 
+> **Reversed, 2026-12-19 (slice 12):** gemma4:12b is the default again: the QAT build got half as many totals
+> right on the 25 real invoices (17.4% vs 34.8%) ([ADR 0026](../docs/adr/0026-default-model-back-to-gemma4-12b.md)).
+>
 > **Decided, 2026-12-18 (slice 11):** gemma4:12b-it-qat passed the held-out test split (100% header fields, 100% line
 > items, 10/10 agent actions; gemma4:12b had 99.5%, 97.1% and 10/10) and is now the default
 > ([ADR 0025](../docs/adr/0025-default-model-gemma4-qat.md)).

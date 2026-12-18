@@ -1,0 +1,100 @@
+{
+  "run": {
+    "set": "scans",
+    "model": "gemma4:12b-it-qat",
+    "extraction_prompt": "extract-page/4+repair-totals/4",
+    "agent_prompt": "agent/1",
+    "split": "dev",
+    "mode": "live",
+    "date": "2026-12-18",
+    "extraction_cases": 8,
+    "agent_cases": 0,
+    "concurrency": 1,
+    "recorded": 12,
+    "replayed": 0
+  },
+  "metrics": {
+    "header_macro_accuracy": 0.975,
+    "header_min_field_accuracy": 0.875,
+    "field_accuracy": {
+      "vendor_name": 1.0,
+      "vendor_tax_id": 0.875,
+      "invoice_number": 1.0,
+      "po_number": 1.0,
+      "invoice_date": 1.0,
+      "due_date": 0.875,
+      "currency": 1.0,
+      "subtotal_minor": 1.0,
+      "tax_minor": 1.0,
+      "total_minor": 1.0
+    },
+    "line_precision": 1.0,
+    "line_recall": 1.0,
+    "line_f1": 1.0,
+    "line_counts": {
+      "correct": 21,
+      "predicted": 21,
+      "gold": 21
+    },
+    "schema_validity": 1.0,
+    "calibration_error": 0.02564102564102564,
+    "calibration_n": 78,
+    "status_accuracy": 1.0,
+    "statuses": {
+      "extracted": 8
+    },
+    "non_invoices": [],
+    "extraction_p50_s": 28.710252709,
+    "extraction_p95_s": 118.288328459,
+    "page_p50_s": 22.99324025,
+    "page_p95_s": 29.486448541999998,
+    "output_tokens_per_s": 19.70085180967397,
+    "invoices_per_hour": 89.32987608076043,
+    "agent_action_accuracy": 0,
+    "agent_hold_reason_accuracy": 0,
+    "agent_evidence_complete": 0,
+    "agent_guard_fires": 0,
+    "agent_p95_s": 0.0
+  },
+  "failures": [
+    {
+      "case": "s03",
+      "style": "right",
+      "pages": 1,
+      "status": "extracted",
+      "expected_status": "extracted",
+      "fields": {
+        "due_date": {
+          "gold": "2026-09-23",
+          "got": "2026-09-29"
+        }
+      },
+      "lines": [],
+      "line_counts": [
+        4,
+        4
+      ],
+      "error": null
+    },
+    {
+      "case": "s09",
+      "style": "right",
+      "pages": 1,
+      "status": "extracted",
+      "expected_status": "extracted",
+      "fields": {
+        "vendor_tax_id": {
+          "gold": "GB482193756",
+          "got": "GB482193758"
+        }
+      },
+      "lines": [],
+      "line_counts": [
+        1,
+        1
+      ],
+      "error": null
+    }
+  ],
+  "agent": []
+}
