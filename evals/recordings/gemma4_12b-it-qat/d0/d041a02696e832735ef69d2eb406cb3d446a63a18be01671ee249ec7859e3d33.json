@@ -1,0 +1,16 @@
+{
+ "model": "gemma4:12b-it-qat",
+ "created_at": "2026-12-18T18:28:52.993259Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 25996527417,
+ "load_duration": 5943500,
+ "prompt_eval_count": 1407,
+ "prompt_eval_duration": 8143585000,
+ "eval_count": 327,
+ "eval_duration": 16484759999,
+ "message": {
+  "role": "assistant",
+  "content": "{\"vendor_name\": \"Alpenblick Logistik AG\", \"vendor_tax_id\": \"CHE-123.456.789\", \"invoice_number\": \"AB-2026-1070\", \"po_number\": null, \"invoice_date\": \"2026-01-23\", \"due_date\": \"2026-02-23\", \"currency\": \"EUR\", \"subtotal\": 485.91, \"tax\": 38.87, \"total\": 524.78, \"field_confidence\": {\"vendor_name\": 1.0, \"vendor_tax_id\": 1.0, \"invoice_number\": 1.0, \"po_number\": 1.0, \"invoice_date\": 1.0, \"due_date\": 1.0, \"currency\": 1.0, \"subtotal\": 1.0, \"tax\": 1.0, \"total\": 1.0}, \"line_items\": [{\"description\": \"LED panel light 60x60\", \"quantity\": 23, \"unit_price\": 7.29, \"amount\": 167.67}, {\"description\": \"Thermal labels 100x150\", \"quantity\": 36, \"unit_price\": 8.84, \"amount\": 318.24}]}"
+ }
+}

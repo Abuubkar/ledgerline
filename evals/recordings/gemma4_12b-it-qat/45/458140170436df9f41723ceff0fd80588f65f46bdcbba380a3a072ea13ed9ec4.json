@@ -1,0 +1,16 @@
+{
+ "model": "gemma4:12b-it-qat",
+ "created_at": "2026-12-18T19:10:54.716733Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 26496468958,
+ "load_duration": 860833,
+ "prompt_eval_count": 1510,
+ "prompt_eval_duration": 8445882000,
+ "eval_count": 349,
+ "eval_duration": 17427346000,
+ "message": {
+  "role": "assistant",
+  "content": "{\"vendor_name\": \"THE CAMPAIGN GROUP, INC.\", \"vendor_tax_id\": null, \"invoice_number\": \"1191-347200\", \"po_number\": null, \"invoice_date\": \"2012-09-30\", \"due_date\": \"2012-10-30\", \"currency\": null, \"subtotal\": null, \"tax\": null, \"total\": null, \"field_confidence\": {\"vendor_name\": 0.9, \"vendor_tax_id\": 0.0, \"invoice_number\": 0.95, \"po_number\": 0.0, \"invoice_date\": 0.95, \"due_date\": 0.95, \"currency\": 0.0, \"subtotal\": 0.0, \"tax\": 0.0, \"total\": 0.0}, \"line_items\": [{\"description\": \"CBS13 NEWS @ 6\", \"quantity\": 30, \"unit_price\": 2500.0, \"amount\": 75000.0}, {\"description\": \"CBS13 NEWS @ 5PM (SUN)\", \"quantity\": 30, \"unit_price\": 1200.0, \"amount\": 36000.0}, {\"description\": \"ENTERTAINMENT TONIGHT M-F\", \"quantity\": 30, \"unit_price\": 1500.0, \"amount\": 45000.0}]}"
+ }
+}

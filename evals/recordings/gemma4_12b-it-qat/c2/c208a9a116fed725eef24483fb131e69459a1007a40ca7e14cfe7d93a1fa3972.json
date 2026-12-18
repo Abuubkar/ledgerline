@@ -1,0 +1,16 @@
+{
+ "model": "gemma4:12b-it-qat",
+ "created_at": "2026-12-18T19:07:24.312537Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 64324225333,
+ "load_duration": 1729708,
+ "prompt_eval_count": 1639,
+ "prompt_eval_duration": 9357420000,
+ "eval_count": 1080,
+ "eval_duration": 54175665000,
+ "message": {
+  "role": "assistant",
+  "content": "{\"vendor_name\": \"WRAZ\", \"vendor_tax_id\": null, \"invoice_number\": \"117698-1\", \"po_number\": null, \"invoice_date\": \"2012-09-30\", \"due_date\": null, \"currency\": null, \"subtotal\": null, \"tax\": null, \"total\": null, \"field_confidence\": {\"vendor_name\": 0.9, \"vendor_tax_id\": 0.0, \"invoice_number\": 0.95, \"po_number\": 0.0, \"invoice_date\": 0.95, \"due_date\": 0.0, \"currency\": 0.0, \"subtotal\": 0.0, \"tax\": 0.0, \"total\": 0.0}, \"line_items\": [{\"description\": \"WRAZ M 09/17/12 :30 8:13 AM 2012MRFP110H\", \"quantity\": 1, \"unit_price\": 165.00, \"amount\": 165.00}, {\"description\": \"WRAZ Tu 09/18/12 :30 8:24 AM 2012MRFP110H\", \"quantity\": 2, \"unit_price\": 165.00, \"amount\": 330.00}, {\"description\": \"WRAZ W 09/12/12 :30 8:54 AM 2012MRFP094H\", \"quantity\": 2, \"unit_price\": 165.00, \"amount\": 330.00}, {\"description\": \"WRAZ Th 09/13/12 :30 8:29 AM 2012MRFP094H\", \"quantity\": 3, \"unit_price\": 165.00, \"amount\": 495.00}, {\"description\": \"WRAZ F 09/14/12 :30 8:43 AM 2012MRFP110H\", \"quantity\": 1, \"unit_price\": 165.00, \"amount\": 165.00}, {\"description\": \"WRAZ W 09/12/12 :30 9:27 AM 2012MRFP094H\", \"quantity\": 1, \"unit_price\": 100.00, \"amount\": 100.00}, {\"description\": \"WRAZ Th 09/13/12 :30 9:51 AM 2012MRFP094H\", \"quantity\": 3, \"unit_price\": 100.00, \"amount\": 300.00}, {\"description\": \"WRAZ F 09/14/12 :30 9:45 AM 2012MRFP110H\", \"quantity\": 2, \"unit_price\": 100.00, \"amount\": 200.00}, {\"description\": \"WRAZ M 09/17/12 :30 9:51 AM 2012MRFP110H\", \"quantity\": 2, \"unit_price\": 100.00, \"amount\": 200.00}, {\"description\": \"WRAZ Tu 09/18/12 :30 9:27 AM 2012MRFP114H\", \"quantity\": 1, \"unit_price\": 100.00, \"amount\": 100.00}, {\"description\": \"WRAZ M 09/17/12 :30 7:14 PM 2012MRFP110H\", \"quantity\": 2, \"unit_price\": 580.00, \"amount\": 1160.00}, {\"description\": \"WRAZ Tu 09/18/12 :30 7:15 PM 2012MRFP110H\", \"quantity\": 1, \"unit_price\": 580.00, \"amount\": 580.00}, {\"description\": \"WRAZ W 09/12/12 :30 7:14 PM 2012MRFP094H\", \"quantity\": 1, \"unit_price\": 580.00, \"amount\": 580.00}]}"
+ }
+}

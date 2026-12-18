@@ -1,0 +1,16 @@
+{
+ "model": "gemma4:12b-it-qat",
+ "created_at": "2026-12-18T19:12:02.374538Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 31719938375,
+ "load_duration": 5216209,
+ "prompt_eval_count": 1189,
+ "prompt_eval_duration": 6594063000,
+ "eval_count": 433,
+ "eval_duration": 21553097000,
+ "message": {
+  "role": "assistant",
+  "content": "{\n  \"vendor_name\": \"KOVR-TV\",\n  \"vendor_tax_id\": null,\n  \"invoice_number\": \"1191-347200\",\n  \"po_number\": null,\n  \"invoice_date\": \"2012-09-30\",\n  \"due_date\": \"2012-10-30\",\n  \"currency\": null,\n  \"subtotal\": null,\n  \"tax\": 0.00,\n  \"total\": 34000.00,\n  \"field_confidence\": {\n    \"vendor_name\": 0.9,\n    \"vendor_tax_id\": 0.0,\n    \"invoice_number\": 0.95,\n    \"po_number\": 0.0,\n    \"invoice_date\": 0.95,\n    \"due_date\": 0.95,\n    \"currency\": 0.0,\n    \"subtotal\": 0.0,\n    \"tax\": 0.9,\n    \"total\": 0.9\n  },\n  \"line_items\": [\n    {\n      \"description\": \"THE CLOSER\",\n      \"quantity\": 30,\n      \"unit_price\": 250.00,\n      \"amount\": 250.00\n    },\n    {\n      \"description\": \"THE CLOSER\",\n      \"quantity\": 1,\n      \"unit_price\": 250.00,\n      \"amount\": 250.00\n    },\n    {\n      \"description\": \"ACA1201THE\",\n      \"quantity\": 30,\n      \"unit_price\": 250.00,\n      \"amount\": 250.00\n    }\n  ]\n}"
+ }
+}

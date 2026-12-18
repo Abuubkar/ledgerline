@@ -1,0 +1,16 @@
+{
+ "model": "gemma4:12b-it-qat",
+ "created_at": "2026-12-18T19:37:18.254245Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 89147524417,
+ "load_duration": 9878292,
+ "prompt_eval_count": 1805,
+ "prompt_eval_duration": 13268461000,
+ "eval_count": 1417,
+ "eval_duration": 71293863000,
+ "message": {
+  "role": "assistant",
+  "content": "{\"vendor_name\": \"Quincy Media, Inc\", \"vendor_tax_id\": null, \"invoice_number\": \"1457963\", \"po_number\": null, \"invoice_date\": \"2020-03-29\", \"due_date\": null, \"currency\": null, \"subtotal\": null, \"tax\": 0.00, \"total\": 301.75, \"field_confidence\": {\"vendor_name\": 0.9, \"vendor_tax_id\": 0.0, \"invoice_number\": 0.95, \"po_number\": 0.0, \"invoice_date\": 0.95, \"due_date\": 0.0, \"currency\": 0.0, \"subtotal\": 0.0, \"tax\": 0.9, \"total\": 0.9, \"line_items\": 0.0}, \"line_items\": [{\"description\": \"SPOT 4:00:00PM-5:00:00P Day,M-1Tu-1W-1Th-1 03/09/20 04:11 pm (Mo) 00:30 BFP3020048H\", \"quantity\": 1.0, \"unit_price\": 35.00, \"amount\": 35.00}, {\"description\": \"SPOT 4:00:00PM-5:00:00P Day,M-1Tu-1W-1Th-1 03/10/20 04:19 pm (Tu) 00:30 BFP3020039H\", \"quantity\": 1.0, \"unit_price\": 35.00, \"amount\": 35.00}, {\"description\": \"SPOT 4:00:00PM-5:00:00P Day,M-1Tu-1W-1Th-1 03/11/20 04:40 pm (We) 00:30 BFP3020039H\", \"quantity\": 1.0, \"unit_price\": 35.00, \"amount\": 35.00}, {\"description\": \"SPOT 4:00:00PM-5:00:00P Day,M-1Tu-1W-1Th-1 03/12/20 04:11 pm (Th) 00:30 BFP3020048H\", \"quantity\": 1.0, \"unit_price\": 35.00, \"amount\": 35.00}, {\"description\": \"SPOT 4:00:00PM-5:00:00P Day,M-1 03/16/20 04:51 pm (Mo) 00:30 BFP3020048H\", \"quantity\": 2.0, \"unit_price\": 35.00, \"amount\": 70.00}, {\"description\": \"SPOT 6:00:00PM-7:00:00P Day,F-1 03/06/20 06:44 pm (Fr) 00:30 BFP3020039H\", \"quantity\": 3.0, \"unit_price\": 30.00, \"amount\": 90.00}, {\"description\": \"SPOT 6:00:00PM-7:00:00P Day,M-1Tu-1Th-1F-1 03/09/20 06:50 pm (Mo) 00:30 BFP3020039H\", \"quantity\": 4.0, \"unit_price\": 30.00, \"amount\": 120.00}, {\"description\": \"SPOT 6:00:00PM-7:00:00P Day,M-1Tu-1Th-1F-1 03/10/20 06:13 pm (Tu) 00:30 BFP3020048H\", \"quantity\": 1.0, \"unit_price\": 30.00, \"amount\": 30.00}, {\"description\": \"SPOT 6:00:00PM-7:00:00P Day,M-1Tu-1Th-1F-1 03/12/20 06:12 pm (Th) 00:30 BFP3020039H\", \"quantity\": 1.0, \"unit_price\": 30.00, \"amount\": 30.00}, {\"description\": \"SPOT 6:00:00PM-7:00:00P Day,M-1Tu-1Th-1F-1 03/13/20 06:56 pm (Fr) 00:30 BFP3020048H\", \"quantity\": 1.0, \"unit_price\": 30.00, \"amount\": 30.00}, {\"description\": \"SPOT 3:00:00PM-4:00:00P Day,Su-1 03/08/20 03:12 pm (Su) 00:30 BFP3020039H\", \"quantity\": 5.0, \"unit_price\": 15.00, \"amount\": 75.00}, {\"description\": \"SPOT 3:00:00PM-4:00:00P Day,Su-1 03/15/20 03:21 pm (Su) 00:30 BFP3020039H\", \"quantity\": 1.0, \"unit_price\": 15.00, \"amount\": 15.00}]}"
+ }
+}

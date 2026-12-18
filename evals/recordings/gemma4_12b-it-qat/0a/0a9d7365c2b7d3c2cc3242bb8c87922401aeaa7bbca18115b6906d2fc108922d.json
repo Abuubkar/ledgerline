@@ -1,0 +1,16 @@
+{
+ "model": "gemma4:12b-it-qat",
+ "created_at": "2026-12-18T19:08:57.448231Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 27352749417,
+ "load_duration": 687875,
+ "prompt_eval_count": 906,
+ "prompt_eval_duration": 4110983000,
+ "eval_count": 406,
+ "eval_duration": 19971054000,
+ "message": {
+  "role": "assistant",
+  "content": "{\n  \"vendor_name\": \"WRAZ\",\n  \"vendor_tax_id\": null,\n  \"invoice_number\": \"117698-1\",\n  \"po_number\": null,\n  \"invoice_date\": \"2012-09-30\",\n  \"due_date\": null,\n  \"currency\": \"USD\",\n  \"subtotal\": null,\n  \"tax\": null,\n  \"total\": 7990.00,\n  \"field_confidence\": {\n    \"vendor_name\": 0.9,\n    \"vendor_tax_id\": 0.0,\n    \"invoice_number\": 0.95,\n    \"po_number\": 0.0,\n    \"invoice_date\": 0.95,\n    \"due_date\": 0.0,\n    \"currency\": 0.8,\n    \"subtotal\": 0.0,\n    \"tax\": 0.0,\n    \"total\": 0.9\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Candidate Class 2 09/10/12to09/16/12 1x ------1 WRAZ Su 09/16/12 :30 11:42 PM 2012MRFP110H\",\n      \"quantity\": 1,\n      \"unit_price\": 150.00,\n      \"amount\": 150.00\n    },\n    {\n      \"description\": \"Aired Spots 27\",\n      \"quantity\": null,\n      \"unit_price\": null,\n      \"amount\": null\n    }\n  ]\n}"
+ }
+}

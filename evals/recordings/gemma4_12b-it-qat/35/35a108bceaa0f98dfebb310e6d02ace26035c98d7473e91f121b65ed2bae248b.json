@@ -1,0 +1,16 @@
+{
+ "model": "gemma4:12b-it-qat",
+ "created_at": "2026-12-18T18:53:15.91424Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 75693824125,
+ "load_duration": 1990333,
+ "prompt_eval_count": 1655,
+ "prompt_eval_duration": 11648388000,
+ "eval_count": 1227,
+ "eval_duration": 61520202000,
+ "message": {
+  "role": "assistant",
+  "content": "{\"vendor_name\": \"WVVA Television Inc\", \"vendor_tax_id\": null, \"invoice_number\": \"1465203\", \"po_number\": null, \"invoice_date\": \"2020-04-26\", \"due_date\": null, \"currency\": null, \"subtotal\": null, \"tax\": 0.00, \"total\": 1394.00, \"field_confidence\": {\"vendor_name\": 0.9, \"vendor_tax_id\": 0.0, \"invoice_number\": 0.9, \"po_number\": 0.0, \"invoice_date\": 0.9, \"due_date\": 0.0, \"currency\": 0.0, \"subtotal\": 0.0, \"tax\": 0.9, \"total\": 0.9}, \"line_items\": [{\"description\": \"SPOT 2606-TODAY SHOW Day,Th-1 04/23/20 07:27 am (Th) 00:30 JJWVG0410H\", \"quantity\": 1.0, \"unit_price\": 110.00, \"amount\": 110.00}, {\"description\": \"SPOT 2606-TODAY SHOW Day,F-1 04/24/20 08:27 am (Fr) 00:30 JJWVG0410H\", \"quantity\": 5.0, \"unit_price\": 85.00, \"amount\": 85.00}, {\"description\": \"SPOT 61130-WVVA News Day,Th-1 04/23/20 12:23 pm (Th) 00:30 JJWVG0410H\", \"quantity\": 7.0, \"unit_price\": 50.00, \"amount\": 50.00}, {\"description\": \"SPOT 61130-WVVA News Day,F-1 04/24/20 12:12 pm (Fr) 00:30 JJWVG0410H\", \"quantity\": 8.0, \"unit_price\": 50.00, \"amount\": 50.00}, {\"description\": \"SPOT 26153-Inside Edition Day,Th-1 04/23/20 05:47 pm (Th) 00:30 JJWVG0410H\", \"quantity\": 11.0, \"unit_price\": 85.00, \"amount\": 85.00}, {\"description\": \"SPOT 26153-Inside Edition Day,F-1 04/24/20 05:45 pm (Fr) 00:30 JJWVG0410H\", \"quantity\": 12.0, \"unit_price\": 85.00, \"amount\": 85.00}, {\"description\": \"SPOT 61135-WVVA News Day,F-1 04/24/20 05:20 pm (Fr) 00:30 JJWVG0410H\", \"quantity\": 15.0, \"unit_price\": 110.00, \"amount\": 110.00}, {\"description\": \"SPOT 61137-WVVA News Day,Th-1 04/23/20 06:15 pm (Th) 00:30 JJWVG0410H\", \"quantity\": 18.0, \"unit_price\": 275.00, \"amount\": 275.00}, {\"description\": \"SPOT 65733-NIGHTLY NE Day,Th-1 04/23/20 06:53 pm (Th) 00:30 JJWVG0410H\", \"quantity\": 21.0, \"unit_price\": 350.00, \"amount\": 350.00}, {\"description\": \"SPOT 71868-Entertainment Day,Th-1 04/23/20 07:26 pm (Th) 00:30 JJWVG0410H\", \"quantity\": 24.0, \"unit_price\": 90.00, \"amount\": 90.00}, {\"description\": \"SPOT 61139-WVVA News Day,Th-1 04/23/20 11:12 pm (Th) 00:30 JJWVG0410H\", \"quantity\": 26.0, \"unit_price\": 175.00, \"amount\": 175.00}, {\"description\": \"SPOT 61139-WVVA News Day,F-1 04/24/20 11:27 pm (Fr) 00:30 JJWVG0410H\", \"quantity\": 27.0, \"unit_price\": 175.00, \"amount\": 175.00}]}"
+ }
+}

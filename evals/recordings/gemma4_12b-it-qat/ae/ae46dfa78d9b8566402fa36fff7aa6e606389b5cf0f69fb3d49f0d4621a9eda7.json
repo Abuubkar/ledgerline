@@ -1,0 +1,16 @@
+{
+ "model": "gemma4:12b-it-qat",
+ "created_at": "2026-12-18T18:23:02.104992Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 28715023375,
+ "load_duration": 4770666,
+ "prompt_eval_count": 1407,
+ "prompt_eval_duration": 7872092000,
+ "eval_count": 403,
+ "eval_duration": 20366984000,
+ "message": {
+  "role": "assistant",
+  "content": "{\"vendor_name\": \"Harbourside Catering Ltd\", \"vendor_tax_id\": \"GB 482 1937 56\", \"invoice_number\": \"NW-2026-1014\", \"po_number\": null, \"invoice_date\": \"2026-08-23\", \"due_date\": \"2026-09-29\", \"currency\": \"GBP\", \"subtotal\": 5604.05, \"tax\": 1120.81, \"total\": 6724.86, \"field_confidence\": {\"vendor_name\": 1.0, \"vendor_tax_id\": 1.0, \"invoice_number\": 1.0, \"po_number\": 1.0, \"invoice_date\": 1.0, \"due_date\": 1.0, \"currency\": 1.0, \"subtotal\": 1.0, \"tax\": 1.0, \"total\": 1.0}, \"line_items\": [{\"description\": \"Ergonomic office chair\", \"quantity\": 40, \"unit_price\": 4.25, \"amount\": 170.00}, {\"description\": \"Thermal labels 100x150\", \"quantity\": 37, \"unit_price\": 137.25, \"amount\": 5078.25}, {\"description\": \"Ergonomic office chair\", \"quantity\": 5, \"unit_price\": 5.40, \"amount\": 27.00}, {\"description\": \"Industrial shelving bracket\", \"quantity\": 8, \"unit_price\": 41.10, \"amount\": 328.80}]}"
+ }
+}

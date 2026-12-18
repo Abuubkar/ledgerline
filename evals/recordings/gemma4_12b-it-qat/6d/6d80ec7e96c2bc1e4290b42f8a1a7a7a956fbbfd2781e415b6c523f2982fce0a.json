@@ -1,0 +1,16 @@
+{
+ "model": "gemma4:12b-it-qat",
+ "created_at": "2026-12-18T19:14:16.965706Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 47132315958,
+ "load_duration": 1221708,
+ "prompt_eval_count": 2565,
+ "prompt_eval_duration": 16139671000,
+ "eval_count": 518,
+ "eval_duration": 26474662000,
+ "message": {
+  "role": "assistant",
+  "content": "{\"vendor_name\": \"KCRA\", \"vendor_tax_id\": null, \"invoice_number\": \"963706-1\", \"po_number\": null, \"invoice_date\": \"2012-10-21\", \"due_date\": null, \"currency\": null, \"subtotal\": null, \"tax\": null, \"total\": null, \"field_confidence\": {\"vendor_name\": 0.9, \"vendor_tax_id\": 0.0, \"invoice_number\": 0.9, \"po_number\": 0.0, \"invoice_date\": 0.9, \"due_date\": 0.0, \"currency\": 0.0, \"subtotal\": 0.0, \"tax\": 0.0, \"total\": 0.0}, \"line_items\": [{\"description\": \"Late Night w/Jimmy F\", \"quantity\": 4, \"unit_price\": 600.0, \"amount\": 600.0}, {\"description\": \"M-F 9am-10am\", \"quantity\": 3, \"unit_price\": 550.0, \"amount\": 550.0}, {\"description\": \"NBC Today Show II\", \"quantity\": 3, \"unit_price\": 450.0, \"amount\": 450.0}, {\"description\": \"KCRA-TV News at Noon\", \"quantity\": 2, \"unit_price\": 650.0, \"amount\": 650.0}, {\"description\": \"Days of Our Lives\", \"quantity\": 3, \"unit_price\": 700.0, \"amount\": 700.0}, {\"description\": \"ANDERSON COOPER DA1Y1AM TO 12PM\", \"quantity\": 3, \"unit_price\": 450.0, \"amount\": 450.0}, {\"description\": \"Notre Dame Football VARIOUS\", \"quantity\": 2, \"unit_price\": 1500.0, \"amount\": 1500.0}, {\"description\": \"HOLLYSCOOP 3-330p\", \"quantity\": 1, \"unit_price\": 75.0, \"amount\": 75.0}]}"
+ }
+}

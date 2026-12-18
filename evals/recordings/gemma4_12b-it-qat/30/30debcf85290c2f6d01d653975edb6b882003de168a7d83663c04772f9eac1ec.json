@@ -1,0 +1,16 @@
+{
+ "model": "gemma4:12b-it-qat",
+ "created_at": "2026-12-18T18:22:33.294536Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 25010236916,
+ "load_duration": 1124875,
+ "prompt_eval_count": 1407,
+ "prompt_eval_duration": 7841805000,
+ "eval_count": 326,
+ "eval_duration": 16846159000,
+ "message": {
+  "role": "assistant",
+  "content": "{\"vendor_name\": \"Nordwerk Industrietechnik GmbH\", \"vendor_tax_id\": \"DE 274 918 365\", \"invoice_number\": \"RE-2026-1007\", \"po_number\": \"4500100001\", \"invoice_date\": \"2026-09-17\", \"due_date\": \"2026-10-17\", \"currency\": \"EUR\", \"subtotal\": 491.01, \"tax\": 93.29, \"total\": 584.30, \"field_confidence\": {\"vendor_name\": 1.0, \"vendor_tax_id\": 1.0, \"invoice_number\": 1.0, \"po_number\": 1.0, \"invoice_date\": 1.0, \"due_date\": 1.0, \"currency\": 1.0, \"subtotal\": 1.0, \"tax\": 1.0, \"total\": 1.0}, \"line_items\": [{\"description\": \"Server rack screws, M6\", \"quantity\": 36, \"unit_price\": 12.00, \"amount\": 432.00}, {\"description\": \"Industrial shelving bracket\", \"quantity\": 7, \"unit_price\": 8.43, \"amount\": 59.01}]}"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gemma4:12b-it-qat",
+ "created_at": "2026-12-18T19:09:59.562939Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 34247808750,
+ "load_duration": 1983167,
+ "prompt_eval_count": 1760,
+ "prompt_eval_duration": 12735787000,
+ "eval_count": 367,
+ "eval_duration": 18326036000,
+ "message": {
+  "role": "assistant",
+  "content": "{\"vendor_name\": \"FOX 65\", \"vendor_tax_id\": null, \"invoice_number\": \"4010293-1\", \"po_number\": null, \"invoice_date\": \"2012-09-30\", \"due_date\": null, \"currency\": null, \"subtotal\": null, \"tax\": null, \"total\": 1480.00, \"field_confidence\": {\"vendor_name\": 0.9, \"vendor_tax_id\": 0.0, \"invoice_number\": 0.95, \"po_number\": 0.0, \"invoice_date\": 0.9, \"due_date\": 0.0, \"currency\": 0.0, \"subtotal\": 0.0, \"tax\": 0.0, \"total\": 0.9}, \"line_items\": [{\"description\": \"FOX 35 50 News\\nCANDIDATE DISCOUNT\", \"quantity\": 1, \"unit_price\": 850.00, \"amount\": 850.00, \"page\": 1}, {\"description\": \"For 35 50 News\\nCANDIDATE DISCOUNT\", \"quantity\": 1, \"unit_price\": 530.00, \"amount\": 530.00, \"page\": 1}, {\"description\": \"For 4 News Sunday\\nCANDIDATE DISCOUNT\", \"quantity\": 1, \"unit_price\": 225.00, \"amount\": 225.00, \"page\": 1}]}"
+ }
+}

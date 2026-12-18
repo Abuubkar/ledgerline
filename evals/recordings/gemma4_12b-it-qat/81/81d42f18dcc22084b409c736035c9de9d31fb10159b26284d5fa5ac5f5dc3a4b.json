@@ -1,0 +1,16 @@
+{
+ "model": "gemma4:12b-it-qat",
+ "created_at": "2026-12-18T18:57:11.083866Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 66862527667,
+ "load_duration": 3434958,
+ "prompt_eval_count": 1429,
+ "prompt_eval_duration": 7678921000,
+ "eval_count": 1171,
+ "eval_duration": 58682189000,
+ "message": {
+  "role": "assistant",
+  "content": "{\"vendor_name\": null, \"vendor_tax_id\": null, \"invoice_number\": null, \"po_number\": null, \"invoice_date\": null, \"due_date\": null, \"currency\": null, \"subtotal\": null, \"tax\": null, \"total\": null, \"field_confidence\": {\"vendor_name\": 0.0, \"vendor_tax_id\": 0.0, \"invoice_number\": 0.0, \"po_number\": 0.0, \"invoice_date\": 0.0, \"due_date\": 0.0, \"currency\": 0.0, \"subtotal\": 0.0, \"tax\": 0.0, \"total\": 0.0}, \"line_items\": [{\"description\": \"PROGRAM : DOCTORS\\nCOD : A\\n900A-1000A\\nTIME PERIOD : 30\\nLIGHT : \\nSEC : \\nRATE : $600.00\\nSTART : 9/14\\nEND : 9/14\\nSPTS : 0\\nWK : \\nDAYS : FRI\\nQTY : 1\\nAMOUNT : $600.00\", \"quantity\": 1, \"unit_price\": 600.0, \"amount\": 600.0}, {\"description\": \"PROGRAM : DOCTORS\\nCOD : A\\n900A-1000A\\nTIME PERIOD : 30\\nLIGHT : \\nSEC : \\nRATE : $425.00\\nSTART : 9/13\\nEND : 9/13\\nSPTS : 1\\nWK : \\nDAYS : THU\\nQTY : 1\\nAMOUNT : $425.00\", \"quantity\": 1, \"unit_price\": 425.0, \"amount\": 425.0}, {\"description\": \"PROGRAM : DOCTORS\\nCOD : A\\n900A-1000A\\nTIME PERIOD : 30\\nLIGHT : \\nSEC : \\nRATE : $600.00\\nSTART : 9/13\\nEND : 9/13\\nSPTS : 0\\nWK : \\nDAYS : THU\\nQTY : 0\\nAMOUNT : $600.00\", \"quantity\": 0, \"unit_price\": 600.0, \"amount\": 600.0}, {\"description\": \"PROGRAM : DOCTORS\\nCOD : A\\n900A-1000A\\nTIME PERIOD : 30\\nLIGHT : \\nSEC : \\nRATE : $600.00\\nSTART : 9/13\\nEND : 9/13\\nSPTS : 1\\nWK : \\nDAYS : THU\\nQTY : 1\\nAMOUNT : $600.00\", \"quantity\": 1, \"unit_price\": 600.0, \"amount\": 600.0}, {\"description\": \"PROGRAM : SHIFT PREFIX\\nORD COM1 : PERM CHANGE\\nTHIS IS A SHIFT PREFIX ON LINE-20 FOR 1 SPOT/WK\\nTIME PERIOD : 30S\\nLIGHT : \\nSEC : \\nRATE : $425.00\\nSTART : 9/13\\nEND : 9/13\\nSPTS : 30S\\nWK : \\nDAYS : (AUGUST/12)\\nQTY : 30S\\nAMOUNT : $425.00\", \"quantity\": 30, \"unit_price\": 425.0, \"amount\": 425.0}, {\"description\": \"PROGRAM : SHIFT PREFIX\\nORD COM1 : PERM CHANGE\\nTHIS IS A SHIFT PREFIX ON LINE-20 FOR 1 SPOT/WK\\nTIME PERIOD : 30S\\nLIGHT : \\nSEC : \\nRATE : $600.00\\nSTART : 9/14\\nEND : 9/14\\nSPTS : 30S\\nWK : \\nDAYS : (AUGUST/12)\\nQTY : 30S\\nAMOUNT : $600.00\", \"quantity\": 30, \"unit_price\": 600.0, \"amount\": 600.0}, {\"description\": \"PROGRAM : SHIFT PREFIX\\nORD COM1 : PERM CHANGE\\nTHIS IS A SHIFT PREFIX ON LINE-20 FOR 1 SPOT/WK\\nTIME PERIOD : 30S\\nLIGHT : \\nSEC : \\nRATE : $425.00\\nSTART : 9/13\\nEND : 9/13\\nSPTS : 30S\\nWK : \\nDAYS : (AUGUST/12)\\nQTY : 30S\\nAMOUNT : $425.00\", \"quantity\": 30, \"unit_price\": 425.0, \"amount\": 425.0}]}"
+ }
+}

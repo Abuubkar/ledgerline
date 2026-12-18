@@ -1,0 +1,16 @@
+{
+ "model": "gemma4:12b-it-qat",
+ "created_at": "2026-12-18T18:24:17.824183Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 22995815041,
+ "load_duration": 2574791,
+ "prompt_eval_count": 1407,
+ "prompt_eval_duration": 7823690000,
+ "eval_count": 289,
+ "eval_duration": 14673287000,
+ "message": {
+  "role": "assistant",
+  "content": "{\"vendor_name\": \"Harbourside Catering Ltd\", \"vendor_tax_id\": \"GB 482 1937 58\", \"invoice_number\": \"NW-2026-1056\", \"po_number\": \"4500100008\", \"invoice_date\": \"2026-02-04\", \"due_date\": \"2026-03-04\", \"currency\": \"GBP\", \"subtotal\": 162.00, \"tax\": 32.40, \"total\": 194.40, \"field_confidence\": {\"vendor_name\": 1.0, \"vendor_tax_id\": 1.0, \"invoice_number\": 1.0, \"po_number\": 1.0, \"invoice_date\": 1.0, \"due_date\": 1.0, \"currency\": 1.0, \"subtotal\": 1.0, \"tax\": 1.0, \"total\": 1.0}, \"line_items\": [{\"description\": \"Server rack screws, M6\", \"quantity\": 5, \"unit_price\": 32.40, \"amount\": 162.00}]}"
+ }
+}

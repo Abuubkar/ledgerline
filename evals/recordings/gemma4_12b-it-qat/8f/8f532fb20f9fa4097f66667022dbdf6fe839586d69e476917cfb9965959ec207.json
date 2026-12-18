@@ -1,0 +1,16 @@
+{
+ "model": "gemma4:12b-it-qat",
+ "created_at": "2026-12-18T18:35:35.157154Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 76700263667,
+ "load_duration": 844625,
+ "prompt_eval_count": 1623,
+ "prompt_eval_duration": 9004208000,
+ "eval_count": 1316,
+ "eval_duration": 66151754000,
+ "message": {
+  "role": "assistant",
+  "content": "{\"vendor_name\": \"Sinclair Broadcast\", \"vendor_tax_id\": null, \"invoice_number\": \"7302924\", \"po_number\": \"4263696\", \"invoice_date\": \"2020-03-08\", \"due_date\": null, \"currency\": null, \"subtotal\": null, \"tax\": null, \"total\": 153.00, \"field_confidence\": {\"vendor_name\": 0.9, \"vendor_tax_id\": 0.0, \"invoice_number\": 0.95, \"po_number\": 0.9, \"invoice_date\": 0.95, \"due_date\": 0.0, \"currency\": 0.0, \"subtotal\": 0.0, \"tax\": 0.0, \"total\": 0.9, \"field_confidence\": 1.0}, \"line_items\": [{\"description\": \"2.0 SPOT 9:00:00AM- 5:00:00Day,M-4 03/02/20 9:59AM (Mo) 00:15 MMT115\", \"quantity\": 2.0, \"unit_price\": 10.00, \"amount\": 10.00}, {\"description\": \"2.0 SPOT 9:00:00AM- 5:00:00Day,M-4 03/02/20 10:17AM (Mo) 00:15 MMT115\", \"quantity\": 2.0, \"unit_price\": 10.00, \"amount\": 10.00}, {\"description\": \"2.0 SPOT 9:00:00AM- 5:00:00Day,M-4 03/02/20 12:52PM (Mo) 00:15 MMT115\", \"quantity\": 2.0, \"unit_price\": 10.00, \"amount\": 10.00}, {\"description\": \"2.0 SPOT 9:00:00AM- 5:00:00Day,M-4 03/02/20 4:29PM (Mo) 00:15 MMT115\", \"quantity\": 2.0, \"unit_price\": 10.00, \"amount\": 10.00}, {\"description\": \"4.0 SPOT 9:00:00AM- 5:00:00Day,M-4 03/02/20 9:23AM (Mo) 00:30 MMT130\", \"quantity\": 4.0, \"unit_price\": 20.00, \"amount\": 20.00}, {\"description\": \"4.0 SPOT 9:00:00AM- 5:00:00Day,M-4 03/02/20 11:38AM (Mo) 00:30 MMT130\", \"quantity\": 4.0, \"unit_price\": 20.00, \"amount\": 20.00}, {\"description\": \"4.0 SPOT 9:00:00AM- 5:00:00Day,M-4 03/02/20 12:29PM (Mo) 00:30 MMT130\", \"quantity\": 4.0, \"unit_price\": 20.00, \"amount\": 20.00}, {\"description\": \"4.0 SPOT 9:00:00AM- 5:00:00Day,M-4 03/02/20 3:44PM (Mo) 00:30 MMT130\", \"quantity\": 4.0, \"unit_price\": 20.00, \"amount\": 20.00}, {\"description\": \"5.0 SPOT 9:00:00AM- 2:00:00Day,Tu-2 03/03/20 10:32AM (Tu) 00:15 MMT115\", \"quantity\": 5.0, \"unit_price\": 10.00, \"amount\": 10.00}, {\"description\": \"5.0 SPOT 9:00:00AM- 2:00:00Day,Tu-2 03/03/20 11:55AM (Tu) 00:15 MMT115\", \"quantity\": 5.0, \"unit_price\": 10.00, \"amount\": 10.00}, {\"description\": \"6.0 SPOT 9:00:00AM- 2:00:00Day,Tu-2 03/03/20 9:44AM (Tu) 00:30 MMT130\", \"quantity\": 6.0, \"unit_price\": 20.00, \"amount\": 20.00}, {\"description\": \"6.0 SPOT 9:00:00AM- 2:00:00Day,Tu-2 03/03/20 10:55AM (Tu) 00:30 MMT130\", \"quantity\": 6.0, \"unit_price\": 20.00, \"amount\": 20.00}]}"
+ }
+}

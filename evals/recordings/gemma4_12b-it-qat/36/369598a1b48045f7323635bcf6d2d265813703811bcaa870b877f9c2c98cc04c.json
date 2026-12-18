@@ -1,0 +1,16 @@
+{
+ "model": "gemma4:12b-it-qat",
+ "created_at": "2026-12-18T19:12:42.698812Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 39324227875,
+ "load_duration": 1444250,
+ "prompt_eval_count": 2062,
+ "prompt_eval_duration": 12627816000,
+ "eval_count": 470,
+ "eval_duration": 23881854000,
+ "message": {
+  "role": "assistant",
+  "content": "{\"vendor_name\": \"KCRA\", \"vendor_tax_id\": null, \"invoice_number\": \"963706-1\", \"po_number\": null, \"invoice_date\": \"2012-10-21\", \"due_date\": null, \"currency\": null, \"subtotal\": null, \"tax\": null, \"total\": null, \"field_confidence\": {\"vendor_name\": 1.0, \"vendor_tax_id\": 0.0, \"invoice_number\": 1.0, \"po_number\": 0.0, \"invoice_date\": 1.0, \"due_date\": 0.0, \"currency\": 0.0, \"subtotal\": 0.0, \"tax\": 0.0, \"total\": 0.0}, \"line_items\": [{\"description\": \"KCRA-TV News at 6am 5:58am-7:00am -TWTF-- :30\", \"quantity\": 3, \"unit_price\": 1500.0, \"amount\": 1500.0}, {\"description\": \"NBC Today Show 7:00am-9:00am -TWTF-- :30\", \"quantity\": 3, \"unit_price\": 1500.0, \"amount\": 1500.0}, {\"description\": \"KCRA-TV News at 7am News at 7:00am ------S :30\", \"quantity\": 2, \"unit_price\": 650.0, \"amount\": 650.0}, {\"description\": \"KATIE EF KATIE EF -TWTF-- :30\", \"quantity\": 3, \"unit_price\": 700.0, \"amount\": 700.0}, {\"description\": \"M-F 4-5p 4-5p -TWTF-- :30\", \"quantity\": 3, \"unit_price\": 900.0, \"amount\": 900.0}]}"
+ }
+}

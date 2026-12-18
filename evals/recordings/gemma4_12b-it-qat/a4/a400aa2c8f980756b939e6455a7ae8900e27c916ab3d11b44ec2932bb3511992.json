@@ -1,0 +1,16 @@
+{
+ "model": "gemma4:12b-it-qat",
+ "created_at": "2026-12-18T18:23:54.736018Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 29490885417,
+ "load_duration": 4436875,
+ "prompt_eval_count": 1407,
+ "prompt_eval_duration": 7860304000,
+ "eval_count": 419,
+ "eval_duration": 21162645000,
+ "message": {
+  "role": "assistant",
+  "content": "{\"vendor_name\": \"Nordwerk Industrietechnik GmbH\", \"vendor_tax_id\": \"DE 274 918 365\", \"invoice_number\": \"RE-2026-1049\", \"po_number\": \"4500100007\", \"invoice_date\": \"2026-09-25\", \"due_date\": \"2026-10-25\", \"currency\": \"EUR\", \"subtotal\": 5965.05, \"tax\": 1133.35, \"total\": 7098.40, \"field_confidence\": {\"vendor_name\": 1.0, \"vendor_tax_id\": 1.0, \"invoice_number\": 1.0, \"po_number\": 1.0, \"invoice_date\": 1.0, \"due_date\": 1.0, \"currency\": 1.0, \"subtotal\": 1.0, \"tax\": 1.0, \"total\": 1.0}, \"line_items\": [{\"description\": \"USB-C docking station\", \"quantity\": 14, \"unit_price\": 8.36, \"amount\": 117.04}, {\"description\": \"Safety goggles, anti-fog\", \"quantity\": 7, \"unit_price\": 3.43, \"amount\": 24.01}, {\"description\": \"Thermal labels 100x150\", \"quantity\": 11, \"unit_price\": 108.00, \"amount\": 1188.00}, {\"description\": \"Hand truck, folding\", \"quantity\": 38, \"unit_price\": 122.00, \"amount\": 4636.00}]}"
+ }
+}

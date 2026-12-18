@@ -1,0 +1,16 @@
+{
+ "model": "gemma4:12b-it-qat",
+ "created_at": "2026-12-18T19:13:29.789661Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 47009444167,
+ "load_duration": 13613792,
+ "prompt_eval_count": 2560,
+ "prompt_eval_duration": 16378312000,
+ "eval_count": 533,
+ "eval_duration": 27069317000,
+ "message": {
+  "role": "assistant",
+  "content": "{\"vendor_name\": \"KCRA\", \"vendor_tax_id\": null, \"invoice_number\": \"963706-1\", \"po_number\": null, \"invoice_date\": \"2012-10-21\", \"due_date\": null, \"currency\": null, \"subtotal\": null, \"tax\": null, \"total\": null, \"field_confidence\": {\"vendor_name\": 0.9, \"vendor_tax_id\": 0.0, \"invoice_number\": 0.9, \"po_number\": 0.0, \"invoice_date\": 0.9, \"due_date\": 0.0, \"currency\": 0.0, \"subtotal\": 0.0, \"tax\": 0.0, \"total\": 0.0}, \"line_items\": [{\"description\": \"Bera/D/Congress CONGRESS(D) #3337\", \"quantity\": 5, \"unit_price\": 900.0, \"amount\": 4500.0}, {\"description\": \"KCRA-TV News at 5pm\", \"quantity\": 1, \"unit_price\": 3000.0, \"amount\": 3000.0}, {\"description\": \"KCRA 3 OTO Newscast\", \"quantity\": 1, \"unit_price\": 1800.0, \"amount\": 1800.0}, {\"description\": \"ACESS HOLLYWOOD\", \"quantity\": 1, \"unit_price\": 1500.0, \"amount\": 1500.0}, {\"description\": \"M-F 730pm-8pm\", \"quantity\": 3, \"unit_price\": 1500.0, \"amount\": 4500.0}, {\"description\": \"LAW & ORDER SVU\", \"quantity\": 1, \"unit_price\": 4000.0, \"amount\": 4000.0}, {\"description\": \"NBC Tonight Show\", \"quantity\": 3, \"unit_price\": 1000.0, \"amount\": 3000.0}, {\"description\": \"Late Night w/Jimmy F\", \"quantity\": 4, \"unit_price\": 600.0, \"amount\": 2400.0}]}"
+ }
+}

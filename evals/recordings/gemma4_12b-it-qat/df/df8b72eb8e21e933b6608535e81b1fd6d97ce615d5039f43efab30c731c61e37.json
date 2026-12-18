@@ -1,0 +1,16 @@
+{
+ "model": "gemma4:12b-it-qat",
+ "created_at": "2026-12-18T18:25:04.037133Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 21542081666,
+ "load_duration": 1533333,
+ "prompt_eval_count": 1407,
+ "prompt_eval_duration": 7868875000,
+ "eval_count": 262,
+ "eval_duration": 13198352000,
+ "message": {
+  "role": "assistant",
+  "content": "{\"vendor_name\": \"Kawasemi Electronics K.K.\", \"vendor_tax_id\": null, \"invoice_number\": \"SK-2026-1063\", \"po_number\": null, \"invoice_date\": null, \"due_date\": null, \"currency\": \"JPY\", \"subtotal\": 783431.0, \"tax\": 78343.0, \"total\": 861774.0, \"field_confidence\": {\"vendor_name\": 0.9, \"vendor_tax_id\": 0.0, \"invoice_number\": 0.9, \"po_number\": 0.0, \"invoice_date\": 0.0, \"due_date\": 0.0, \"currency\": 0.9, \"subtotal\": 0.9, \"tax\": 0.9, \"total\": 0.9}, \"line_items\": [{\"description\": \"LED panel light 60x60\", \"quantity\": 13, \"unit_price\": 46800.0, \"amount\": 608400.0}]}"
+ }
+}

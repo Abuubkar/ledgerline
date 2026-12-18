@@ -17,6 +17,10 @@ per-model reports in `evals/sweep/<model>/REPORT.md`. Speed and memory are for t
 
 ## Recommendation (2026-12-18, slice 10, prompts `extract-page/4` and `agent/1`)
 
+> **Decided, 2026-12-18 (slice 11):** gemma4:12b-it-qat passed the held-out test split (100% header fields, 100% line
+> items, 10/10 agent actions; gemma4:12b had 99.5%, 97.1% and 10/10) and is now the default
+> ([ADR 0025](../docs/adr/0025-default-model-gemma4-qat.md)).
+
 **Keep `gemma4:12b` as the default for now; `gemma4:12b-it-qat` is the replacement to confirm next.** Choosing is a
 person's call (`LLM_MODEL` in settings), and a switch should first pass the held-out test split (`make eval-test`
 with `LLM_MODEL=gemma4:12b-it-qat`), as gemma4:12b did in slice 6d.

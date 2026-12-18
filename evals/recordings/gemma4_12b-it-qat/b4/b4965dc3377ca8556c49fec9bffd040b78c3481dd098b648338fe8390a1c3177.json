@@ -1,0 +1,16 @@
+{
+ "model": "gemma4:12b-it-qat",
+ "created_at": "2026-12-18T18:44:43.988371Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 86505890875,
+ "load_duration": 14812834,
+ "prompt_eval_count": 1551,
+ "prompt_eval_duration": 10776493000,
+ "eval_count": 1433,
+ "eval_duration": 72256472000,
+ "message": {
+  "role": "assistant",
+  "content": "{\"vendor_name\": \"WYOU\", \"vendor_tax_id\": null, \"invoice_number\": \"2485647-1\", \"po_number\": \"POL/AB PAC\", \"invoice_date\": \"2020-04-26\", \"due_date\": null, \"currency\": null, \"subtotal\": null, \"tax\": null, \"total\": null, \"field_confidence\": {\"vendor_name\": 0.9, \"vendor_tax_id\": 0.0, \"invoice_number\": 0.9, \"po_number\": 0.8, \"invoice_date\": 0.9, \"due_date\": 0.0, \"currency\": 0.0, \"subtotal\": 0.0, \"tax\": 0.0, \"total\": 0.0}, \"line_items\": [{\"description\": \"WYOU CBS This Morning 7a-9a 04/20/20to04/26/20 3x -TWTF-- WYOU Tu 04/21/20 :30 7:29 AM ABPT2001H\", \"quantity\": 1, \"unit_price\": 60.00, \"amount\": 60.00}, {\"description\": \"WYOU CBS This Morning 7a-9a 04/20/20to04/26/20 3x -TWTF-- WYOU Th 04/23/20 :30 8:54 AM ABPT2001H\", \"quantity\": 2, \"unit_price\": 60.00, \"amount\": 60.00}, {\"description\": \"WYOU CBS This Morning 7a-9a 04/20/20to04/26/20 3x -TWTF-- WYOU F 04/24/20 :30 8:59 AM ABPT2001H\", \"quantity\": 3, \"unit_price\": 60.00, \"amount\": 60.00}, {\"description\": \"WYOU CBS Sunday Morning 9a-1030a 04/20/20to04/26/20 1x ------S WYOU Su 04/26/20 :30 9:05 AM ABPT2001H\", \"quantity\": 1, \"unit_price\": 250.00, \"amount\": 250.00}, {\"description\": \"WYOU Face the Nation 1030a-11a 04/20/20to04/26/20 1x ------S WYOU Su 04/26/20 :30 11:21 AM ABPT2001H\", \"quantity\": 1, \"unit_price\": 250.00, \"amount\": 250.00}, {\"description\": \"WYOU Eyewitness News @ 6p 6p-630p 04/20/20to04/26/20 3x -TWTF-- WYOU W 04/22/20 :30 6:27 PM ABPT2001H\", \"quantity\": 1, \"unit_price\": 150.00, \"amount\": 150.00}, {\"description\": \"WYOU Eyewitness News @ 6p 6p-630p 04/20/20to04/26/20 3x -TWTF-- WYOU Th 04/23/20 :30 6:26 PM ABPT2001H\", \"quantity\": 2, \"unit_price\": 150.00, \"amount\": 150.00}, {\"description\": \"WYOU Eyewitness News @ 6p 6p-630p 04/20/20to04/26/20 3x -TWTF-- WYOU F 04/24/20 :30 6:10 PM ABPT2001H\", \"quantity\": 3, \"unit_price\": 150.00, \"amount\": 150.00}, {\"description\": \"WYOU Eyewitness News @ 6 Sat 6p-630p 04/20/20to04/26/20 1x -----S- WYOU Sa 04/25/20 :30 6:10 PM ABPT2001H\", \"quantity\": 1, \"unit_price\": 150.00, \"amount\": 150.00}, {\"description\": \"WYOU Fri Prime Hour 3 10p-11p 04/20/20to04/26/20 1x ----F-- WYOU F 04/24/20 :30 10:31 PM ABPT2001H\", \"quantity\": 1, \"unit_price\": 650.00, \"amount\": 650.00}, {\"description\": \"WYOU Sun Prime Hour 1 7p-8p 04/20/20to04/26/20 1x ------S WYOU Su 04/26/20 :30 7:39 PM ABPT2001H\", \"quantity\": 1, \"unit_price\": 800.00, \"amount\": 800.00}, {\"description\": \"WYOU Eyewitness News at 11 M-F 11p-1135p 04/20/20to04/26/20 3x -TWTF-- WYOU Tu 04/21/20 :30 11:11 PM ABPT2001H\", \"quantity\": 1, \"unit_price\": 125.00, \"amount\": 125.00}]}"
+ }
+}
