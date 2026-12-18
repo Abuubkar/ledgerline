@@ -1,0 +1,27 @@
+{
+ "model": "qwen3.5:4b-q4_K_M",
+ "created_at": "2026-12-18T17:00:56.565283Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 1969013042,
+ "load_duration": 677875,
+ "prompt_eval_count": 1553,
+ "prompt_eval_duration": 405737000,
+ "eval_count": 59,
+ "eval_duration": 1558219000,
+ "message": {
+  "role": "assistant",
+  "content": "",
+  "tool_calls": [
+   {
+    "function": {
+     "name": "propose_hold",
+     "arguments": {
+      "reason_code": "tax_mismatch",
+      "explanation": "Invoice total does not match line amounts plus tax; also no PO number provided."
+     }
+    }
+   }
+  ]
+ }
+}

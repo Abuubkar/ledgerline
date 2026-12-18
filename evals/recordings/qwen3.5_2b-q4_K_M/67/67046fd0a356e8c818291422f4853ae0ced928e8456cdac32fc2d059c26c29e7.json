@@ -1,0 +1,28 @@
+{
+ "model": "qwen3.5:2b-q4_K_M",
+ "created_at": "2026-12-18T17:08:32.248056Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 1522341083,
+ "load_duration": 650458,
+ "prompt_eval_count": 1617,
+ "prompt_eval_duration": 296953000,
+ "eval_count": 94,
+ "eval_duration": 1219494000,
+ "message": {
+  "role": "assistant",
+  "content": "The PO confirms the unit price is 18.50, not 18.87 as shown on the invoice line. This is a price variance where the billed amount exceeds what was ordered. I'll now compute the variance for this line to confirm the over-billed amount.",
+  "tool_calls": [
+   {
+    "function": {
+     "name": "compute_variance",
+     "arguments": {
+      "lines": [
+       "page 1 line 1"
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

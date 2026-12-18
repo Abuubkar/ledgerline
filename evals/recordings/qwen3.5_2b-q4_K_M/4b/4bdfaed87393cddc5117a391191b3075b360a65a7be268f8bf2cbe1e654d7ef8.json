@@ -1,0 +1,16 @@
+{
+ "model": "qwen3.5:2b-q4_K_M",
+ "created_at": "2026-12-18T17:08:22.503416Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 6104687375,
+ "load_duration": 1856458,
+ "prompt_eval_count": 621,
+ "prompt_eval_duration": 669683000,
+ "eval_count": 412,
+ "eval_duration": 5427137000,
+ "message": {
+  "role": "assistant",
+  "content": "{\n  \"vendor_name\": \"Alpenblick Logistik AG\",\n  \"vendor_tax_id\": \"CHE-123.456.789\",\n  \"invoice_number\": \"AB-2026-1406\",\n  \"po_number\": \"4500100058\",\n  \"invoice_date\": \"2026-08-06\",\n  \"due_date\": \"2026-09-06\",\n  \"currency\": \"EUR\",\n  \"subtotal\": null,\n  \"tax\": null,\n  \"total\": null,\n  \"field_confidence\": {\"vendor_name\": 1.0, \"vendor_tax_id\": 1.0, \"invoice_number\": 1.0, \"po_number\": 1.0, \"invoice_date\": 1.0, \"due_date\": 1.0, \"currency\": 1.0, \"subtotal\": 0.0, \"tax\": 0.0, \"total\": 0.0},\n  \"line_items\": [\n    {\n      \"description\": \"Server rack screws, M6\",\n      \"quantity\": 12,\n      \"unit_price\": 47.00,\n      \"amount\": 564.00\n    },\n    {\n      \"description\": \"Pallet wrap film, 500 m\",\n      \"quantity\": 500,\n      \"unit_price\": 3.77,\n      \"amount\": 150.80\n    },\n    {\n      \"description\": \"Cable ties, pack of 1000\",\n      \"quantity\": 21,\n      \"unit_price\": 4.38,\n      \"amount\": 91.98\n    }\n  ]\n}"
+ }
+}

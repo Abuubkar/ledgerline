@@ -1,11 +1,12 @@
 {
   "run": {
+    "set": "golden",
     "model": "qwen3.5:9b-q4_K_M",
     "extraction_prompt": "extract-page/4+repair-totals/4",
     "agent_prompt": "agent/1",
     "split": "dev",
     "mode": "replayed",
-    "date": "2026-11-01",
+    "date": "2026-12-18",
     "extraction_cases": 40,
     "agent_cases": 15,
     "concurrency": 1,
@@ -39,6 +40,11 @@
     "calibration_error": 0.0,
     "calibration_n": 385,
     "status_accuracy": 0.975,
+    "statuses": {
+      "exception": 2,
+      "extracted": 38
+    },
+    "non_invoices": [],
     "extraction_p50_s": 25.456214375,
     "extraction_p95_s": 62.79426820799999,
     "page_p50_s": 21.143124790999998,

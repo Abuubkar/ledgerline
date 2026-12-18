@@ -1,0 +1,28 @@
+{
+ "model": "qwen3.5:4b-q4_K_M",
+ "created_at": "2026-12-18T16:59:27.617314Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 1321265792,
+ "load_duration": 1552209,
+ "prompt_eval_count": 1641,
+ "prompt_eval_duration": 408802000,
+ "eval_count": 34,
+ "eval_duration": 900240000,
+ "message": {
+  "role": "assistant",
+  "content": "",
+  "tool_calls": [
+   {
+    "function": {
+     "name": "compute_variance",
+     "arguments": {
+      "lines": [
+       "page 1 line 1"
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

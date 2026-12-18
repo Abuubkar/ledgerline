@@ -1,0 +1,27 @@
+{
+ "model": "qwen3.5:2b-q4_K_M",
+ "created_at": "2026-12-18T17:10:17.472841Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 4165602792,
+ "load_duration": 720792,
+ "prompt_eval_count": 1441,
+ "prompt_eval_duration": 895236000,
+ "eval_count": 250,
+ "eval_duration": 3264678000,
+ "message": {
+  "role": "assistant",
+  "content": "The invoice shows a mismatch between the sum of line amounts and the subtotal plus tax. The problem indicates that the total (283.69) doesn't match what you'd expect from the lines (62.00 + 179.00 = 241.00, plus tax 45.79 should be 286.79).\n\nSince there's no PO number and the invoice has an invalid total that doesn't match the expected calculation, I need to propose holding this invoice with a reason code. The most appropriate reason_code from the options is \"tax_mismatch\" since the tax amount seems incorrect or inconsistent with the line totals.\n\nLet me propose holding the invoice:",
+  "tool_calls": [
+   {
+    "function": {
+     "name": "propose_hold",
+     "arguments": {
+      "reason_code": "tax_mismatch",
+      "explanation": "The total (283.69) does not match the sum of line amounts (241.00) plus tax (45.79), which should be 286.79. This indicates a calculation error in the invoice."
+     }
+    }
+   }
+  ]
+ }
+}

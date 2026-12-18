@@ -1,0 +1,26 @@
+{
+ "model": "qwen3.5:4b-q4_K_M",
+ "created_at": "2026-12-18T17:00:37.109633Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 1759164834,
+ "load_duration": 1183959,
+ "prompt_eval_count": 1359,
+ "prompt_eval_duration": 1050290000,
+ "eval_count": 27,
+ "eval_duration": 700363000,
+ "message": {
+  "role": "assistant",
+  "content": "",
+  "tool_calls": [
+   {
+    "function": {
+     "name": "get_vendor_history",
+     "arguments": {
+      "limit": 5
+     }
+    }
+   }
+  ]
+ }
+}

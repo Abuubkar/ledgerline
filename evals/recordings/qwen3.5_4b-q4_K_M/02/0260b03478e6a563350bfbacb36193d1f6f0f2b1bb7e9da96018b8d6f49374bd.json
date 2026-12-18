@@ -1,0 +1,16 @@
+{
+ "model": "qwen3.5:4b-q4_K_M",
+ "created_at": "2026-12-18T16:58:23.887016Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 13752843458,
+ "load_duration": 783333,
+ "prompt_eval_count": 641,
+ "prompt_eval_duration": 1384844000,
+ "eval_count": 451,
+ "eval_duration": 12220672000,
+ "message": {
+  "role": "assistant",
+  "content": "{\n  \"vendor_name\": \"Kawasemi Electronics K.K.\",\n  \"vendor_tax_id\": \"T9876543210987\",\n  \"invoice_number\": \"SK-2026-1399\",\n  \"po_number\": null,\n  \"invoice_date\": \"2026-07-25\",\n  \"due_date\": \"2026-08-25\",\n  \"currency\": \"JPY\",\n  \"subtotal\": 4139.60,\n  \"tax\": null,\n  \"total\": 1749545.0,\n  \"field_confidence\": {\n    \"vendor_name\": 1.0,\n    \"vendor_tax_id\": 1.0,\n    \"invoice_number\": 1.0,\n    \"po_number\": 1.0,\n    \"invoice_date\": 1.0,\n    \"due_date\": 1.0,\n    \"currency\": 1.0,\n    \"subtotal\": 1.0,\n    \"tax\": 1.0,\n    \"total\": 1.0\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Laser printer toner, black\",\n      \"quantity\": 26,\n      \"unit_price\": 79650.0,\n      \"amount\": 2070900.0\n    },\n    {\n      \"description\": \"USB-C docking station\",\n      \"quantity\": 26,\n      \"unit_price\": 24530.0,\n      \"amount\": 637780.0\n    },\n    {\n      \"description\": \"Cable ties, pack of 1000\",\n      \"quantity\": 35,\n      \"unit_price\": 1739.0,\n      \"amount\": 60865.0\n    }\n  ]\n}"
+ }
+}

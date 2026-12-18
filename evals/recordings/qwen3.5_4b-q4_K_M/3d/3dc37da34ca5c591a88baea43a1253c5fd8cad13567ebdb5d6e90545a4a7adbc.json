@@ -1,0 +1,29 @@
+{
+ "model": "qwen3.5:4b-q4_K_M",
+ "created_at": "2026-12-18T17:00:30.003246Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 4485642792,
+ "load_duration": 905084,
+ "prompt_eval_count": 1780,
+ "prompt_eval_duration": 653164000,
+ "eval_count": 143,
+ "eval_duration": 3825546000,
+ "message": {
+  "role": "assistant",
+  "content": "The invoice has been billed for goods that were not received (no receipt exists for PO 4500200001). The compute_variance shows an over-bill of £740.00 on page 1 line 1. I will draft a credit memo request to ask the vendor to credit these lines.",
+  "tool_calls": [
+   {
+    "function": {
+     "name": "draft_credit_memo_request",
+     "arguments": {
+      "lines": [
+       "page 1 line 1"
+      ],
+      "reason": "Goods were billed but not received; no goods receipt exists for PO 4500200001."
+     }
+    }
+   }
+  ]
+ }
+}

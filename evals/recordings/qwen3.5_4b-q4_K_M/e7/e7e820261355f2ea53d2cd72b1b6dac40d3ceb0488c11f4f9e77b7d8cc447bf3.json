@@ -1,0 +1,16 @@
+{
+ "model": "qwen3.5:4b-q4_K_M",
+ "created_at": "2026-12-18T16:54:00.015173Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 14096852917,
+ "load_duration": 1011000,
+ "prompt_eval_count": 698,
+ "prompt_eval_duration": 1567438000,
+ "eval_count": 466,
+ "eval_duration": 12437996000,
+ "message": {
+  "role": "assistant",
+  "content": "{\n  \"vendor_name\": \"Nordwerk Industrietechnik GmbH\",\n  \"vendor_tax_id\": \"DE 274 918 365\",\n  \"invoice_number\": \"RE-2026-1217\",\n  \"po_number\": \"4500100031\",\n  \"invoice_date\": \"2026-05-12\",\n  \"due_date\": \"2026-06-12\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 3623.11,\n  \"tax\": 688.39,\n  \"total\": 4311.50,\n  \"field_confidence\": {\n    \"vendor_name\": 1,\n    \"vendor_tax_id\": 1,\n    \"invoice_number\": 1,\n    \"po_number\": 1,\n    \"invoice_date\": 1,\n    \"due_date\": 1,\n    \"currency\": 1,\n    \"subtotal\": 1,\n    \"tax\": 1,\n    \"total\": 1\n  },\n  \"line_items\": [\n    {\n      \"description\": \"USB-C docking station\",\n      \"quantity\": 20,\n      \"unit_price\": 152.5,\n      \"amount\": 3050.0\n    },\n    {\n      \"description\": \"Industrial shelving bracket\",\n      \"quantity\": 31,\n      \"unit_price\": 6.11,\n      \"amount\": 189.41\n    },\n    {\n      \"description\": \"Hand truck, folding\",\n      \"quantity\": 22,\n      \"unit_price\": 15.0,\n      \"amount\": 330.0\n    },\n    {\n      \"description\": \"Industrial shelving bracket\",\n      \"quantity\": 1,\n      \"unit_price\": 53.7,\n      \"amount\": 53.7\n    }\n  ]\n}"
+ }
+}

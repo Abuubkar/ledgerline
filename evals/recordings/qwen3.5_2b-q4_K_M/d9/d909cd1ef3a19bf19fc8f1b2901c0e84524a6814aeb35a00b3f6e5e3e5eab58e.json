@@ -1,0 +1,29 @@
+{
+ "model": "qwen3.5:2b-q4_K_M",
+ "created_at": "2026-12-18T17:09:11.463987Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 3343320084,
+ "load_duration": 673750,
+ "prompt_eval_count": 1745,
+ "prompt_eval_duration": 361690000,
+ "eval_count": 227,
+ "eval_duration": 2976255000,
+ "message": {
+  "role": "assistant",
+  "content": "Now I have the PO details. The PO shows:\n- Line 1: Warehouse shelving unit, steel - quantity 6.0000, unit price 189.990000\n- Line 2: Safety gloves (box of 100) - quantity 10.0000, unit price 14.500000\n\nThe invoice shows the same lines with the same quantities and prices, so the billing amounts match what's expected from the PO. However, the `match` field indicates a `short_shipment` for line \"page 1 line 1\" - meaning 6 was billed but only 4 was received. This is an over-billed situation that needs to be addressed.\n\nI need to compute variance for each invoice line to confirm the billing amounts and get the exact amounts to credit.",
+  "tool_calls": [
+   {
+    "function": {
+     "name": "compute_variance",
+     "arguments": {
+      "lines": [
+       "page 1 line 1",
+       "page 1 line 2"
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

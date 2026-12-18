@@ -1,0 +1,26 @@
+{
+ "model": "qwen3.5:2b-q4_K_M",
+ "created_at": "2026-12-18T17:10:40.596403Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 2459501583,
+ "load_duration": 1026917,
+ "prompt_eval_count": 2195,
+ "prompt_eval_duration": 273965000,
+ "eval_count": 167,
+ "eval_duration": 2176366000,
+ "message": {
+  "role": "assistant",
+  "content": "I need to gather evidence with the tools, then propose exactly one action for a person to approve.\n\nThe invoice shows over-billing due to receiving more than was ordered (12 units billed vs 10 units ordered). The variance calculation confirms $29.00 over-billed.\n\nSince this is an over-billing situation where the vendor was charged more than received, I need to draft a credit memo request for the over-billed line \"page 1 line 1\". However, the system requires me to first get receipts before drafting the credit memo.\n\nLet me get the receipts first to confirm what was received.",
+  "tool_calls": [
+   {
+    "function": {
+     "name": "get_receipts",
+     "arguments": {
+      "po_number": "4500200001"
+     }
+    }
+   }
+  ]
+ }
+}

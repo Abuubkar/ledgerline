@@ -1,0 +1,26 @@
+{
+ "model": "qwen3.5:2b-q4_K_M",
+ "created_at": "2026-12-18T17:09:08.050667Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 2787277708,
+ "load_duration": 781375,
+ "prompt_eval_count": 1451,
+ "prompt_eval_duration": 893192000,
+ "eval_count": 143,
+ "eval_duration": 1867939000,
+ "message": {
+  "role": "assistant",
+  "content": "The invoice shows a `match` with code `short_shipment` for line `page 1 line 1`, indicating that the billed quantity (6) exceeds the received quantity (4). This is an over-billed situation.\n\nI need to gather evidence using the tools:\n1. First, get the purchase order details to confirm the PO price and expected quantities.\n2. Then compute variance for each invoice line to see the actual billing vs due amounts.\n\nLet me start by getting the purchase order details.",
+  "tool_calls": [
+   {
+    "function": {
+     "name": "get_po",
+     "arguments": {
+      "po_number": "4500200001"
+     }
+    }
+   }
+  ]
+ }
+}

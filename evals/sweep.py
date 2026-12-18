@@ -25,7 +25,10 @@ from ledgerline_api.settings import settings
 EVALS = Path(__file__).resolve().parent
 # llama3.1:8b and qwen2.5:14b-instruct were planned and skipped (the user's call: download size and heat on a 16 GB laptop).
 # qwen3.5 pinned to its q4_K_M build: the bare tag downloads different builds on different machines.
-MODELS = ["gemma4:12b", "qwen2.5:7b-instruct", "qwen3.5:9b-q4_K_M"]
+# Slice 10 added the candidates from model-bench's quick test (2026-12-18): two smaller Qwen3.5s, Granite 4.1 and
+# gemma4's QAT build (same model, Q4_0 quantization-aware weights).
+MODELS = ["gemma4:12b", "qwen2.5:7b-instruct", "qwen3.5:9b-q4_K_M", "gemma4:12b-it-qat", "granite4.1:8b",
+          "qwen3.5:4b-q4_K_M", "qwen3.5:2b-q4_K_M"]
 
 
 def folder(model: str) -> Path:

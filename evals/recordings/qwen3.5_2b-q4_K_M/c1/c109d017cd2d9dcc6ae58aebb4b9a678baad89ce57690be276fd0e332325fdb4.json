@@ -1,0 +1,26 @@
+{
+ "model": "qwen3.5:2b-q4_K_M",
+ "created_at": "2026-12-18T17:10:22.115185Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 1520843417,
+ "load_duration": 654250,
+ "prompt_eval_count": 1631,
+ "prompt_eval_duration": 238745000,
+ "eval_count": 98,
+ "eval_duration": 1276086000,
+ "message": {
+  "role": "assistant",
+  "content": "The purchase order number A22-2026-122 was not found. This means there's no PO associated with this invoice, which is a clear reason to propose holding the invoice. Let me also check the receipts to confirm what was received against any potential PO.",
+  "tool_calls": [
+   {
+    "function": {
+     "name": "get_receipts",
+     "arguments": {
+      "po_number": "A22-2026-122"
+     }
+    }
+   }
+  ]
+ }
+}

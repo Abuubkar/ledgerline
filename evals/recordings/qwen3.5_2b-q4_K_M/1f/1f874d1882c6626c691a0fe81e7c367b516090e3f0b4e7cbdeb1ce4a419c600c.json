@@ -1,0 +1,16 @@
+{
+ "model": "qwen3.5:2b-q4_K_M",
+ "created_at": "2026-12-18T17:03:25.03511Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 5030429166,
+ "load_duration": 656166,
+ "prompt_eval_count": 590,
+ "prompt_eval_duration": 637471000,
+ "eval_count": 335,
+ "eval_duration": 4386445000,
+ "message": {
+  "role": "assistant",
+  "content": "{\n  \"vendor_name\": \"Brightline Office Supply LLC\",\n  \"vendor_tax_id\": \"84-1937465\",\n  \"invoice_number\": \"INV-2026-1084\",\n  \"po_number\": null,\n  \"invoice_date\": \"2026-07-04\",\n  \"due_date\": \"2026-08-04\",\n  \"currency\": \"USD\",\n  \"subtotal\": 1004.25,\n  \"tax\": 80.34,\n  \"total\": 1084.59,\n  \"field_confidence\": {\n    \"vendor_name\": 1.0,\n    \"vendor_tax_id\": 1.0,\n    \"invoice_number\": 1.0,\n    \"po_number\": 1.0,\n    \"invoice_date\": 1.0,\n    \"due_date\": 1.0,\n    \"currency\": 1.0,\n    \"subtotal\": 1.0,\n    \"tax\": 1.0,\n    \"total\": 1.0,\n    \"line_items\": 1.0\n  },\"line_items\": [\n    {\n      \"description\": \"Hand truck, folding\",\n      \"quantity\": 39,\n      \"unit_price\": 25.75,\n      \"amount\": 1004.25\n    }\n  ]\n}"
+ }
+}

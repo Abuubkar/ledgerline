@@ -1,0 +1,16 @@
+{
+ "model": "qwen3.5:2b-q4_K_M",
+ "created_at": "2026-12-18T17:07:41.142578Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 4862156125,
+ "load_duration": 572875,
+ "prompt_eval_count": 613,
+ "prompt_eval_duration": 666779000,
+ "eval_count": 315,
+ "eval_duration": 4187600000,
+ "message": {
+  "role": "assistant",
+  "content": "{\n  \"vendor_name\": \"Alpenblick Logistik AG\",\n  \"vendor_tax_id\": \"CHE-123.456.789\",\n  \"invoice_number\": \"AB-2026-1364\",\n  \"po_number\": \"4500100052\",\n  \"invoice_date\": \"2026-02-04\",\n  \"due_date\": \"2026-03-04\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 1875.5,\n  \"tax\": 150.04,\n  \"total\": 2025.54,\n  \"field_confidence\": {\"vendor_name\": 1.0, \"vendor_tax_id\": 1.0, \"invoice_number\": 1.0, \"po_number\": 1.0, \"invoice_date\": 1.0, \"due_date\": 1.0, \"currency\": 1.0, \"subtotal\": 1.0, \"tax\": 1.0, \"total\": 1.0},\"line_items\": [\n    {\n      \"description\": \"A4 copy paper, 5 reams\",\n      \"quantity\": 5,\n      \"unit_price\": 31,\n      \"amount\": 1875.5\n    }\n  ]\n}"
+ }
+}

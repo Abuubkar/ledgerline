@@ -1,0 +1,16 @@
+{
+ "model": "qwen3.5:4b-q4_K_M",
+ "created_at": "2026-12-18T16:41:14.319409Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 42045959292,
+ "load_duration": 1216750,
+ "prompt_eval_count": 615,
+ "prompt_eval_duration": 5633141000,
+ "eval_count": 319,
+ "eval_duration": 36307473000,
+ "message": {
+  "role": "assistant",
+  "content": "{\n  \"vendor_name\": \"Harbourside Catering Ltd\",\n  \"vendor_tax_id\": \"GB 482 1937 56\",\n  \"invoice_number\": \"NW-2026-1014\",\n  \"po_number\": \"4500100002\",\n  \"invoice_date\": \"2026-02-10\",\n  \"due_date\": \"2026-03-10\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 3572.0,\n  \"tax\": 714.4,\n  \"total\": 4286.4,\n  \"field_confidence\": {\n    \"vendor_name\": 1,\n    \"vendor_tax_id\": 1,\n    \"invoice_number\": 1,\n    \"po_number\": 1,\n    \"invoice_date\": 1,\n    \"due_date\": 1,\n    \"currency\": 1,\n    \"subtotal\": 1,\n    \"tax\": 1,\n    \"total\": 1\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Industrial shelving bracket\",\n      \"quantity\": 16,\n      \"unit_price\": 223.25,\n      \"amount\": 3572.0\n    }\n  ]\n}"
+ }
+}

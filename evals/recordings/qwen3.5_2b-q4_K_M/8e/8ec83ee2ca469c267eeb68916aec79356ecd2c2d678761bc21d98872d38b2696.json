@@ -1,0 +1,26 @@
+{
+ "model": "qwen3.5:2b-q4_K_M",
+ "created_at": "2026-12-18T17:08:41.136424Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 2798142458,
+ "load_duration": 1264583,
+ "prompt_eval_count": 1611,
+ "prompt_eval_duration": 1289149000,
+ "eval_count": 113,
+ "eval_duration": 1476872000,
+ "message": {
+  "role": "assistant",
+  "content": "The invoice shows two lines with unit prices that differ from the PO price, exceeding the 1% tolerance. This indicates a price variance issue where the vendor billed more than expected for those lines. I need to gather evidence using the tools to confirm this and then propose an action.\n\nLet me first get the purchase order details to verify the PO prices against the invoice line prices.",
+  "tool_calls": [
+   {
+    "function": {
+     "name": "get_po",
+     "arguments": {
+      "po_number": "4500200001"
+     }
+    }
+   }
+  ]
+ }
+}

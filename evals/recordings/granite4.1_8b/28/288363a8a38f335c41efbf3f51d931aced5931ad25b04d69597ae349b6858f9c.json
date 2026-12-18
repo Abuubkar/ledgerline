@@ -1,0 +1,29 @@
+{
+ "model": "granite4.1:8b",
+ "created_at": "2026-12-18T16:31:42.954388Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 29494313417,
+ "load_duration": 18770517042,
+ "prompt_eval_count": 1507,
+ "prompt_eval_duration": 8076263000,
+ "eval_count": 55,
+ "eval_duration": 2629780000,
+ "message": {
+  "role": "assistant",
+  "content": "",
+  "tool_calls": [
+   {
+    "function": {
+     "name": "draft_credit_memo_request",
+     "arguments": {
+      "lines": [
+       "page 1 line 1"
+      ],
+      "reason": "Unit price exceeds PO price by 5% and quantity received is less than billed (1 vs 2)."
+     }
+    }
+   }
+  ]
+ }
+}

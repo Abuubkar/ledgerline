@@ -1,0 +1,26 @@
+{
+ "model": "qwen3.5:2b-q4_K_M",
+ "created_at": "2026-12-18T17:08:30.640427Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 3064111042,
+ "load_duration": 756625,
+ "prompt_eval_count": 1389,
+ "prompt_eval_duration": 1431949000,
+ "eval_count": 125,
+ "eval_duration": 1624930000,
+ "message": {
+  "role": "assistant",
+  "content": "The invoice shows a unit price of 18.87 on the line, but the PO price is 18.50. This is a price variance (the billed amount exceeds what was ordered). The problem indicates this should be handled via `draft_credit_memo_request` for the over-billed lines.\n\nLet me first get the purchase order details to confirm the PO price and then compute the variance for the line.",
+  "tool_calls": [
+   {
+    "function": {
+     "name": "get_po",
+     "arguments": {
+      "po_number": "4500200001"
+     }
+    }
+   }
+  ]
+ }
+}

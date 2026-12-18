@@ -1,0 +1,16 @@
+{
+ "model": "qwen3.5:2b-q4_K_M",
+ "created_at": "2026-12-18T17:06:18.449371Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 7035545417,
+ "load_duration": 675000,
+ "prompt_eval_count": 1093,
+ "prompt_eval_duration": 1052493999,
+ "eval_count": 457,
+ "eval_duration": 5973544000,
+ "message": {
+  "role": "assistant",
+  "content": "{\n  \"vendor_name\": \"Pacific Rim Packaging Inc.\",\n  \"vendor_tax_id\": \"91-2846573\",\n  \"invoice_number\": \"PR-2026-1287\",\n  \"po_number\": null,\n  \"invoice_date\": \"2026-01-15\",\n  \"due_date\": \"2026-02-15\",\n  \"currency\": \"USD\",\n  \"subtotal\": \"6394.92\",\n  \"tax\": \"511.59\",\n  \"total\": \"6906.51\",\n  \"field_confidence\": {\n    \"vendor_name\": 1.0,\n    \"vendor_tax_id\": 1.0,\n    \"invoice_number\": 1.0,\n    \"po_number\": 1.0,\n    \"invoice_date\": 1.0,\n    \"due_date\": 1.0,\n    \"currency\": 1.0,\n    \"subtotal\": 1.0,\n    \"tax\": 1.0,\n    \"total\": 1.0\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Thermal labels\",\n      \"quantity\": \"100x150\",\n      \"unit_price\": \"25\",\n      \"amount\": \"5,018.75\",\"page\": 1\n    },\n    {\n      \"description\": \"Laser printer toner, black\",\n      \"quantity\": \"35\",\n      \"unit_price\": \"33.75\",\n      \"amount\": \"1,181.25\",\n      \"page\": 1\n    },\n    {\n      \"description\": \"Ergonomic office chair\",\n      \"quantity\": \"22\",\n      \"unit_price\": \"8.86\",\n      \"amount\": \"194.92\",\n      \"page\": 1\n    }\n  ]\n}"
+ }
+}

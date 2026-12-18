@@ -1,0 +1,29 @@
+{
+ "model": "granite4.1:8b",
+ "created_at": "2026-12-18T16:27:58.594843Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 2964869334,
+ "load_duration": 3983250,
+ "prompt_eval_count": 1549,
+ "prompt_eval_duration": 554760000,
+ "eval_count": 50,
+ "eval_duration": 2387924000,
+ "message": {
+  "role": "assistant",
+  "content": "",
+  "tool_calls": [
+   {
+    "function": {
+     "name": "draft_credit_memo_request",
+     "arguments": {
+      "lines": [
+       "page 1 line 1"
+      ],
+      "reason": "Unit price exceeds PO price by 2.00% (overbilled 14.80)"
+     }
+    }
+   }
+  ]
+ }
+}

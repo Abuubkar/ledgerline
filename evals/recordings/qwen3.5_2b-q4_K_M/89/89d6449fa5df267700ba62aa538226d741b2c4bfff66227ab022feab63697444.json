@@ -1,0 +1,16 @@
+{
+ "model": "qwen3.5:2b-q4_K_M",
+ "created_at": "2026-12-18T17:07:54.214287Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 6138560167,
+ "load_duration": 589833,
+ "prompt_eval_count": 686,
+ "prompt_eval_duration": 732088000,
+ "eval_count": 411,
+ "eval_duration": 5394915000,
+ "message": {
+  "role": "assistant",
+  "content": "{\n  \"vendor_name\": \"Nordwerk Industrietechnik GmbH\",\n  \"vendor_tax_id\": \"DE 274 918 365\",\n  \"invoice_number\": \"RE-2026-1385\",\n  \"po_number\": null,\n  \"invoice_date\": \"2026-08-17\",\n  \"due_date\": \"2026-09-17\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 2599.0,\n  \"tax\": 493.81,\n  \"total\": 3092.81,\n  \"field_confidence\": {\"vendor_name\": 1.0, \"vendor_tax_id\": 1.0, \"invoice_number\": 1.0, \"po_number\": 1.0, \"invoice_date\": 1.0, \"due_date\": 1.0, \"currency\": 1.0, \"subtotal\": 1.0, \"tax\": 1.0, \"total\": 1.0},\n  \"line_items\": [\n    {\n      \"description\": \"Pallet wrap film, 500 m\",\n      \"quantity\": 32,\n      \"unit_price\": 7.6,\n      \"amount\": 243.2\n    },\n    {\n      \"description\": \"Server rack screws, M6\",\n      \"quantity\": 21,\n      \"unit_price\": 11.0,\n      \"amount\": 231.0\n    },\n    {\n      \"description\": \"USB-C docking station\",\n      \"quantity\": 32,\n      \"unit_price\": 66.4,\n      \"amount\": 2124.8\n    }\n  ]\n}"
+ }
+}
