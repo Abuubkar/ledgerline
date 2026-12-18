@@ -469,7 +469,7 @@ Reports: [test split](../evals/test-split/REPORT.md), [scans](../evals/scans/REP
 - **Worse on real invoices, for one reason: the dollar sign.** On 5 US invoices that print only `$` (r02, r04, r07,
   r22, r25), gemma4:12b wrote currency `USD`; the QAT build left it empty, as the prompt says (copy what's printed).
   Without a currency no amount converts, so those totals and 29 lines went empty and the invoices went to
-  `exception`. Every other difference is a line or two. The fix is the parked "currency from the purchase order"
-  item in docs/backlog.md, which helps both models; it's the next slice.
+  `exception`. Every other difference is a line or two. The parked "currency from the purchase order" item in
+  docs/backlog.md wouldn't change this set: these invoices cite no PO in the ERP, and vendors carry no currency.
 - **The order worksheet (r11)** no longer gets an invoice number it doesn't have.
 

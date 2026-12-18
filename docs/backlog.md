@@ -12,12 +12,14 @@ archived first.
 - **What:** US invoices print `$`, never "USD". Ledgerline reads no currency, can't convert any amount, and sends the
   invoice to `exception` with the total and line amounts empty. On the real set this emptied the total on 14 of 23 invoices (a 15th timed out).
   With gemma4:12b-it-qat (the default since ADR 0025) it's 19 of 23: gemma4:12b had guessed `USD` from `$` on 5 of
-  them. **Next slice.**
+  them.
 - **Fix:** keep the model copying what's printed, but when the currency is missing and the invoice cites a PO (or
   the vendor master has one), take the currency from there before converting amounts. Never guess from the
   symbol alone (`$` is also CAD, AUD...).
-- **Cost:** a small change in the extraction job plus tests; rerun the real set. **Found:** real-invoice eval,
-  2026-11-01 (ADR 0022).
+- **Cost:** PO currency alone is a small change in the extraction job plus tests, but it doesn't move the real set
+  (its ad invoices cite no PO in the ERP). Vendor currency needs a migration (`vendors.default_currency`, additive)
+  and a vendor-master fixture for the real set's 23 stations so the eval can measure it. **Found:** real-invoice
+  eval, 2026-11-01 (ADR 0022); scoped 2026-12-19.
 
 ### Check VAT IDs before trusting them
 

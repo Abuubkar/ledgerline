@@ -348,8 +348,11 @@ was started for the sweep and quit afterwards; it adds about 2 GB to a machine t
 - *Found by:* comparing the two real-set runs invoice by invoice, not the averages. Five invoices that print only `$`
   account for all of it: gemma4:12b wrote `USD`, the QAT build left the currency empty, and no amount converts
   without one.
-- *Did:* switched anyway, with the drop written into ADR 0025, and made "currency from the purchase order" the next
-  slice. The QAT build's behaviour is the one the prompt asks for; the gap is a missing feature, not a misread.
+- *Did:* switched anyway, with the drop written into ADR 0025. The QAT build's behaviour is the one the prompt asks
+  for; the gap is a missing feature, not a misread.
+- *Then found:* the parked fix ("currency from the purchase order") can't help this set: its ad invoices cite no PO
+  in the ERP, and vendors carry no currency. Corrected in ADR 0025 and the backlog, which now says what a
+  measurable fix needs (a vendor currency column and a vendor fixture for the real set). Parked.
 - *Alternatives:* keep gemma4:12b until the currency fix lands (keeps a slower model for a guess that happens to be
   right on US invoices); prompt the model to infer a currency from the symbol (wrong for CAD, AUD and others).
 
