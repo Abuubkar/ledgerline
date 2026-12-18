@@ -1,5 +1,5 @@
 ---
-status: accepted
+status: superseded by 0025
 date: 2026-10-30
 ---
 
@@ -14,6 +14,10 @@ date: 2026-10-30
 > Google's quantization-aware Q4_0 build, matched gemma4:12b on every dev-split number at 23% more invoices per
 > hour and 0.7 GB less memory. gemma4:12b stays the default until the QAT build passes the held-out test split;
 > switching would then be a settings change, recorded in a new ADR that supersedes this one.
+>
+> **Superseded, 2026-12-18:** the QAT build passed the held-out test split (100% header fields, 100% line items,
+> 10/10 agent actions) and is the default from slice 11: [ADR 0025](0025-default-model-gemma4-qat.md). The rest of
+> this ADR (Ollama on the host, schema in `format`, `think: false`) still holds.
 
 Invoice extraction (and later the exception agent and scanned pages) uses `gemma4:12b` served by Ollama on
 the developer's Mac, called through the official `ollama` Python client with a JSON schema in `format`,

@@ -16,8 +16,8 @@ scenarios), reference Mac, one model call at a time. Full table and recommendati
 
 | Model | Prompts | Header avg / lowest field | Line F1 | Agent | Page p50 / p95 | Invoices/h | Memory | Measured |
 |---|---|---|---|---|---|---|---|---|
-| **gemma4:12b** (default) | extract-page/4, agent/1 | 100% / 100% | 99.3% | 15/15 | 34 / 42 s | 73 | 8.6 GB | 2026-11-01, slice 6c (memory: slice 10) |
-| gemma4:12b-it-qat | extract-page/4, agent/1 | 100% / 100% | 99.3% | 15/15 | 27 / 39 s | 90 | 7.9 GB | 2026-12-18, slice 10 |
+| **gemma4:12b-it-qat** (default, ADR 0025) | extract-page/4, agent/1 | 100% / 100% | 99.3% | 15/15 | 27 / 39 s | 90 | 7.9 GB | 2026-12-18, slice 10 |
+| gemma4:12b (default until slice 11) | extract-page/4, agent/1 | 100% / 100% | 99.3% | 15/15 | 34 / 42 s | 73 | 8.6 GB | 2026-11-01, slice 6c (memory: slice 10) |
 | qwen3.5:4b-q4_K_M | extract-page/4, agent/1 | 99.8% / 97.5% (subtotal) | 97.8% | 14/15 | 12 / 46 s | 150 | 3.9 GB | 2026-12-18, slice 10 |
 | qwen3.5:9b-q4_K_M | extract-page/4, agent/1 | 99.0% / 90.0% (tax ID) | 99.3% | 14/15 | 21 / 27 s | 115 | 7.0 GB | 2026-11-01, slice 6c (memory: slice 10) |
 | granite4.1:8b | extract-page/4, agent/1 | 99.0% / 95.0% (subtotal, total) | 96.4% | 13/15 | 16 / 20 s | 149 | 6.6 GB | 2026-12-18, slice 10 |
@@ -398,8 +398,10 @@ The dashboard is `infra/grafana/dashboards/pipeline.json` (19 panels; generated 
 
 ## Scans and real invoices (gemma4:12b, `extract-page/4`)
 
-Two sets beside the golden set, measured and not gated (ADR 0022). Reports: [evals/scans/REPORT.md](../evals/scans/REPORT.md),
-[evals/scans/test-split/REPORT.md](../evals/scans/test-split/REPORT.md), [evals/real/REPORT.md](../evals/real/REPORT.md).
+Two sets beside the golden set, measured and not gated (ADR 0022). Reports, archived when the default changed
+(slice 11): [scans](../evals/archive/2026-12-18-gemma4-12b-default/scans/REPORT.md),
+[scans test](../evals/archive/2026-12-18-gemma4-12b-default/scans/test-split/REPORT.md),
+[real](../evals/archive/2026-12-18-gemma4-12b-default/real/REPORT.md).
 
 | Set | Header | Lines F1 | Calibration error | Page p50 / p95 | Statuses |
 |---|---|---|---|---|---|
@@ -442,3 +444,32 @@ What it shows (details and recommendation in [evals/SWEEP.md](../evals/SWEEP.md)
 - **qwen3.5:2b misses three gates**: PO number 70%, line F1 83.3%.
 - **Memory** for all seven was remeasured on a fresh load; gemma4:12b's 8.7 GB is now 8.6 GB and qwen3.5:9b's 6.6 GB
   is now 7.0 GB (Ollama 0.40.6 here; the cause of the change wasn't investigated).
+
+## Slice 11: default model gemma4:12b-it-qat (2026-12-18)
+
+Before switching (ADR 0025), the QAT build ran everything gemma4:12b had run as the default, live on Ollama 0.40.6:
+the held-out test split, both scans splits and the real set. gemma4:12b's reports moved to
+[evals/archive/2026-12-18-gemma4-12b-default/](../evals/archive/2026-12-18-gemma4-12b-default/README.md).
+
+| Set | gemma4:12b | gemma4:12b-it-qat |
+|---|---|---|
+| Golden dev: header / line F1 / agent | 100% / 99.3% / 15/15 | 100% / 99.3% / 15/15 |
+| Golden test (gated): header avg / lowest, line F1, agent | 99.5% / 95.0%, 97.1%, 10/10 | **100% / 100%, 100%, 10/10** |
+| Scans dev (8): header avg / lowest, line F1, calibration error | 91.2% / 50.0% (VAT ID), 81.0%, 8.9% | **97.5% / 87.5%** (VAT ID, due date), **100%**, **2.6%** |
+| Scans test (4): header avg / lowest, line F1 | 97.5% / 75.0%, 100% | 100% / 100%, 100% |
+| Real (23 invoices): number, date, total | 91.3%, 91.3%, **34.8%** | 91.3%, 95.7%, 17.4% |
+| Real: line F1 | **37.0%** (104 of 267) | 26.2% (74 of 267) |
+| Page p50 / p95: golden test, real | 33 / 47 s, 80 / 147 s | 24 / 31 s, 47 / 115 s |
+
+Reports: [test split](../evals/test-split/REPORT.md), [scans](../evals/scans/REPORT.md),
+[scans test](../evals/scans/test-split/REPORT.md), [real](../evals/real/REPORT.md).
+
+- **Better on every gated split and on scans**: it read the tilted scan (g13) that gemma4:12b sent to `exception`,
+  and misread one VAT ID in 8 scans instead of 4.
+- **Worse on real invoices, for one reason: the dollar sign.** On 5 US invoices that print only `$` (r02, r04, r07,
+  r22, r25), gemma4:12b wrote currency `USD`; the QAT build left it empty, as the prompt says (copy what's printed).
+  Without a currency no amount converts, so those totals and 29 lines went empty and the invoices went to
+  `exception`. Every other difference is a line or two. The fix is the parked "currency from the purchase order"
+  item in docs/backlog.md, which helps both models; it's the next slice.
+- **The order worksheet (r11)** no longer gets an invoice number it doesn't have.
+
