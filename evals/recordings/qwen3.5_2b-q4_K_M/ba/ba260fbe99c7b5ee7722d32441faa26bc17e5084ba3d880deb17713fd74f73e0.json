@@ -1,0 +1,16 @@
+{
+ "model": "qwen3.5:2b-q4_K_M",
+ "created_at": "2026-12-18T17:07:02.971918Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 6040371583,
+ "load_duration": 656458,
+ "prompt_eval_count": 642,
+ "prompt_eval_duration": 670825000,
+ "eval_count": 404,
+ "eval_duration": 5364442000,
+ "message": {
+  "role": "assistant",
+  "content": "{\n  \"vendor_name\": \"Nordwerk Industrietechnik GmbH\",\n  \"vendor_tax_id\": \"DE 274 918 365\",\n  \"invoice_number\": \"RE-2026-1343\",\n  \"po_number\": null,\n  \"invoice_date\": \"2026-05-21\",\n  \"due_date\": \"2026-06-21\",\n  \"currency\": \"EUR\",\n  \"subtotal\": null,\n  \"tax\": null,\n  \"total\": null,\n  \"field_confidence\": {\"vendor_name\": 1.0, \"vendor_tax_id\": 1.0, \"invoice_number\": 1.0, \"po_number\": 1.0, \"invoice_date\": 1.0, \"due_date\": 1.0, \"currency\": 1.0, \"subtotal\": 0.0, \"tax\": 0.0, \"total\": 0.0},\n  \"line_items\": [\n    {\n      \"description\": \"Hand truck, folding\",\n      \"quantity\": 2,\n      \"unit_price\": 207.50,\n      \"amount\": 415.00\n    },\n    {\n      \"description\": \"Pallet wrap film, 500 m\",\n      \"quantity\": 10,\n      \"unit_price\": 50.30,\n      \"amount\": 503.00\n    },\n    {\n      \"description\": \"Cable ties, pack of 1000\",\n      \"quantity\": 39,\n      \"unit_price\": 48.10,\n      \"amount\": 1875.90\n    }\n  ]\n}"
+ }
+}

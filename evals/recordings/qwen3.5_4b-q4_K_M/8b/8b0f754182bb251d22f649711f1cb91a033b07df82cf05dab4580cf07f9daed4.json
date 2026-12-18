@@ -1,0 +1,26 @@
+{
+ "model": "qwen3.5:4b-q4_K_M",
+ "created_at": "2026-12-18T17:00:24.009555Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 1189069667,
+ "load_duration": 777625,
+ "prompt_eval_count": 1436,
+ "prompt_eval_duration": 243575000,
+ "eval_count": 36,
+ "eval_duration": 939667000,
+ "message": {
+  "role": "assistant",
+  "content": "",
+  "tool_calls": [
+   {
+    "function": {
+     "name": "get_po",
+     "arguments": {
+      "po_number": "4500200001"
+     }
+    }
+   }
+  ]
+ }
+}

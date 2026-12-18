@@ -1,0 +1,16 @@
+{
+ "model": "qwen3.5:2b-q4_K_M",
+ "created_at": "2026-12-18T17:02:43.096478Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 5901924625,
+ "load_duration": 606959,
+ "prompt_eval_count": 658,
+ "prompt_eval_duration": 706558000,
+ "eval_count": 395,
+ "eval_duration": 5189963000,
+ "message": {
+  "role": "assistant",
+  "content": "{\n  \"vendor_name\": \"Kawasemi Electronics K.K.\",\n  \"vendor_tax_id\": null,\n  \"invoice_number\": \"SK-2026-1063\",\n  \"po_number\": \"4500100009\",\n  \"invoice_date\": \"2026-05-05\",\n  \"due_date\": \"2026-06-05\",\n  \"currency\": \"JPY\",\n  \"subtotal\": null,\n  \"tax\": null,\n  \"total\": null,\n  \"field_confidence\": {\"vendor_name\": 1.0, \"vendor_tax_id\": 0.0, \"invoice_number\": 1.0, \"po_number\": 1.0, \"invoice_date\": 1.0, \"due_date\": 1.0, \"currency\": 1.0, \"subtotal\": 0.0, \"tax\": 0.0, \"total\": 0.0},\n  \"line_items\": [\n    {\n      \"description\": \"Hand truck, folding\",\n      \"quantity\": 15,\n      \"unit_price\": 5508,\n      \"amount\": 82620\n    },\n    {\n      \"description\": \"Thermal labels 100x150\",\n      \"quantity\": 23,\n      \"unit_price\": 64720,\n      \"amount\": 1488560\n    },\n    {\n      \"description\": \"Safety goggles, anti-fog\",\n      \"quantity\": 24,\n      \"unit_price\": 5084,\n      \"amount\": 122016\n    }\n  ]\n}"
+ }
+}

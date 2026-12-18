@@ -1,0 +1,26 @@
+{
+ "model": "granite4.1:8b",
+ "created_at": "2026-12-18T16:29:53.658718Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 24262974000,
+ "load_duration": 16815916875,
+ "prompt_eval_count": 1139,
+ "prompt_eval_duration": 6133987000,
+ "eval_count": 25,
+ "eval_duration": 1297159000,
+ "message": {
+  "role": "assistant",
+  "content": "",
+  "tool_calls": [
+   {
+    "function": {
+     "name": "get_receipts",
+     "arguments": {
+      "po_number": "4500200001"
+     }
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "model": "granite4.1:8b",
+ "created_at": "2026-12-18T16:30:46.617496Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 2830749750,
+ "load_duration": 3461042,
+ "prompt_eval_count": 1129,
+ "prompt_eval_duration": 1554306000,
+ "eval_count": 24,
+ "eval_duration": 1173513000,
+ "message": {
+  "role": "assistant",
+  "content": "",
+  "tool_calls": [
+   {
+    "function": {
+     "name": "get_po",
+     "arguments": {
+      "po_number": "4500200001"
+     }
+    }
+   }
+  ]
+ }
+}

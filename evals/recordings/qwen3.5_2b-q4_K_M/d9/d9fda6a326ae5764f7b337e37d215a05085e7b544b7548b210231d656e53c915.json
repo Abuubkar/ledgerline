@@ -1,0 +1,30 @@
+{
+ "model": "qwen3.5:2b-q4_K_M",
+ "created_at": "2026-12-18T17:08:43.812035Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 2604448542,
+ "load_duration": 668792,
+ "prompt_eval_count": 1926,
+ "prompt_eval_duration": 362671000,
+ "eval_count": 171,
+ "eval_duration": 2235335000,
+ "message": {
+  "role": "assistant",
+  "content": "The PO confirms the unit prices for all three lines: Torque wrench 89.50, Socket set 124.00, and Safety goggles 6.20. The invoice shows different unit prices (92.19, 127.72, 6.20), which exceeds the 1% tolerance. This is a price variance issue where the vendor billed more than expected for those lines.\n\nNow I need to use `compute_variance` to confirm the over-billed amounts and then draft a credit memo request for these lines.",
+  "tool_calls": [
+   {
+    "function": {
+     "name": "compute_variance",
+     "arguments": {
+      "lines": [
+       "page 1 line 1",
+       "page 1 line 2",
+       "page 1 line 3"
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

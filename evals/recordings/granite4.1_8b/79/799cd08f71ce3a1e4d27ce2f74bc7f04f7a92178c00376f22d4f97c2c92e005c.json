@@ -1,0 +1,16 @@
+{
+ "model": "granite4.1:8b",
+ "created_at": "2026-12-18T16:25:21.482835Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 11912409541,
+ "load_duration": 790541,
+ "prompt_eval_count": 495,
+ "prompt_eval_duration": 702561000,
+ "eval_count": 234,
+ "eval_duration": 11130450000,
+ "message": {
+  "role": "assistant",
+  "content": "{\n  \"vendor_name\": \"Nordwerk Industrietechnik GmbH\",\n  \"vendor_tax_id\": null,\n  \"invoice_number\": \"RE-2026-1343\",\n  \"po_number\": null,\n  \"invoice_date\": null,\n  \"due_date\": null,\n  \"currency\": \"EUR\",\n  \"subtotal\": \"16204.65\",\n  \"tax\": \"3078.88\",\n  \"total\": \"19283.53\",\n  \"field_confidence\": {\n    \"vendor_name\": 1,\n    \"vendor_tax_id\": 0,\n    \"invoice_number\": 1,\n    \"po_number\": 0,\n    \"invoice_date\": 0,\n    \"due_date\": 0,\n    \"currency\": 1,\n    \"subtotal\": 1,\n    \"tax\": 1,\n    \"total\": 1\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Ergonomic office chair\",\n      \"quantity\": 15,\n      \"unit_price\": 3.85,\n      \"amount\": 57.75\n    }\n  ]\n}"
+ }
+}

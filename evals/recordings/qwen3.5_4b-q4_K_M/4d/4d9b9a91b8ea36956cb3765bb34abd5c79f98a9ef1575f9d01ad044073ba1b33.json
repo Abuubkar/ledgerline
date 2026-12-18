@@ -1,0 +1,26 @@
+{
+ "model": "qwen3.5:4b-q4_K_M",
+ "created_at": "2026-12-18T17:00:15.530182Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 1464876334,
+ "load_duration": 861792,
+ "prompt_eval_count": 1582,
+ "prompt_eval_duration": 490604000,
+ "eval_count": 37,
+ "eval_duration": 967485000,
+ "message": {
+  "role": "assistant",
+  "content": "",
+  "tool_calls": [
+   {
+    "function": {
+     "name": "get_receipts",
+     "arguments": {
+      "po_number": "4500200001"
+     }
+    }
+   }
+  ]
+ }
+}

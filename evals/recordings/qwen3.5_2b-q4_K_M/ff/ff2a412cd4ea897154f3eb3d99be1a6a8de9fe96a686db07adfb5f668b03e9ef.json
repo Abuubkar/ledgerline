@@ -1,0 +1,27 @@
+{
+ "model": "qwen3.5:2b-q4_K_M",
+ "created_at": "2026-12-18T17:10:13.1443Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 2237662292,
+ "load_duration": 746625,
+ "prompt_eval_count": 1539,
+ "prompt_eval_duration": 226847000,
+ "eval_count": 153,
+ "eval_duration": 2004254000,
+ "message": {
+  "role": "assistant",
+  "content": "The `po_not_found` code isn't valid. Looking at the available reason codes, I need to use one of: `missing_po`, `duplicate`, `tax_mismatch`, `price_variance`, `short_shipment`, or `other`. Since the PO doesn't exist in the system, this would likely fall under `missing_po`.\n\nLet me try with `missing_po`:",
+  "tool_calls": [
+   {
+    "function": {
+     "name": "propose_hold",
+     "arguments": {
+      "reason_code": "missing_po",
+      "explanation": "Purchase order 4500999999 was not found in the ERP system. The invoice cannot be processed without a valid PO reference."
+     }
+    }
+   }
+  ]
+ }
+}

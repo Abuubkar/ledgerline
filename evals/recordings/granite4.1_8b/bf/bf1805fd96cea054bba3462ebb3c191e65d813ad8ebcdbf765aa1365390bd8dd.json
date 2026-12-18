@@ -1,0 +1,26 @@
+{
+ "model": "granite4.1:8b",
+ "created_at": "2026-12-18T16:32:47.594405Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 20416342042,
+ "load_duration": 13749984250,
+ "prompt_eval_count": 1064,
+ "prompt_eval_duration": 5685692000,
+ "eval_count": 21,
+ "eval_duration": 964916000,
+ "message": {
+  "role": "assistant",
+  "content": "",
+  "tool_calls": [
+   {
+    "function": {
+     "name": "get_vendor_history",
+     "arguments": {
+      "limit": 5
+     }
+    }
+   }
+  ]
+ }
+}

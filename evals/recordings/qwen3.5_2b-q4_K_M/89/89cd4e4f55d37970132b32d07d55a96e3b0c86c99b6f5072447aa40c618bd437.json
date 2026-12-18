@@ -1,0 +1,28 @@
+{
+ "model": "qwen3.5:2b-q4_K_M",
+ "created_at": "2026-12-18T17:10:35.173645Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 1817165208,
+ "load_duration": 986875,
+ "prompt_eval_count": 1676,
+ "prompt_eval_duration": 328980000,
+ "eval_count": 115,
+ "eval_duration": 1479625000,
+ "message": {
+  "role": "assistant",
+  "content": "Now I have the PO details showing that the ordered quantity is 10 units at $14.50 per unit, totaling $145.00. The invoice shows billed amount of $174.00 for line \"page 1 line 1\", which exceeds the PO price and quantity.\n\nLet me compute the variance to confirm the over-billing amount.",
+  "tool_calls": [
+   {
+    "function": {
+     "name": "compute_variance",
+     "arguments": {
+      "lines": [
+       "page 1 line 1"
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

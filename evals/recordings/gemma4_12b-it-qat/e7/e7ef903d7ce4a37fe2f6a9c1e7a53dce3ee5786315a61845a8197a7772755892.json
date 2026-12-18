@@ -1,0 +1,29 @@
+{
+ "model": "gemma4:12b-it-qat",
+ "created_at": "2026-12-18T16:04:51.819161Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 8805677708,
+ "load_duration": 2941541,
+ "prompt_eval_count": 1524,
+ "prompt_eval_duration": 5205760000,
+ "eval_count": 71,
+ "eval_duration": 3586400000,
+ "message": {
+  "role": "assistant",
+  "content": "",
+  "tool_calls": [
+   {
+    "function": {
+     "name": "draft_credit_memo_request",
+     "arguments": {
+      "lines": [
+       "page 1 line 1"
+      ],
+      "reason": "The vendor billed for 2 units but only 1 was received, and the unit price exceeds the PO price. Total over-billed amount is 713.90 USD."
+     }
+    }
+   }
+  ]
+ }
+}

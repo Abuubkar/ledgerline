@@ -1,0 +1,16 @@
+{
+ "model": "qwen3.5:2b-q4_K_M",
+ "created_at": "2026-12-18T17:05:17.747296Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 4940060500,
+ "load_duration": 752000,
+ "prompt_eval_count": 605,
+ "prompt_eval_duration": 639701000,
+ "eval_count": 325,
+ "eval_duration": 4290912999,
+ "message": {
+  "role": "assistant",
+  "content": "{\n  \"vendor_name\": \"Harbourside Catering Ltd\",\n  \"vendor_tax_id\": \"GB 482 1937 56\",\n  \"invoice_number\": \"NW-2026-1224\",\n  \"po_number\": null,\n  \"invoice_date\": \"2026-05-08\",\n  \"due_date\": \"2026-06-08\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 116.2,\n  \"tax\": 23.24,\n  \"total\": 139.44,\n  \"field_confidence\": {\"vendor_name\": 1.0, \"vendor_tax_id\": 1.0, \"invoice_number\": 1.0, \"po_number\": 1.0, \"invoice_date\": 1.0, \"due_date\": 1.0, \"currency\": 1.0, \"subtotal\": 1.0, \"tax\": 1.0, \"total\": 1.0, \"quantity\": 1.0, \"unit_price\": 1.0, \"amount\": 1.0},\"line_items\": [\n    {\n      \"description\": \"USB-C docking station\",\n      \"quantity\": 7,\n      \"unit_price\": 16.6,\n      \"amount\": 116.2\n    }\n  ]\n}"
+ }
+}

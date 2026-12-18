@@ -1,0 +1,16 @@
+{
+ "model": "qwen3.5:2b-q4_K_M",
+ "created_at": "2026-12-18T17:03:37.81612Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 6467255708,
+ "load_duration": 573166,
+ "prompt_eval_count": 627,
+ "prompt_eval_duration": 669270000,
+ "eval_count": 442,
+ "eval_duration": 5789548000,
+ "message": {
+  "role": "assistant",
+  "content": "{\n  \"vendor_name\": \"Pacific Rim Packaging Inc.\",\n  \"vendor_tax_id\": \"91-2846573\",\n  \"invoice_number\": \"PR-2026-1119\",\n  \"po_number\": null,\n  \"invoice_date\": \"2026-03-24\",\n  \"due_date\": \"2026-04-24\",\n  \"currency\": \"USD\",\n  \"subtotal\": null,\n  \"tax\": null,\n  \"total\": null,\n  \"field_confidence\": {\"vendor_name\": 1.0, \"vendor_tax_id\": 1.0, \"invoice_number\": 1.0, \"po_number\": 1.0, \"invoice_date\": 1.0, \"due_date\": 1.0, \"currency\": 1.0, \"subtotal\": 0.0, \"tax\": 0.0, \"total\": 0.0},\n  \"line_items\": [\n    {\n      \"description\": \"LED panel light\",\n      \"quantity\": 60,\n      \"unit_price\": 3.64,\n      \"amount\": 218.4\n    },\n    {\n      \"description\": \"A4 copy paper, 5 reams\",\n      \"quantity\": 7,\n      \"unit_price\": 69.50,\n      \"amount\": 486.5\n    },\n    {\n      \"description\": \"Laser printer toner, black\",\n      \"quantity\": 24,\n      \"unit_price\": 142.00,\n      \"amount\": 3408.0\n    },\n    {\n      \"description\": \"Safety goggles, anti-fog\",\n      \"quantity\": 40,\n      \"unit_price\": 27.60,\n      \"amount\": 1104.0\n    }\n  ]\n}"
+ }
+}

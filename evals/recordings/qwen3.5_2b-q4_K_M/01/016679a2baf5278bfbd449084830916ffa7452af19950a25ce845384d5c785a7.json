@@ -1,0 +1,27 @@
+{
+ "model": "qwen3.5:2b-q4_K_M",
+ "created_at": "2026-12-18T17:10:30.226315Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 2774318000,
+ "load_duration": 633042,
+ "prompt_eval_count": 1619,
+ "prompt_eval_duration": 301604000,
+ "eval_count": 189,
+ "eval_duration": 2466558000,
+ "message": {
+  "role": "assistant",
+  "content": "The error indicates that the `vendor_mismatch` code is not a valid reason code. Looking at the available options, I need to use one of: \"missing_po\", \"duplicate\", \"tax_mismatch\", \"price_variance\", \"short_shipment\", or \"other\". Since the problem states there's no PO and the PO number doesn't match the vendor, this seems like a case where the invoice is referencing an invalid PO.\n\nLet me try using \"missing_po\" as the reason code since there's no valid PO to reference:",
+  "tool_calls": [
+   {
+    "function": {
+     "name": "propose_hold",
+     "arguments": {
+      "reason_code": "missing_po",
+      "explanation": "PO 4500200001 does not match the vendor associated with this invoice. The invoice cites an invalid PO number, so it cannot be processed."
+     }
+    }
+   }
+  ]
+ }
+}

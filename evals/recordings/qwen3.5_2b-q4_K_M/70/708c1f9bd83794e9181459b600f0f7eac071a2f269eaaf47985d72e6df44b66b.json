@@ -1,0 +1,29 @@
+{
+ "model": "qwen3.5:2b-q4_K_M",
+ "created_at": "2026-12-18T17:09:43.725033Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 2030816750,
+ "load_duration": 807958,
+ "prompt_eval_count": 2547,
+ "prompt_eval_duration": 207464000,
+ "eval_count": 138,
+ "eval_duration": 1813111000,
+ "message": {
+  "role": "assistant",
+  "content": "Now I have the receipts showing that only 1 unit was received (as expected from the short_shipment issue). The over-billed amount is 713.90, which should be credited to the vendor.\n\nLet me draft the credit memo request with this information.",
+  "tool_calls": [
+   {
+    "function": {
+     "name": "draft_credit_memo_request",
+     "arguments": {
+      "lines": [
+       "page 1 line 1"
+      ],
+      "reason": "Short shipment: Only 1 unit received but 2 were billed for. Vendor should credit the over-billed amount of 713.90."
+     }
+    }
+   }
+  ]
+ }
+}

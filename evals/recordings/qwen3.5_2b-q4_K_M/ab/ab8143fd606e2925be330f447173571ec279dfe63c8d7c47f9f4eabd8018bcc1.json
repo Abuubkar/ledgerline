@@ -1,0 +1,26 @@
+{
+ "model": "qwen3.5:2b-q4_K_M",
+ "created_at": "2026-12-18T17:09:47.499965Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 1605621667,
+ "load_duration": 1381333,
+ "prompt_eval_count": 1559,
+ "prompt_eval_duration": 237046000,
+ "eval_count": 105,
+ "eval_duration": 1361900000,
+ "message": {
+  "role": "assistant",
+  "content": "Now I have the purchase order details. The PO shows one line for \"Buffet lunch, per person\" with quantity 40 and unit price 18.50, which totals 740.00.\n\nNext, I need to check the goods receipts against this PO to see if any were received.",
+  "tool_calls": [
+   {
+    "function": {
+     "name": "get_receipts",
+     "arguments": {
+      "po_number": "4500200001"
+     }
+    }
+   }
+  ]
+ }
+}

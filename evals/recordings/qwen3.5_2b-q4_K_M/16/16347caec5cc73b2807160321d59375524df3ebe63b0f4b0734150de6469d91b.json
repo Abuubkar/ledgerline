@@ -1,0 +1,26 @@
+{
+ "model": "qwen3.5:2b-q4_K_M",
+ "created_at": "2026-12-18T17:08:35.625658Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 1072926959,
+ "load_duration": 721292,
+ "prompt_eval_count": 2067,
+ "prompt_eval_duration": 239754000,
+ "eval_count": 64,
+ "eval_duration": 826726000,
+ "message": {
+  "role": "assistant",
+  "content": "I need to get the receipts first before I can draft a credit memo request. Let me retrieve the goods receipts for this PO.",
+  "tool_calls": [
+   {
+    "function": {
+     "name": "get_receipts",
+     "arguments": {
+      "po_number": "4500200001"
+     }
+    }
+   }
+  ]
+ }
+}

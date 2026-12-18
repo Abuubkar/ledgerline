@@ -1,0 +1,28 @@
+{
+ "model": "granite4.1:8b",
+ "created_at": "2026-12-18T16:27:49.882546Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 2116001334,
+ "load_duration": 2730292,
+ "prompt_eval_count": 1200,
+ "prompt_eval_duration": 746185000,
+ "eval_count": 26,
+ "eval_duration": 1361138000,
+ "message": {
+  "role": "assistant",
+  "content": "",
+  "tool_calls": [
+   {
+    "function": {
+     "name": "compute_variance",
+     "arguments": {
+      "lines": [
+       "page 1 line 1"
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

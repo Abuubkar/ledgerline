@@ -1,0 +1,26 @@
+{
+ "model": "qwen3.5:2b-q4_K_M",
+ "created_at": "2026-12-18T17:09:02.827833Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 1884141625,
+ "load_duration": 589375,
+ "prompt_eval_count": 2379,
+ "prompt_eval_duration": 238192000,
+ "eval_count": 123,
+ "eval_duration": 1636430000,
+ "message": {
+  "role": "assistant",
+  "content": "I need to gather evidence with the tools, then propose exactly one action for a person to approve.\n\nThe invoice shows a `short_shipment` problem for line \"page 1 line 1\" where the quantity billed (10) exceeds the quantity received (8). I need to confirm this and then propose an action.\n\nLet me first get the receipt details to verify what was actually received against the PO.",
+  "tool_calls": [
+   {
+    "function": {
+     "name": "get_receipts",
+     "arguments": {
+      "po_number": "4500200001"
+     }
+    }
+   }
+  ]
+ }
+}

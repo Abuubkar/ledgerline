@@ -1,0 +1,16 @@
+{
+ "model": "qwen3.5:2b-q4_K_M",
+ "created_at": "2026-12-18T17:05:23.944551Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 6175593833,
+ "load_duration": 552792,
+ "prompt_eval_count": 657,
+ "prompt_eval_duration": 700579000,
+ "eval_count": 415,
+ "eval_duration": 5469468000,
+ "message": {
+  "role": "assistant",
+  "content": "{\n  \"vendor_name\": \"Alpenblick Logistik AG\",\n  \"vendor_tax_id\": \"CHE-123.456.789\",\n  \"invoice_number\": \"AB-2026-1238\",\n  \"po_number\": \"4500100034\",\n  \"invoice_date\": \"2026-04-26\",\n  \"due_date\": \"2026-05-26\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 2621.23,\n  \"tax\": 209.69,\n  \"total\": 2830.92,\n  \"field_confidence\": {\"vendor_name\": 1.0, \"vendor_tax_id\": 1.0, \"invoice_number\": 1.0, \"po_number\": 1.0, \"invoice_date\": 1.0, \"due_date\": 1.0, \"currency\": 1.0, \"subtotal\": 1.0, \"tax\": 1.0, \"total\": 1.0},\n  \"line_items\": [\n    {\n      \"description\": \"LED panel light\",\n      \"quantity\": 60,\n      \"unit_price\": 15,\n      \"amount\": 900.0\n    },\n    {\n      \"description\": \"Safety goggles, anti-fog\",\n      \"quantity\": 6,\n      \"unit_price\": 8.31,\n      \"amount\": 49.86\n    },\n    {\n      \"description\": \"Laser printer toner, black\",\n      \"quantity\": 34,\n      \"unit_price\": 8.68,\n      \"amount\": 295.12\n    }\n  ]\n}"
+ }
+}

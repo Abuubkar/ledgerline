@@ -1,0 +1,29 @@
+{
+ "model": "qwen3.5:2b-q4_K_M",
+ "created_at": "2026-12-18T17:08:38.14543Z",
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 2455143083,
+ "load_duration": 779458,
+ "prompt_eval_count": 2207,
+ "prompt_eval_duration": 205902000,
+ "eval_count": 171,
+ "eval_duration": 2242937000,
+ "message": {
+  "role": "assistant",
+  "content": "Now I have the receipts showing that 40 units were received against PO 4500200001. The variance shows this line was over-billed by 1480 minor currency units (14.80 GBP). Since there's a price variance where the billed amount exceeds what was ordered, I need to propose a credit memo request for the over-billed line.",
+  "tool_calls": [
+   {
+    "function": {
+     "name": "draft_credit_memo_request",
+     "arguments": {
+      "lines": [
+       "page 1 line 1"
+      ],
+      "reason": "Unit price on invoice (18.87) exceeds PO price (18.50), indicating over-billing of 14.80 GBP due to supplier pricing discrepancy."
+     }
+    }
+   }
+  ]
+ }
+}

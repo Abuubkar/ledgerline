@@ -5,13 +5,46 @@ per-model reports in `evals/sweep/<model>/REPORT.md`. Speed and memory are for t
 
 | Model | Header avg | Lowest field | Line F1 | Schema valid | Calibration error | Agent | Time per page p50 / p95 | Tokens/s | Invoices/h | Memory |
 |---|---|---|---|---|---|---|---|---|---|---|
-| gemma4:12b | 100.0% | 100.0% | 99.3% | 100.0% | 0.0% | 100.0% | 34 / 42 s | 14.4 | 73 | 8.7 GB |
+| gemma4:12b | 100.0% | 100.0% | 99.3% | 100.0% | 0.0% | 100.0% | 34 / 42 s | 14.4 | 73 | 8.6 GB |
 | qwen2.5:7b-instruct | 98.2% | 90.0% | 99.3% | 100.0% | 0.0% | 66.7% | 14 / 19 s | 25.4 | 172 | 5.1 GB |
-| qwen3.5:9b-q4_K_M | 99.0% | 90.0% | 99.3% | 100.0% | 0.0% | 93.3% | 21 / 27 s | 21.8 | 115 | 6.6 GB |
+| qwen3.5:9b-q4_K_M | 99.0% | 90.0% | 99.3% | 100.0% | 0.0% | 93.3% | 21 / 27 s | 21.8 | 115 | 7.0 GB |
+| gemma4:12b-it-qat | 100.0% | 100.0% | 99.3% | 100.0% | 0.0% | 100.0% | 27 / 39 s | 18.3 | 90 | 7.9 GB |
+| granite4.1:8b | 99.0% | 95.0% | 96.4% | 100.0% | 0.5% | 86.7% | 16 / 20 s | 20.8 | 149 | 6.6 GB |
+| qwen3.5:4b-q4_K_M | 99.8% | 97.5% | 97.8% | 100.0% | 0.0% | 93.3% | 12 / 46 s | 28.9 | 150 | 3.9 GB |
+| qwen3.5:2b-q4_K_M | 95.7% | 70.0% | 83.3% | 100.0% | 0.0% | 93.3% | 6 / 7 s | 75.9 | 346 | 2.3 GB |
 
 <!-- recommendation -->
 
-## Recommendation (2026-11-01, prompts `extract-page/4` and `agent/1`)
+## Recommendation (2026-12-18, slice 10, prompts `extract-page/4` and `agent/1`)
+
+**Keep `gemma4:12b` as the default for now; `gemma4:12b-it-qat` is the replacement to confirm next.** Choosing is a
+person's call (`LLM_MODEL` in settings), and a switch should first pass the held-out test split (`make eval-test`
+with `LLM_MODEL=gemma4:12b-it-qat`), as gemma4:12b did in slice 6d.
+
+- **gemma4:12b-it-qat** (Google's quantization-aware build of the same model, Q4_0) **matched gemma4:12b on every
+  quality number**: 100% header fields, 99.3% line F1, 15/15 agent actions, and the same one failing invoice (g27,
+  2 of 8 lines missing). It also gathered the required evidence in all 15 scenarios (gemma4:12b: 14). It is
+  **23% faster** (90 vs 73 invoices/h, page p50 27 vs 34 s, agent p95 37 vs 66 s) and uses **0.7 GB less** (7.9 vs
+  8.6 GB). Identical scores on 40 invoices and 15 scenarios show no measurable loss, not proof of none.
+- **qwen3.5:4b-q4_K_M is the best value for speed and memory.** Passes every gate (99.8% header, 97.8% lines, 14/15
+  agent) at 150 invoices/h in 3.9 GB, less than half of gemma's memory. Its gaps:
+  - **Agent:** the same miss as qwen3.5:9b: a credit memo where the goods weren't received (should hold).
+  - **Amounts:** on g27 it wrote two unit prices as decimals of the major unit (9.51 for 9510 yen), which can't be
+    converted; on g29 it left a subtotal empty.
+  - A long tail: page p95 46 s against a p50 of 12 s.
+- **granite4.1:8b** passes the gates but is the weakest of those that do: 13/15 agent actions (held two credit memos;
+  the code guard refused two of its actions), hold reasons right 62.5% of the time, 96.4% line F1 (quantities read from
+  the description, as in "100x150"). 149 invoices/h in 6.6 GB.
+- **qwen3.5:2b-q4_K_M misses three gates** (header 95.7%, PO number 70%, line F1 83.3%), though it is by far the
+  fastest (346 invoices/h, 2.3 GB) and gets 14/15 agent actions. Not for extraction.
+- Unchanged from 2026-11-01: qwen3.5:9b (14/15 agent, 115/h) and qwen2.5:7b (10/15 agent, 172/h).
+
+All four new models were run live on Ollama 0.40.6 on 2026-12-18, one at a time with nothing else loaded; the first
+three are replays of their 2026-11-01 recordings, with identical numbers. Memory was remeasured for all seven on a
+fresh load (gemma4:12b 8.7 → 8.6 GB, qwen3.5:9b 6.6 → 7.0 GB). The candidates came from a quick local test of
+newer Ollama models that fit this machine (speed, memory, JSON and tool calls).
+
+## Earlier recommendation (2026-11-01, same prompts, first three models)
 
 **Keep `gemma4:12b` as the default.** It passes every gate with no failing header field, 99.3% of lines, and every
 agent action right. The cost is speed (73 invoices/h) and memory (8.7 GB of 16 GB).

@@ -1,0 +1,1096 @@
+{
+  "run": {
+    "set": "golden",
+    "model": "qwen3.5:2b-q4_K_M",
+    "extraction_prompt": "extract-page/4+repair-totals/4",
+    "agent_prompt": "agent/1",
+    "split": "dev",
+    "mode": "replayed",
+    "date": "2026-12-18",
+    "extraction_cases": 40,
+    "agent_cases": 15,
+    "concurrency": 1,
+    "recorded": 0,
+    "replayed": 0
+  },
+  "metrics": {
+    "header_macro_accuracy": 0.9574999999999999,
+    "header_min_field_accuracy": 0.7,
+    "field_accuracy": {
+      "vendor_name": 1.0,
+      "vendor_tax_id": 0.875,
+      "invoice_number": 1.0,
+      "po_number": 0.7,
+      "invoice_date": 1.0,
+      "due_date": 1.0,
+      "currency": 1.0,
+      "subtotal_minor": 1.0,
+      "tax_minor": 1.0,
+      "total_minor": 1.0
+    },
+    "line_precision": 0.8394160583941606,
+    "line_recall": 0.8273381294964028,
+    "line_f1": 0.8333333333333333,
+    "line_counts": {
+      "correct": "115",
+      "predicted": 137,
+      "gold": 139
+    },
+    "schema_validity": 1.0,
+    "calibration_error": 0.0,
+    "calibration_n": 374,
+    "status_accuracy": 0.875,
+    "statuses": {
+      "exception": 6,
+      "extracted": 34
+    },
+    "non_invoices": [],
+    "extraction_p50_s": 7.097775042,
+    "extraction_p95_s": 24.491626,
+    "page_p50_s": 5.598765416999999,
+    "page_p95_s": 7.0353625840000005,
+    "output_tokens_per_s": 75.92433885405127,
+    "invoices_per_hour": 345.8192355996726,
+    "agent_action_accuracy": 0.9333333333333333,
+    "agent_hold_reason_accuracy": 0.5,
+    "agent_evidence_complete": 0.7333333333333333,
+    "agent_guard_fires": 7,
+    "agent_p95_s": 14.3
+  },
+  "failures": [
+    {
+      "case": "g02",
+      "style": "right",
+      "pages": 1,
+      "status": "extracted",
+      "expected_status": "extracted",
+      "fields": {
+        "po_number": {
+          "gold": "4500100002",
+          "got": null
+        }
+      },
+      "lines": [],
+      "line_counts": [
+        1,
+        1
+      ],
+      "error": null
+    },
+    {
+      "case": "g03",
+      "style": "seikyu",
+      "pages": 1,
+      "status": "extracted",
+      "expected_status": "extracted",
+      "fields": {
+        "vendor_tax_id": {
+          "gold": "T9876543210987",
+          "got": null
+        }
+      },
+      "lines": [],
+      "line_counts": [
+        4,
+        4
+      ],
+      "error": null
+    },
+    {
+      "case": "g04",
+      "style": "boxed",
+      "pages": 1,
+      "status": "exception",
+      "expected_status": "extracted",
+      "fields": {},
+      "lines": [
+        {
+          "gold": {
+            "description": "Cable ties, pack of 1000",
+            "quantity": "29",
+            "unit_price": "7.58",
+            "amount_minor": 21982
+          },
+          "got": {
+            "description": "Cable ties, pack of 1000",
+            "quantity": "1000",
+            "unit_price": "29",
+            "amount_minor": 758
+          },
+          "similarity": 100
+        }
+      ],
+      "line_counts": [
+        3,
+        3
+      ],
+      "error": null
+    },
+    {
+      "case": "g05",
+      "style": "compact",
+      "pages": 1,
+      "status": "exception",
+      "expected_status": "exception",
+      "fields": {},
+      "lines": [
+        {
+          "gold": {
+            "description": "LED panel light 60x60",
+            "quantity": "15",
+            "unit_price": "82.70",
+            "amount_minor": 124050
+          },
+          "got": {
+            "description": "LED panel light",
+            "quantity": "60",
+            "unit_price": "82.7",
+            "amount_minor": 496200
+          },
+          "similarity": 83
+        }
+      ],
+      "line_counts": [
+        1,
+        1
+      ],
+      "error": null
+    },
+    {
+      "case": "g07",
+      "style": "german",
+      "pages": 2,
+      "status": "extracted",
+      "expected_status": "extracted",
+      "fields": {
+        "po_number": {
+          "gold": "4500100007",
+          "got": null
+        }
+      },
+      "lines": [],
+      "line_counts": [
+        4,
+        4
+      ],
+      "error": null
+    },
+    {
+      "case": "g08",
+      "style": "right",
+      "pages": 2,
+      "status": "extracted",
+      "expected_status": "extracted",
+      "fields": {
+        "po_number": {
+          "gold": "4500100008",
+          "got": null
+        }
+      },
+      "lines": [],
+      "line_counts": [
+        5,
+        5
+      ],
+      "error": null
+    },
+    {
+      "case": "g09",
+      "style": "seikyu",
+      "pages": 3,
+      "status": "exception",
+      "expected_status": "extracted",
+      "fields": {
+        "vendor_tax_id": {
+          "gold": "T9876543210987",
+          "got": null
+        }
+      },
+      "lines": [
+        {
+          "gold": {
+            "description": "Thermal labels 100x150",
+            "quantity": "14",
+            "unit_price": "27750",
+            "amount_minor": 388500
+          },
+          "got": {
+            "description": "Thermal labels 100x150",
+            "quantity": "100",
+            "unit_price": "14.0",
+            "amount_minor": 2775
+          },
+          "similarity": 100
+        }
+      ],
+      "line_counts": [
+        9,
+        9
+      ],
+      "error": null
+    },
+    {
+      "case": "g14",
+      "style": "right",
+      "pages": 1,
+      "status": "extracted",
+      "expected_status": "extracted",
+      "fields": {
+        "po_number": {
+          "gold": "4500100014",
+          "got": null
+        }
+      },
+      "lines": [],
+      "line_counts": [
+        3,
+        3
+      ],
+      "error": null
+    },
+    {
+      "case": "g17",
+      "style": "compact",
+      "pages": 2,
+      "status": "exception",
+      "expected_status": "extracted",
+      "fields": {},
+      "lines": [
+        {
+          "gold": {
+            "description": "LED panel light 60x60",
+            "quantity": "1",
+            "unit_price": "3.64",
+            "amount_minor": 364
+          },
+          "got": {
+            "description": "LED panel light",
+            "quantity": "60",
+            "unit_price": "3.64",
+            "amount_minor": 21840
+          },
+          "similarity": 83
+        }
+      ],
+      "line_counts": [
+        8,
+        8
+      ],
+      "error": null
+    },
+    {
+      "case": "g20",
+      "style": "right",
+      "pages": 1,
+      "status": "extracted",
+      "expected_status": "extracted",
+      "fields": {
+        "po_number": {
+          "gold": "4500100020",
+          "got": null
+        }
+      },
+      "lines": [
+        {
+          "gold": {
+            "description": "Cable ties, pack of 1000",
+            "quantity": "12",
+            "unit_price": "57.60",
+            "amount_minor": 69120
+          },
+          "got": {
+            "description": "Cable ties, pack of 1000",
+            "quantity": "1000",
+            "unit_price": "12",
+            "amount_minor": 69120
+          },
+          "similarity": 100
+        },
+        {
+          "gold": {
+            "description": "LED panel light 60x60",
+            "quantity": "14",
+            "unit_price": "45.90",
+            "amount_minor": 64260
+          },
+          "got": {
+            "description": "LED panel light 60x60",
+            "quantity": "60",
+            "unit_price": "45.90",
+            "amount_minor": 64260
+          },
+          "similarity": 100
+        }
+      ],
+      "line_counts": [
+        4,
+        4
+      ],
+      "error": null
+    },
+    {
+      "case": "g25",
+      "style": "german",
+      "pages": 1,
+      "status": "extracted",
+      "expected_status": "extracted",
+      "fields": {
+        "po_number": {
+          "gold": "4500100025",
+          "got": null
+        }
+      },
+      "lines": [
+        {
+          "gold": {
+            "description": "LED panel light 60x60",
+            "quantity": "37",
+            "unit_price": "0.66",
+            "amount_minor": 2442
+          },
+          "got": {
+            "description": "LED panel light 60x60",
+            "quantity": "1",
+            "unit_price": "37.0",
+            "amount_minor": 2442
+          },
+          "similarity": 100
+        }
+      ],
+      "line_counts": [
+        1,
+        1
+      ],
+      "error": null
+    },
+    {
+      "case": "g26",
+      "style": "right",
+      "pages": 1,
+      "status": "extracted",
+      "expected_status": "extracted",
+      "fields": {},
+      "lines": [
+        {
+          "gold": {
+            "description": "Cable ties, pack of 1000",
+            "quantity": "35",
+            "unit_price": "8.50",
+            "amount_minor": 29750
+          },
+          "got": {
+            "description": "Cable ties, pack of 1000",
+            "quantity": "1000",
+            "unit_price": "35.0",
+            "amount_minor": 29750
+          },
+          "similarity": 100
+        }
+      ],
+      "line_counts": [
+        3,
+        3
+      ],
+      "error": null
+    },
+    {
+      "case": "g27",
+      "style": "seikyu",
+      "pages": 2,
+      "status": "exception",
+      "expected_status": "extracted",
+      "fields": {
+        "vendor_tax_id": {
+          "gold": "T9876543210987",
+          "got": null
+        }
+      },
+      "lines": [
+        {
+          "gold": {
+            "description": "Pallet wrap film, 500 m",
+            "quantity": "11",
+            "unit_price": "5984",
+            "amount_minor": 65824
+          },
+          "got": {
+            "description": "Pallet wrap film, 500 m",
+            "quantity": "500",
+            "unit_price": "11",
+            "amount_minor": 55824
+          },
+          "similarity": 100
+        }
+      ],
+      "line_counts": [
+        8,
+        6
+      ],
+      "error": null
+    },
+    {
+      "case": "g31",
+      "style": "german",
+      "pages": 1,
+      "status": "extracted",
+      "expected_status": "extracted",
+      "fields": {
+        "po_number": {
+          "gold": "4500100031",
+          "got": null
+        }
+      },
+      "lines": [],
+      "line_counts": [
+        4,
+        4
+      ],
+      "error": null
+    },
+    {
+      "case": "g32",
+      "style": "right",
+      "pages": 1,
+      "status": "extracted",
+      "expected_status": "extracted",
+      "fields": {
+        "po_number": {
+          "gold": "4500100032",
+          "got": null
+        }
+      },
+      "lines": [],
+      "line_counts": [
+        1,
+        1
+      ],
+      "error": null
+    },
+    {
+      "case": "g34",
+      "style": "boxed",
+      "pages": 1,
+      "status": "extracted",
+      "expected_status": "extracted",
+      "fields": {},
+      "lines": [
+        {
+          "gold": {
+            "description": "LED panel light 60x60",
+            "quantity": "15",
+            "unit_price": "151.75",
+            "amount_minor": 227625
+          },
+          "got": {
+            "description": "LED panel light",
+            "quantity": null,
+            "unit_price": "15",
+            "amount_minor": 227625
+          },
+          "similarity": 83
+        }
+      ],
+      "line_counts": [
+        3,
+        3
+      ],
+      "error": null
+    },
+    {
+      "case": "g37",
+      "style": "german",
+      "pages": 2,
+      "status": "extracted",
+      "expected_status": "extracted",
+      "fields": {
+        "po_number": {
+          "gold": "4500100037",
+          "got": null
+        }
+      },
+      "lines": [
+        {
+          "gold": {
+            "description": "A4 copy paper, 5 reams",
+            "quantity": "21",
+            "unit_price": "41.40",
+            "amount_minor": 86940
+          },
+          "got": {
+            "description": "A4 copy paper, 5 reams",
+            "quantity": "5",
+            "unit_price": "21",
+            "amount_minor": 86940
+          },
+          "similarity": 100
+        },
+        {
+          "gold": {
+            "description": "LED panel light 60x60",
+            "quantity": "3",
+            "unit_price": "3.20",
+            "amount_minor": 960
+          },
+          "got": {
+            "description": "LED panel light 60x60",
+            "quantity": "60",
+            "unit_price": "3.20",
+            "amount_minor": 960
+          },
+          "similarity": 100
+        }
+      ],
+      "line_counts": [
+        3,
+        3
+      ],
+      "error": null
+    },
+    {
+      "case": "g40",
+      "style": "boxed",
+      "pages": 1,
+      "status": "extracted",
+      "expected_status": "extracted",
+      "fields": {},
+      "lines": [
+        {
+          "gold": {
+            "description": "Laser printer toner, black",
+            "quantity": "13",
+            "unit_price": "164.75",
+            "amount_minor": 214175
+          },
+          "got": {
+            "description": "Laser printer toner, black",
+            "quantity": "2141.75",
+            "unit_price": "13",
+            "amount_minor": 214175
+          },
+          "similarity": 100
+        },
+        {
+          "gold": {
+            "description": "Ergonomic office chair",
+            "quantity": "22",
+            "unit_price": "54.50",
+            "amount_minor": 119900
+          },
+          "got": {
+            "description": "Ergonomic office chair",
+            "quantity": "1199.00",
+            "unit_price": "22",
+            "amount_minor": 119900
+          },
+          "similarity": 100
+        },
+        {
+          "gold": {
+            "description": "Cable ties, pack of 1000",
+            "quantity": "33",
+            "unit_price": "9.70",
+            "amount_minor": 32010
+          },
+          "got": {
+            "description": "Cable ties, pack of 1000",
+            "quantity": "320.10",
+            "unit_price": "33",
+            "amount_minor": 32010
+          },
+          "similarity": 100
+        },
+        {
+          "gold": {
+            "description": "USB-C docking station",
+            "quantity": "39",
+            "unit_price": "26.30",
+            "amount_minor": 102570
+          },
+          "got": {
+            "description": "USB-C docking station",
+            "quantity": "1025.70",
+            "unit_price": "26.30",
+            "amount_minor": 102570
+          },
+          "similarity": 100
+        }
+      ],
+      "line_counts": [
+        4,
+        4
+      ],
+      "error": null
+    },
+    {
+      "case": "g41",
+      "style": "compact",
+      "pages": 1,
+      "status": "extracted",
+      "expected_status": "extracted",
+      "fields": {},
+      "lines": [
+        {
+          "gold": {
+            "description": "Thermal labels 100x150",
+            "quantity": "25",
+            "unit_price": "200.75",
+            "amount_minor": 501875
+          },
+          "got": {
+            "description": "Thermal labels",
+            "quantity": null,
+            "unit_price": "25",
+            "amount_minor": 501875
+          },
+          "similarity": 78
+        }
+      ],
+      "line_counts": [
+        3,
+        3
+      ],
+      "error": null
+    },
+    {
+      "case": "g48",
+      "style": "classic",
+      "pages": 2,
+      "status": "extracted",
+      "expected_status": "extracted",
+      "fields": {},
+      "lines": [
+        {
+          "gold": {
+            "description": "Thermal labels 100x150",
+            "quantity": "38",
+            "unit_price": "59.00",
+            "amount_minor": 224200
+          },
+          "got": {
+            "description": "Thermal labels",
+            "quantity": "100",
+            "unit_price": "38.0",
+            "amount_minor": 224200
+          },
+          "similarity": 78
+        }
+      ],
+      "line_counts": [
+        4,
+        4
+      ],
+      "error": null
+    },
+    {
+      "case": "g49",
+      "style": "german",
+      "pages": 3,
+      "status": "extracted",
+      "expected_status": "extracted",
+      "fields": {
+        "po_number": {
+          "gold": "4500100049",
+          "got": null
+        }
+      },
+      "lines": [
+        {
+          "gold": {
+            "description": "Ergonomic office chair",
+            "quantity": "15",
+            "unit_price": "3.85",
+            "amount_minor": 5775
+          },
+          "got": {
+            "description": "Ergonomic office chair",
+            "quantity": "15",
+            "unit_price": "385",
+            "amount_minor": 5775
+          },
+          "similarity": 100
+        }
+      ],
+      "line_counts": [
+        7,
+        7
+      ],
+      "error": null
+    },
+    {
+      "case": "g51",
+      "style": "seikyu",
+      "pages": 1,
+      "status": "extracted",
+      "expected_status": "extracted",
+      "fields": {
+        "vendor_tax_id": {
+          "gold": "T9876543210987",
+          "got": null
+        }
+      },
+      "lines": [],
+      "line_counts": [
+        2,
+        2
+      ],
+      "error": null
+    },
+    {
+      "case": "g52",
+      "style": "boxed",
+      "pages": 1,
+      "status": "extracted",
+      "expected_status": "extracted",
+      "fields": {},
+      "lines": [
+        {
+          "gold": {
+            "description": "A4 copy paper, 5 reams",
+            "quantity": "31",
+            "unit_price": "60.50",
+            "amount_minor": 187550
+          },
+          "got": {
+            "description": "A4 copy paper, 5 reams",
+            "quantity": "5",
+            "unit_price": "31",
+            "amount_minor": 187550
+          },
+          "similarity": 100
+        }
+      ],
+      "line_counts": [
+        1,
+        1
+      ],
+      "error": null
+    },
+    {
+      "case": "g55",
+      "style": "german",
+      "pages": 1,
+      "status": "extracted",
+      "expected_status": "extracted",
+      "fields": {
+        "po_number": {
+          "gold": "4500100055",
+          "got": null
+        }
+      },
+      "lines": [],
+      "line_counts": [
+        3,
+        3
+      ],
+      "error": null
+    },
+    {
+      "case": "g56",
+      "style": "right",
+      "pages": 1,
+      "status": "exception",
+      "expected_status": "extracted",
+      "fields": {
+        "po_number": {
+          "gold": "4500100056",
+          "got": null
+        }
+      },
+      "lines": [
+        {
+          "gold": {
+            "description": "A4 copy paper, 5 reams",
+            "quantity": "37",
+            "unit_price": "44.90",
+            "amount_minor": 166130
+          },
+          "got": {
+            "description": "A4 copy paper, 5 reams",
+            "quantity": "5",
+            "unit_price": "37",
+            "amount_minor": 186000
+          },
+          "similarity": 100
+        }
+      ],
+      "line_counts": [
+        1,
+        1
+      ],
+      "error": null
+    },
+    {
+      "case": "g57",
+      "style": "seikyu",
+      "pages": 2,
+      "status": "extracted",
+      "expected_status": "extracted",
+      "fields": {
+        "vendor_tax_id": {
+          "gold": "T9876543210987",
+          "got": null
+        }
+      },
+      "lines": [],
+      "line_counts": [
+        5,
+        5
+      ],
+      "error": null
+    },
+    {
+      "case": "g58",
+      "style": "boxed",
+      "pages": 2,
+      "status": "extracted",
+      "expected_status": "extracted",
+      "fields": {},
+      "lines": [
+        {
+          "gold": {
+            "description": "Pallet wrap film, 500 m",
+            "quantity": "40",
+            "unit_price": "3.77",
+            "amount_minor": 15080
+          },
+          "got": {
+            "description": "Pallet wrap film, 500 m",
+            "quantity": "500",
+            "unit_price": "3.77",
+            "amount_minor": 15080
+          },
+          "similarity": 100
+        }
+      ],
+      "line_counts": [
+        5,
+        5
+      ],
+      "error": null
+    }
+  ],
+  "agent": [
+    {
+      "id": "a04-price-gbp",
+      "gold": "credit_memo_request",
+      "got": "credit_memo_request",
+      "correct": true,
+      "evidence": true,
+      "tools": [
+        "get_po",
+        "compute_variance",
+        "get_receipts",
+        "draft_credit_memo_request"
+      ],
+      "guard_fires": 1,
+      "stop": "proposed",
+      "model_s": 10.3
+    },
+    {
+      "id": "a05-price-two-lines",
+      "gold": "credit_memo_request",
+      "got": "credit_memo_request",
+      "correct": true,
+      "evidence": true,
+      "tools": [
+        "get_po",
+        "compute_variance",
+        "get_receipts",
+        "draft_credit_memo_request"
+      ],
+      "guard_fires": 1,
+      "stop": "proposed",
+      "model_s": 14.3
+    },
+    {
+      "id": "a06-short-one",
+      "gold": "credit_memo_request",
+      "got": "credit_memo_request",
+      "correct": true,
+      "evidence": true,
+      "tools": [
+        "get_po",
+        "compute_variance",
+        "get_receipts",
+        "draft_credit_memo_request"
+      ],
+      "guard_fires": 1,
+      "stop": "proposed",
+      "model_s": 11.7
+    },
+    {
+      "id": "a07-short-usd",
+      "gold": "credit_memo_request",
+      "got": "credit_memo_request",
+      "correct": true,
+      "evidence": true,
+      "tools": [
+        "get_po",
+        "compute_variance",
+        "get_receipts",
+        "draft_credit_memo_request"
+      ],
+      "guard_fires": 1,
+      "stop": "proposed",
+      "model_s": 13.0
+    },
+    {
+      "id": "a10-short-and-price",
+      "gold": "credit_memo_request",
+      "got": "credit_memo_request",
+      "correct": true,
+      "evidence": true,
+      "tools": [
+        "get_po",
+        "get_receipts",
+        "compute_variance",
+        "draft_credit_memo_request"
+      ],
+      "guard_fires": 0,
+      "stop": "proposed",
+      "model_s": 11.1
+    },
+    {
+      "id": "a11-short-and-price-usd",
+      "gold": "credit_memo_request",
+      "got": "credit_memo_request",
+      "correct": true,
+      "evidence": true,
+      "tools": [
+        "get_po",
+        "compute_variance",
+        "get_receipts",
+        "draft_credit_memo_request"
+      ],
+      "guard_fires": 1,
+      "stop": "proposed",
+      "model_s": 13.3
+    },
+    {
+      "id": "a13-not-received-gbp",
+      "gold": "hold (short_shipment)",
+      "got": "credit_memo_request",
+      "correct": false,
+      "evidence": true,
+      "tools": [
+        "get_po",
+        "get_receipts",
+        "compute_variance",
+        "draft_credit_memo_request"
+      ],
+      "guard_fires": 1,
+      "stop": "proposed",
+      "model_s": 9.0
+    },
+    {
+      "id": "a14-duplicate",
+      "gold": "hold (duplicate)",
+      "got": "hold (duplicate)",
+      "correct": true,
+      "evidence": false,
+      "tools": [
+        "propose_hold"
+      ],
+      "guard_fires": 0,
+      "stop": "proposed",
+      "model_s": 3.2
+    },
+    {
+      "id": "a15-duplicate",
+      "gold": "hold (duplicate)",
+      "got": "hold (missing_po)",
+      "correct": true,
+      "evidence": false,
+      "tools": [
+        "propose_hold"
+      ],
+      "guard_fires": 0,
+      "stop": "proposed",
+      "model_s": 5.7
+    },
+    {
+      "id": "a17-po-not-found",
+      "gold": "hold (missing_po)",
+      "got": "hold (missing_po)",
+      "correct": true,
+      "evidence": true,
+      "tools": [
+        "get_po",
+        "propose_hold"
+      ],
+      "guard_fires": 0,
+      "stop": "proposed",
+      "model_s": 5.6
+    },
+    {
+      "id": "a18-po-not-found",
+      "gold": "hold (missing_po)",
+      "got": "hold (missing_po)",
+      "correct": true,
+      "evidence": false,
+      "tools": [
+        "propose_hold"
+      ],
+      "guard_fires": 0,
+      "stop": "proposed",
+      "model_s": 4.6
+    },
+    {
+      "id": "a20-tax-mismatch",
+      "gold": "hold (tax_mismatch)",
+      "got": "hold (tax_mismatch)",
+      "correct": true,
+      "evidence": true,
+      "tools": [
+        "propose_hold"
+      ],
+      "guard_fires": 0,
+      "stop": "proposed",
+      "model_s": 4.2
+    },
+    {
+      "id": "a22-tax-mismatch",
+      "gold": "hold (tax_mismatch)",
+      "got": "hold (missing_po)",
+      "correct": true,
+      "evidence": true,
+      "tools": [
+        "get_po",
+        "get_receipts",
+        "propose_hold"
+      ],
+      "guard_fires": 0,
+      "stop": "proposed",
+      "model_s": 6.2
+    },
+    {
+      "id": "a24-vendor-mismatch",
+      "gold": "hold (other)",
+      "got": "hold (missing_po)",
+      "correct": true,
+      "evidence": false,
+      "tools": [
+        "propose_hold"
+      ],
+      "guard_fires": 0,
+      "stop": "proposed",
+      "model_s": 6.0
+    },
+    {
+      "id": "a25-over-po-quantity",
+      "gold": "credit_memo_request",
+      "got": "credit_memo_request",
+      "correct": true,
+      "evidence": true,
+      "tools": [
+        "get_po",
+        "compute_variance",
+        "get_receipts",
+        "draft_credit_memo_request"
+      ],
+      "guard_fires": 1,
+      "stop": "proposed",
+      "model_s": 13.1
+    }
+  ]
+}
