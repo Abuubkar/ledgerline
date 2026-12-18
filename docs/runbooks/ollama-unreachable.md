@@ -8,8 +8,8 @@ dead-lettered once their retries run out (`DeadLettersGrowing` follows). Uploads
 1. Is Ollama running? `curl -s localhost:11434/api/version` on the host (Ollama runs natively, not in Docker).
 2. From inside Docker: `docker compose exec relay python -c "import httpx,os; print(httpx.get(os.environ['OLLAMA_HOST'] + '/api/version').text)"`.
    If the host works but this fails, the problem is `OLLAMA_HOST` (`WORKER_OLLAMA_HOST` in compose) or `host.docker.internal`.
-3. Is the model there? `ollama list | grep gemma4:12b-it-qat`. A missing model gives 404s, not "unreachable", but check while you're there.
-4. Memory: on a 16 GB machine Ollama can fail to load gemma4:12b-it-qat (7.9 GB) when other apps hold the memory; `ollama ps` and Activity Monitor.
+3. Is the model there? `ollama list | grep gemma4:12b`. A missing model gives 404s, not "unreachable", but check while you're there.
+4. Memory: on a 16 GB machine Ollama can fail to load gemma4:12b (8.6 GB) when other apps hold the memory; `ollama ps` and Activity Monitor.
 
 ## Fix
 - Start Ollama (the app, or `ollama serve`), then watch the dashboard's Ollama stat go back to "up".

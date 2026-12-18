@@ -11,8 +11,8 @@ archived first.
 
 - **What:** US invoices print `$`, never "USD". Ledgerline reads no currency, can't convert any amount, and sends the
   invoice to `exception` with the total and line amounts empty. On the real set this emptied the total on 14 of 23 invoices (a 15th timed out).
-  With gemma4:12b-it-qat (the default since ADR 0025) it's 19 of 23: gemma4:12b had guessed `USD` from `$` on 5 of
-  them.
+  With gemma4:12b-it-qat (the default in slice 11) it was 19 of 23: gemma4:12b guesses `USD` from `$` on 5 of
+  them, which is why it's the default again (ADR 0026).
 - **Fix:** keep the model copying what's printed, but when the currency is missing and the invoice cites a PO (or
   the vendor master has one), take the currency from there before converting amounts. Never guess from the
   symbol alone (`$` is also CAD, AUD...).

@@ -16,8 +16,8 @@ scenarios), reference Mac, one model call at a time. Full table and recommendati
 
 | Model | Prompts | Header avg / lowest field | Line F1 | Agent | Page p50 / p95 | Invoices/h | Memory | Measured |
 |---|---|---|---|---|---|---|---|---|
-| **gemma4:12b-it-qat** (default, ADR 0025) | extract-page/4, agent/1 | 100% / 100% | 99.3% | 15/15 | 27 / 39 s | 90 | 7.9 GB | 2026-12-18, slice 10 |
-| gemma4:12b (default until slice 11) | extract-page/4, agent/1 | 100% / 100% | 99.3% | 15/15 | 34 / 42 s | 73 | 8.6 GB | 2026-11-01, slice 6c (memory: slice 10) |
+| gemma4:12b-it-qat (default in slice 11; worse on real invoices) | extract-page/4, agent/1 | 100% / 100% | 99.3% | 15/15 | 27 / 39 s | 90 | 7.9 GB | 2026-12-18, slice 10 |
+| **gemma4:12b** (default, ADR 0026) | extract-page/4, agent/1 | 100% / 100% | 99.3% | 15/15 | 34 / 42 s | 73 | 8.6 GB | 2026-11-01, slice 6c (memory: slice 10) |
 | qwen3.5:4b-q4_K_M | extract-page/4, agent/1 | 99.8% / 97.5% (subtotal) | 97.8% | 14/15 | 12 / 46 s | 150 | 3.9 GB | 2026-12-18, slice 10 |
 | qwen3.5:9b-q4_K_M | extract-page/4, agent/1 | 99.0% / 90.0% (tax ID) | 99.3% | 14/15 | 21 / 27 s | 115 | 7.0 GB | 2026-11-01, slice 6c (memory: slice 10) |
 | granite4.1:8b | extract-page/4, agent/1 | 99.0% / 95.0% (subtotal, total) | 96.4% | 13/15 | 16 / 20 s | 149 | 6.6 GB | 2026-12-18, slice 10 |
@@ -472,4 +472,10 @@ Reports: [test split](../evals/test-split/REPORT.md), [scans](../evals/scans/REP
   `exception`. Every other difference is a line or two. The parked "currency from the purchase order" item in
   docs/backlog.md wouldn't change this set: these invoices cite no PO in the ERP, and vendors carry no currency.
 - **The order worksheet (r11)** no longer gets an invoice number it doesn't have.
+
+## Slice 12: default model back to gemma4:12b (2026-12-19)
+
+No new runs. gemma4:12b's results from `evals/archive/2026-12-18-gemma4-12b-default/` are the current ones again
+(`make eval` replays them to the same numbers); the QAT build's moved to `evals/archive/2026-12-19-gemma4-qat-default/`.
+Why: real invoices, totals right 34.8% vs 17.4% and line F1 37.0% vs 26.2% (ADR 0026; table in slice 11 above).
 

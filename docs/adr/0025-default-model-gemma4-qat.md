@@ -1,10 +1,13 @@
 ---
-status: accepted
+status: superseded by 0026
 date: 2026-12-18
 supersedes: 0001
 ---
 
 # Default model: gemma4:12b-it-qat
+
+> **Superseded, 2026-12-19:** back to gemma4:12b ([ADR 0026](0026-default-model-back-to-gemma4-12b.md)): the drop on
+> real invoices below had no fix in reach.
 
 `LLM_MODEL` defaults to `gemma4:12b-it-qat`, Google's quantization-aware-trained build of the same Gemma 4 12B
 model (Q4_0 weights, 7.2 GB download) instead of the plain Q4_K_M build `gemma4:12b`. Everything else in ADR 0001

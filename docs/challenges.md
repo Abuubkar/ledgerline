@@ -360,3 +360,13 @@ was started for the sweep and quit afterwards; it adds about 2 GB to a machine t
 string as one argument in zsh (no word splitting), and `run.py` rejected all three in a second.
 - *Did:* a small function taking `"$@"`. Caught because the run finished far too fast.
 
+## Slice 12: back to gemma4:12b
+
+**A switch was decided on the wrong set.** Slice 11 switched on the golden test split, where the QAT build was
+better, and wrote off its drop on the real invoices as a gap a parked fix would close. The fix turned out not to
+reach that set (PR #31), and the drop was large: half as many totals right.
+- *Did:* default back to gemma4:12b (ADR 0026), restoring its archived results; replaying its recordings gave the same
+  numbers, so nothing was re-run.
+- *Next time:* the real set is the one production looks like. A model that's worse there doesn't become the default
+  on the strength of generated invoices, however much faster.
+
